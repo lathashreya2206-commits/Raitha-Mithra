@@ -1,0 +1,2480 @@
+[
+  {
+    "q": "How can I test my soil quality?",
+    "a": "Collect samples from 5-10 spots in the field at 15 cm depth, mix them, and send about 500 g to a government or private soil testing lab. The report gives pH, organic carbon, and nitrogen, phosphorus, and potassium levels so you can plan fertilizer.",
+    "l": "en",
+    "c": "Soil Management",
+    "crop": "General"
+  },
+  {
+    "q": "My soil is acidic. What should I do?",
+    "a": "Apply agricultural lime or dolomite based on soil test results, usually 2-4 quintals per acre. Add compost or farmyard manure to improve buffering and retest after one season.",
+    "l": "en",
+    "c": "Soil Management",
+    "crop": "General"
+  },
+  {
+    "q": "How do I fix alkaline or saline soil?",
+    "a": "Apply gypsum as per soil test, add organic matter, and leach salts with good-quality water through proper drainage. Grow salt-tolerant crops such as barley or sugar beet while reclaiming.",
+    "l": "en",
+    "c": "Soil Management",
+    "crop": "General"
+  },
+  {
+    "q": "How often should I do a soil test?",
+    "a": "Test every 2-3 years, or every year if you grow intensive crops or notice falling yields.",
+    "l": "en",
+    "c": "Soil Management",
+    "crop": "General"
+  },
+  {
+    "q": "How can I increase organic matter in my soil?",
+    "a": "Add compost, farmyard manure, or vermicompost, grow green manure crops like dhaincha or sunhemp, and return crop residues instead of burning them.",
+    "l": "en",
+    "c": "Soil Management",
+    "crop": "General"
+  },
+  {
+    "q": "What is crop rotation and why is it important?",
+    "a": "Crop rotation means growing different crops in sequence on the same land. It breaks pest and disease cycles, balances nutrient use, and improves soil health, especially when legumes are included.",
+    "l": "en",
+    "c": "Soil Management",
+    "crop": "General"
+  },
+  {
+    "q": "How do I prevent soil erosion on a sloping field?",
+    "a": "Use contour farming, terracing, grass strips, mulching, and cover crops. Avoid leaving soil bare during heavy rains.",
+    "l": "en",
+    "c": "Soil Management",
+    "crop": "General"
+  },
+  {
+    "q": "What is green manuring?",
+    "a": "It is growing a fast-growing crop such as sunhemp, dhaincha, or cowpea and ploughing it into the soil before flowering to add nitrogen and organic matter.",
+    "l": "en",
+    "c": "Soil Management",
+    "crop": "General"
+  },
+  {
+    "q": "Which crop should I grow in sandy soil?",
+    "a": "Groundnut, watermelon, pearl millet, carrot, and cowpea grow well in sandy soil. Add organic matter and irrigate frequently because sandy soil holds little water.",
+    "l": "en",
+    "c": "Crop Selection",
+    "crop": "General"
+  },
+  {
+    "q": "Which crops suit clay soil?",
+    "a": "Rice, wheat, cotton, sugarcane, and soybean do well in clay soil because it retains water and nutrients. Ensure drainage to avoid waterlogging.",
+    "l": "en",
+    "c": "Crop Selection",
+    "crop": "General"
+  },
+  {
+    "q": "Which crops need little water for dry regions?",
+    "a": "Millets (bajra, jowar, ragi), pulses like chickpea and moth bean, sesame, and castor are drought-tolerant and suit low-rainfall areas.",
+    "l": "en",
+    "c": "Crop Selection",
+    "crop": "General"
+  },
+  {
+    "q": "What is intercropping and which combinations work well?",
+    "a": "Intercropping is growing two or more crops together. Good combinations include maize with cowpea, cotton with green gram, and sugarcane with onion or potato.",
+    "l": "en",
+    "c": "Crop Selection",
+    "crop": "General"
+  },
+  {
+    "q": "Which crop is best for a small one-acre farm to earn good income?",
+    "a": "Vegetables, flowers, spices, and mushrooms give higher returns per acre than cereals. Choose based on local market demand, water availability, and your experience.",
+    "l": "en",
+    "c": "Crop Selection",
+    "crop": "General"
+  },
+  {
+    "q": "What are the main crop seasons?",
+    "a": "Kharif crops are sown with the monsoon (June-July) and harvested in October-November. Rabi crops are sown in October-December and harvested in March-April. Zaid crops are grown in summer between March and June.",
+    "l": "en",
+    "c": "Crop Selection",
+    "crop": "General"
+  },
+  {
+    "q": "When should I sow wheat?",
+    "a": "In north India, sow from the first week of November to the third week of November for timely sowing. Late sowing after early December reduces yield.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Wheat"
+  },
+  {
+    "q": "What is the seed rate for wheat?",
+    "a": "About 40 kg per acre for timely sowing (100 kg per hectare). Increase to 50 kg per acre for late sowing.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Wheat"
+  },
+  {
+    "q": "How many irrigations does wheat need?",
+    "a": "Usually 4-6 irrigations. The most critical stages are crown root initiation (20-25 days after sowing), tillering, flowering, and grain filling.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Wheat"
+  },
+  {
+    "q": "How do I control yellow rust in wheat?",
+    "a": "Grow resistant varieties, avoid excess nitrogen, and monitor in January-February. If yellow stripes appear on leaves, spray a recommended fungicide such as propiconazole as per label.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Wheat"
+  },
+  {
+    "q": "What is the best time to transplant rice seedlings?",
+    "a": "Transplant 21-30 day old seedlings, typically in June-July for kharif depending on monsoon onset. Plant 2-3 seedlings per hill.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Rice"
+  },
+  {
+    "q": "How much water does rice need and how can I save it?",
+    "a": "Conventional flooded rice needs 1,200-1,500 mm water. Alternate wetting and drying, direct seeded rice, and the SRI method can reduce water use by 25-40 percent.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Rice"
+  },
+  {
+    "q": "What is the SRI method of rice cultivation?",
+    "a": "System of Rice Intensification uses young single seedlings (8-12 days old) planted at wide spacing, with intermittent irrigation and weeding with a cono-weeder, giving higher yield with less seed and water.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Rice"
+  },
+  {
+    "q": "My rice leaves have diamond-shaped spots. What is the problem?",
+    "a": "This looks like blast disease. Avoid excess nitrogen, use resistant varieties, and spray tricyclazole as per label recommendations when symptoms appear.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Rice"
+  },
+  {
+    "q": "What spacing should I use for maize?",
+    "a": "Use 60 cm between rows and 20-25 cm between plants, giving around 30,000-33,000 plants per acre-equivalent as per variety recommendation.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Maize"
+  },
+  {
+    "q": "How do I control fall armyworm in maize?",
+    "a": "Scout fields early, hand-pick egg masses, apply neem-based products in early stages, and use recommended insecticides like emamectin benzoate or spinetoram if infestation crosses the threshold. Apply into the whorl in the morning or evening.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Maize"
+  },
+  {
+    "q": "How do I manage pink bollworm in cotton?",
+    "a": "Use pheromone traps for monitoring, avoid very early or very late sowing, destroy crop residues after harvest, and follow the recommended spray schedule only when thresholds are crossed.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Cotton"
+  },
+  {
+    "q": "What is the right spacing for cotton?",
+    "a": "Spacing depends on variety and soil, commonly 90 x 60 cm for hybrids and 60 x 30 cm for compact varieties. Follow your local agricultural university recommendation.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Cotton"
+  },
+  {
+    "q": "Which planting method is best for sugarcane?",
+    "a": "Ring-pit and trench planting with single-bud setts give good germination and tillering. Treat setts with a fungicide before planting.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Sugarcane"
+  },
+  {
+    "q": "How can I control red rot in sugarcane?",
+    "a": "Use disease-free setts of resistant varieties, treat setts with fungicide, remove and burn infected clumps, and avoid ratooning diseased crops.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Sugarcane"
+  },
+  {
+    "q": "When should chickpea be sown?",
+    "a": "Sow from mid-October to mid-November under rainfed conditions. Use 30-35 kg seed per acre treated with Rhizobium culture and a fungicide.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Chickpea"
+  },
+  {
+    "q": "How do I treat soybean seeds before sowing?",
+    "a": "Treat with a fungicide like thiram or carbendazim, then with Rhizobium and PSB cultures to improve nodulation and phosphorus availability.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Soybean"
+  },
+  {
+    "q": "Why are my tomato leaves curling and turning yellow?",
+    "a": "This is commonly due to leaf curl virus spread by whiteflies. Remove infected plants, use yellow sticky traps, control whiteflies with neem oil or a recommended insecticide, and plant resistant varieties.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Tomato"
+  },
+  {
+    "q": "Why do my tomatoes have black spots at the bottom?",
+    "a": "This is blossom end rot caused by calcium deficiency or uneven watering. Maintain consistent moisture, mulch, and apply calcium through foliar spray or soil amendment.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Tomato"
+  },
+  {
+    "q": "How do I prevent late blight in potato?",
+    "a": "Use certified seed, plant resistant varieties, avoid overhead irrigation, and spray mancozeb as a preventive measure in cool humid weather. Use systemic fungicides when symptoms appear.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Potato"
+  },
+  {
+    "q": "How should I store onions after harvest?",
+    "a": "Cure bulbs in the field or shade for 7-10 days until necks are dry, then store in well-ventilated structures. Keep storage cool, dry, and away from direct sunlight.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Onion"
+  },
+  {
+    "q": "My chilli flowers are dropping. Why?",
+    "a": "Flower drop is caused by high temperature, water stress, nutrient imbalance, or thrips and mites. Maintain steady irrigation, apply balanced nutrients including boron, and control sucking pests.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Chilli"
+  },
+  {
+    "q": "How do I control shoot and fruit borer in brinjal?",
+    "a": "Remove and destroy infested shoots and fruits, install pheromone traps, and spray neem-based or recommended insecticides at the early stage.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Brinjal"
+  },
+  {
+    "q": "What is NPK and why is it important?",
+    "a": "NPK stands for nitrogen, phosphorus, and potassium. Nitrogen promotes leaf growth, phosphorus supports roots and flowering, and potassium improves grain quality and disease resistance.",
+    "l": "en",
+    "c": "Fertilizer Management",
+    "crop": "General"
+  },
+  {
+    "q": "How much urea should I apply to wheat?",
+    "a": "Typically around 120 kg nitrogen per hectare in splits, which is about 260 kg urea per hectare. Apply half at sowing and the rest after the first irrigation, adjusting for soil test results.",
+    "l": "en",
+    "c": "Fertilizer Management",
+    "crop": "General"
+  },
+  {
+    "q": "What is nano urea and is it useful?",
+    "a": "Nano urea is a liquid nitrogen fertilizer applied as a foliar spray. It can reduce the quantity of conventional urea needed, but should be used as per recommended dose and stage.",
+    "l": "en",
+    "c": "Fertilizer Management",
+    "crop": "General"
+  },
+  {
+    "q": "How do I know if my crop has nitrogen deficiency?",
+    "a": "Older leaves turn pale yellow starting from the tip, growth is stunted, and tillering is poor. Confirm with a soil or leaf test before applying nitrogen.",
+    "l": "en",
+    "c": "Fertilizer Management",
+    "crop": "General"
+  },
+  {
+    "q": "What are the signs of zinc deficiency?",
+    "a": "Light yellow or white patches between veins on young leaves, shortened internodes, and stunted growth. In rice it shows as khaira disease. Apply zinc sulphate at about 10 kg per acre or a foliar spray.",
+    "l": "en",
+    "c": "Fertilizer Management",
+    "crop": "General"
+  },
+  {
+    "q": "Can I use compost along with chemical fertilizers?",
+    "a": "Yes. Integrated nutrient management using compost with a reduced dose of chemical fertilizers improves soil health and keeps yields high.",
+    "l": "en",
+    "c": "Fertilizer Management",
+    "crop": "General"
+  },
+  {
+    "q": "How do I make compost at home?",
+    "a": "Layer dry residues, green waste, and cow dung in a pit or heap, keep it moist, and turn it every 2-3 weeks. It is ready in 2-3 months when it is dark, crumbly, and smells earthy.",
+    "l": "en",
+    "c": "Fertilizer Management",
+    "crop": "General"
+  },
+  {
+    "q": "What is vermicompost and how do I prepare it?",
+    "a": "Vermicompost is made by earthworms, usually Eisenia fetida, feeding on organic waste in shaded beds. Keep beds moist, avoid direct sun, and harvest in about 45-60 days.",
+    "l": "en",
+    "c": "Fertilizer Management",
+    "crop": "General"
+  },
+  {
+    "q": "What is drip irrigation and what are its benefits?",
+    "a": "Drip irrigation delivers water directly to the root zone through pipes and emitters. It saves 30-50 percent water, reduces weeds, and increases yield, especially for vegetables, orchards, and sugarcane.",
+    "l": "en",
+    "c": "Irrigation",
+    "crop": "General"
+  },
+  {
+    "q": "Is there a subsidy for drip or sprinkler irrigation?",
+    "a": "Many states offer subsidies under schemes like PM Krishi Sinchayee Yojana (Per Drop More Crop). Contact your district agriculture or horticulture office for current rates and eligibility.",
+    "l": "en",
+    "c": "Irrigation",
+    "crop": "General"
+  },
+  {
+    "q": "How do I know when to irrigate my crop?",
+    "a": "Check soil moisture by hand at root depth. If soil does not form a ball when squeezed, irrigate. Also follow crop critical stages such as flowering and grain filling.",
+    "l": "en",
+    "c": "Irrigation",
+    "crop": "General"
+  },
+  {
+    "q": "What is the best time of day to irrigate?",
+    "a": "Early morning or evening reduces evaporation losses and heat stress on plants.",
+    "l": "en",
+    "c": "Irrigation",
+    "crop": "General"
+  },
+  {
+    "q": "How can I conserve water on my farm?",
+    "a": "Use mulching, drip or sprinkler systems, farm ponds, rainwater harvesting, laser land levelling, and drought-tolerant crops.",
+    "l": "en",
+    "c": "Irrigation",
+    "crop": "General"
+  },
+  {
+    "q": "What is mulching and what are its benefits?",
+    "a": "Mulching is covering soil with straw, leaves, or plastic film. It conserves moisture, suppresses weeds, moderates soil temperature, and adds organic matter if organic mulch is used.",
+    "l": "en",
+    "c": "Irrigation",
+    "crop": "General"
+  },
+  {
+    "q": "What is Integrated Pest Management (IPM)?",
+    "a": "IPM combines crop rotation, resistant varieties, biological control, traps, and need-based pesticide use to keep pests below damaging levels while reducing chemical dependence.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "How do I make neem oil spray?",
+    "a": "Mix 3-5 ml neem oil and 1 ml liquid soap in 1 litre of water. Shake well and spray in the evening on both sides of leaves. It works against aphids, whiteflies, and caterpillars.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "How can I control aphids naturally?",
+    "a": "Spray neem oil or soap water, introduce ladybird beetles, use yellow sticky traps, and avoid excess nitrogen that attracts aphids.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "What are pheromone traps and how are they used?",
+    "a": "They are lure-based traps that attract male insects of specific pests. Install 4-5 traps per acre to monitor pest levels and trigger spray decisions.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "How do I safely use pesticides?",
+    "a": "Use only recommended pesticides at the label dose, wear gloves, mask, and full clothing, spray with the wind, never eat or smoke while spraying, and respect the waiting period before harvest.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "What is the difference between systemic and contact pesticides?",
+    "a": "Contact pesticides kill pests on direct contact with the sprayed surface. Systemic ones are absorbed by the plant and protect it from within, including parts not sprayed.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "How do I control weeds without chemicals?",
+    "a": "Use timely hoeing or hand weeding, mulching, stale seedbed technique, crop rotation, and proper plant spacing to shade out weeds.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "My plant leaves have white powder on them. What is it?",
+    "a": "This is powdery mildew. Spray wettable sulphur or a recommended fungicide, improve air circulation, and avoid overhead watering.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "What are locusts and how should farmers respond?",
+    "a": "Locusts are swarming grasshoppers that destroy crops. Report sightings immediately to the local agriculture office or Locust Warning Organisation, which coordinates control operations.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "How do I choose good quality seeds?",
+    "a": "Buy certified seeds from authorised dealers or government agencies, check the tag for germination percentage, purity, and expiry date, and choose varieties recommended for your region.",
+    "l": "en",
+    "c": "Seeds",
+    "crop": "General"
+  },
+  {
+    "q": "What is seed treatment and why is it needed?",
+    "a": "Seed treatment coats seeds with fungicide, insecticide, or bio-agents to protect them from soil-borne diseases and pests during germination.",
+    "l": "en",
+    "c": "Seeds",
+    "crop": "General"
+  },
+  {
+    "q": "How can I check seed germination at home?",
+    "a": "Place 100 seeds between moist cloth or paper, keep warm for 5-7 days, and count the sprouted seeds. Above 85 percent germination is good for most crops.",
+    "l": "en",
+    "c": "Seeds",
+    "crop": "General"
+  },
+  {
+    "q": "How should I store seeds?",
+    "a": "Dry seeds to safe moisture (about 8-12 percent depending on crop), keep them in clean airtight containers or gunny bags in a cool, dry place, and protect them from rodents and insects.",
+    "l": "en",
+    "c": "Seeds",
+    "crop": "General"
+  },
+  {
+    "q": "How can I get weather forecasts for my area?",
+    "a": "Use the Meghdoot app, IMD website, Kisan Suvidha app, or SMS advisories from your Krishi Vigyan Kendra for farm-specific forecasts.",
+    "l": "en",
+    "c": "Weather and Climate",
+    "crop": "General"
+  },
+  {
+    "q": "How do I protect crops from frost?",
+    "a": "Irrigate lightly in the evening before expected frost, use smoke or covers, and grow windbreaks. Avoid sowing sensitive crops too early in winter.",
+    "l": "en",
+    "c": "Weather and Climate",
+    "crop": "General"
+  },
+  {
+    "q": "What should I do if my crop is damaged by hailstorm or flood?",
+    "a": "Document the damage with photos, inform your insurance provider or agriculture officer within 72 hours, and apply for relief or crop insurance claim.",
+    "l": "en",
+    "c": "Weather and Climate",
+    "crop": "General"
+  },
+  {
+    "q": "How can I protect crops from heat waves?",
+    "a": "Irrigate frequently, apply mulch, spray potassium nitrate or kaolin where recommended, and sow heat-tolerant varieties earlier.",
+    "l": "en",
+    "c": "Weather and Climate",
+    "crop": "General"
+  },
+  {
+    "q": "What is PM-KISAN?",
+    "a": "PM-KISAN is a central scheme that provides eligible landholding farmer families income support of Rs 6,000 per year in three instalments directly to their bank accounts. Register on the PM-KISAN portal or at a Common Service Centre.",
+    "l": "en",
+    "c": "Government Schemes",
+    "crop": "General"
+  },
+  {
+    "q": "What is the Kisan Credit Card (KCC)?",
+    "a": "KCC gives farmers short-term credit for seeds, fertilizers, and other inputs at concessional interest rates. Apply at your bank with land records, identity proof, and photographs.",
+    "l": "en",
+    "c": "Government Schemes",
+    "crop": "General"
+  },
+  {
+    "q": "What is crop insurance and how do I apply?",
+    "a": "Under Pradhan Mantri Fasal Bima Yojana, farmers pay a small premium to insure crops against natural calamities, pests, and diseases. Enrol through your bank, CSC, or the PMFBY portal before the cut-off date.",
+    "l": "en",
+    "c": "Government Schemes",
+    "crop": "General"
+  },
+  {
+    "q": "What is the Minimum Support Price (MSP)?",
+    "a": "MSP is the price at which the government agrees to purchase certain crops from farmers, announced before each sowing season to protect farmers from price falls.",
+    "l": "en",
+    "c": "Government Schemes",
+    "crop": "General"
+  },
+  {
+    "q": "What is the Soil Health Card scheme?",
+    "a": "Farmers receive a card with soil nutrient status and fertilizer recommendations for their field, issued free by the government every two years.",
+    "l": "en",
+    "c": "Government Schemes",
+    "crop": "General"
+  },
+  {
+    "q": "What is e-NAM?",
+    "a": "e-NAM is an online trading platform connecting regulated agricultural markets across the country so farmers can sell produce to buyers beyond their local mandi.",
+    "l": "en",
+    "c": "Government Schemes",
+    "crop": "General"
+  },
+  {
+    "q": "Where can I get help if I have a problem with a government scheme?",
+    "a": "Visit your block agriculture office, Krishi Vigyan Kendra, or call the Kisan Call Centre toll-free number 1800-180-1551.",
+    "l": "en",
+    "c": "Government Schemes",
+    "crop": "General"
+  },
+  {
+    "q": "How can I get a farm loan with low interest?",
+    "a": "Apply for a Kisan Credit Card or agricultural term loan at a nationalised bank, cooperative society, or regional rural bank. Interest subvention schemes can reduce effective rates for timely repayment.",
+    "l": "en",
+    "c": "Farm Finance",
+    "crop": "General"
+  },
+  {
+    "q": "What documents are needed for an agricultural loan?",
+    "a": "Typically identity proof, address proof, land ownership or tenancy records, passport-size photographs, and bank statements. Requirements vary by bank.",
+    "l": "en",
+    "c": "Farm Finance",
+    "crop": "General"
+  },
+  {
+    "q": "How can I reduce my cost of cultivation?",
+    "a": "Use soil-test-based fertilizer, quality seed, drip irrigation, timely operations, farm machinery on hire, and sell directly or through a farmer producer organisation.",
+    "l": "en",
+    "c": "Farm Finance",
+    "crop": "General"
+  },
+  {
+    "q": "What is a Farmer Producer Organisation (FPO)?",
+    "a": "An FPO is a collective of farmers registered as a company or cooperative that buys inputs, processes, and markets produce together to get better prices and bargaining power.",
+    "l": "en",
+    "c": "Farm Finance",
+    "crop": "General"
+  },
+  {
+    "q": "How can I get better prices for my produce?",
+    "a": "Grade and clean produce, sell through e-NAM or FPOs, store until prices improve if you have storage, consider direct sale to retailers or processors, and track daily mandi prices.",
+    "l": "en",
+    "c": "Marketing",
+    "crop": "General"
+  },
+  {
+    "q": "Where can I check daily mandi prices?",
+    "a": "Use the Agmarknet website, e-NAM portal, or the Kisan Suvidha app for daily market prices across mandis.",
+    "l": "en",
+    "c": "Marketing",
+    "crop": "General"
+  },
+  {
+    "q": "What is contract farming?",
+    "a": "It is an agreement where a buyer commits to purchase a crop at a pre-agreed price or terms. Read the contract carefully for quality standards, payment timelines, and dispute resolution before signing.",
+    "l": "en",
+    "c": "Marketing",
+    "crop": "General"
+  },
+  {
+    "q": "How do I reduce post-harvest losses in grains?",
+    "a": "Harvest at proper maturity, dry grain to 12-14 percent moisture, clean storage bins, and use hermetic bags or metal silos to protect against insects.",
+    "l": "en",
+    "c": "Post-Harvest",
+    "crop": "General"
+  },
+  {
+    "q": "How do I store fruits and vegetables for longer?",
+    "a": "Harvest at the right stage, pre-cool quickly, use ventilated crates, and store in cool conditions. Cold storage extends shelf life for most perishables.",
+    "l": "en",
+    "c": "Post-Harvest",
+    "crop": "General"
+  },
+  {
+    "q": "What is the safe moisture level for storing wheat?",
+    "a": "Wheat should be dried to about 12 percent moisture before storage to avoid fungal growth and insect infestation.",
+    "l": "en",
+    "c": "Post-Harvest",
+    "crop": "General"
+  },
+  {
+    "q": "How do I start organic farming?",
+    "a": "Stop synthetic inputs, build soil fertility with compost and green manure, use biopesticides and crop rotation, and register with a certification body such as under NPOP if you want to sell as organic. Conversion takes about 2-3 years.",
+    "l": "en",
+    "c": "Organic Farming",
+    "crop": "General"
+  },
+  {
+    "q": "What is Jeevamrut and how is it made?",
+    "a": "Jeevamrut is a fermented microbial culture made from cow dung, cow urine, jaggery, pulse flour, and soil mixed in water for 5-7 days. Apply it with irrigation to boost soil microbes.",
+    "l": "en",
+    "c": "Organic Farming",
+    "crop": "General"
+  },
+  {
+    "q": "What is Panchagavya?",
+    "a": "It is a fermented organic preparation from cow dung, urine, milk, curd, and ghee, used as a foliar spray and growth promoter at about 3 percent dilution.",
+    "l": "en",
+    "c": "Organic Farming",
+    "crop": "General"
+  },
+  {
+    "q": "How can I increase milk yield in my cows?",
+    "a": "Provide balanced feed with green fodder, mineral mixture, and clean water, maintain regular vaccination and deworming, ensure comfortable housing, and use good breeds.",
+    "l": "en",
+    "c": "Livestock",
+    "crop": "Dairy"
+  },
+  {
+    "q": "How do I prevent mastitis in dairy animals?",
+    "a": "Keep sheds and milkers clean, wash udders before milking, dip teats after milking, and treat early with a veterinarian's advice.",
+    "l": "en",
+    "c": "Livestock",
+    "crop": "Dairy"
+  },
+  {
+    "q": "Which vaccines are needed for cattle?",
+    "a": "Common vaccines include foot-and-mouth disease, haemorrhagic septicaemia, black quarter, and brucellosis for heifers. Follow the schedule given by your local veterinarian.",
+    "l": "en",
+    "c": "Livestock",
+    "crop": "Dairy"
+  },
+  {
+    "q": "How can I start a small poultry farm?",
+    "a": "Choose a breed such as broilers or layers, build a ventilated shed with 1-2 square feet per bird, buy chicks from a reliable hatchery, vaccinate on schedule, and arrange a market before starting.",
+    "l": "en",
+    "c": "Livestock",
+    "crop": "Poultry"
+  },
+  {
+    "q": "What are the signs of a sick goat?",
+    "a": "Loss of appetite, dull appearance, fever, diarrhoea, coughing, or reduced milk and activity. Isolate the animal and consult a veterinarian promptly.",
+    "l": "en",
+    "c": "Livestock",
+    "crop": "Goat"
+  },
+  {
+    "q": "How do I start fish farming in a pond?",
+    "a": "Prepare the pond with lime and manure, stock fingerlings of carp species such as rohu, catla, and mrigal at recommended density, feed regularly, and monitor water quality.",
+    "l": "en",
+    "c": "Livestock",
+    "crop": "Fisheries"
+  },
+  {
+    "q": "What is precision farming?",
+    "a": "Precision farming uses GPS, sensors, drones, and data to apply inputs like water and fertilizer exactly where and when needed, reducing cost and improving yield.",
+    "l": "en",
+    "c": "Farm Technology",
+    "crop": "General"
+  },
+  {
+    "q": "How can drones help farmers?",
+    "a": "Drones can spray pesticides and fertilizers, monitor crop health through imaging, and map fields. Spraying saves time, water, and reduces operator exposure.",
+    "l": "en",
+    "c": "Farm Technology",
+    "crop": "General"
+  },
+  {
+    "q": "What is custom hiring of farm machinery?",
+    "a": "Custom hiring centres rent tractors, harvesters, seed drills, and other equipment per hour or acre, so small farmers can use machinery without buying it.",
+    "l": "en",
+    "c": "Farm Technology",
+    "crop": "General"
+  },
+  {
+    "q": "How do I stop stubble burning and manage paddy straw?",
+    "a": "Use happy seeder or super seeder to sow wheat directly into residues, bale straw for fodder or energy, or incorporate it into the soil with decomposers. Burning harms soil and air and may attract penalties.",
+    "l": "en",
+    "c": "Farm Technology",
+    "crop": "General"
+  },
+  {
+    "q": "Which apps can help farmers?",
+    "a": "Kisan Suvidha, Meghdoot, e-NAM, mKisan, Plantix, and state agriculture department apps provide weather, prices, and crop advisories.",
+    "l": "en",
+    "c": "Farm Technology",
+    "crop": "General"
+  },
+  {
+    "q": "When should I prune mango trees?",
+    "a": "Prune after harvest, removing dead, diseased, and crossing branches. Apply Bordeaux paste on cut ends to prevent infection.",
+    "l": "en",
+    "c": "Horticulture",
+    "crop": "Mango"
+  },
+  {
+    "q": "What is the spacing for banana planting?",
+    "a": "Commonly 1.8 x 1.8 m for tissue-culture Grand Naine under drip irrigation, giving around 1,200-1,300 plants per acre. Follow local recommendations.",
+    "l": "en",
+    "c": "Horticulture",
+    "crop": "Banana"
+  },
+  {
+    "q": "Why are my lemon leaves yellow with green veins?",
+    "a": "This pattern usually indicates micronutrient deficiency such as iron or zinc. Apply chelated micronutrients as foliar spray and ensure good drainage.",
+    "l": "en",
+    "c": "Horticulture",
+    "crop": "Citrus"
+  },
+  {
+    "q": "Is polyhouse farming profitable?",
+    "a": "It can be profitable for high-value crops like capsicum, cucumber, and flowers because of higher yields and controlled conditions, but it needs high initial investment, technical skill, and good market access. Subsidies are available under NHM.",
+    "l": "en",
+    "c": "Horticulture",
+    "crop": "Polyhouse"
+  },
+  {
+    "q": "How can I start mushroom cultivation?",
+    "a": "Start with oyster or button mushrooms. You need a clean, humid, shaded room, pasteurised substrate such as paddy straw, and spawn from a reliable source. Training is available at Krishi Vigyan Kendras.",
+    "l": "en",
+    "c": "Horticulture",
+    "crop": "Mushroom"
+  },
+  {
+    "q": "How do I start beekeeping?",
+    "a": "Get training from a KVK, buy Apis mellifera or Apis cerana colonies in standard boxes, place them near flowering crops, and manage them regularly. Honey and pollination benefits increase income.",
+    "l": "en",
+    "c": "Horticulture",
+    "crop": "Beekeeping"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: How can I test my soil quality?",
+    "a": "Collect samples from 5-10 spots in the field at 15 cm depth, mix them, and send about 500 g to a government or private soil testing lab. The report gives pH, organic carbon, and nitrogen, phosphorus, and potassium levels so you can plan fertilizer.",
+    "l": "en",
+    "c": "Soil Management",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: My soil is acidic. What should I do?",
+    "a": "Apply agricultural lime or dolomite based on soil test results, usually 2-4 quintals per acre. Add compost or farmyard manure to improve buffering and retest after one season.",
+    "l": "en",
+    "c": "Soil Management",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: How do I fix alkaline or saline soil?",
+    "a": "Apply gypsum as per soil test, add organic matter, and leach salts with good-quality water through proper drainage. Grow salt-tolerant crops such as barley or sugar beet while reclaiming.",
+    "l": "en",
+    "c": "Soil Management",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: How often should I do a soil test?",
+    "a": "Test every 2-3 years, or every year if you grow intensive crops or notice falling yields.",
+    "l": "en",
+    "c": "Soil Management",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: How can I increase organic matter in my soil?",
+    "a": "Add compost, farmyard manure, or vermicompost, grow green manure crops like dhaincha or sunhemp, and return crop residues instead of burning them.",
+    "l": "en",
+    "c": "Soil Management",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: What is crop rotation and why is it important?",
+    "a": "Crop rotation means growing different crops in sequence on the same land. It breaks pest and disease cycles, balances nutrient use, and improves soil health, especially when legumes are included.",
+    "l": "en",
+    "c": "Soil Management",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: How do I prevent soil erosion on a sloping field?",
+    "a": "Use contour farming, terracing, grass strips, mulching, and cover crops. Avoid leaving soil bare during heavy rains.",
+    "l": "en",
+    "c": "Soil Management",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: What is green manuring?",
+    "a": "It is growing a fast-growing crop such as sunhemp, dhaincha, or cowpea and ploughing it into the soil before flowering to add nitrogen and organic matter.",
+    "l": "en",
+    "c": "Soil Management",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: Which crop should I grow in sandy soil?",
+    "a": "Groundnut, watermelon, pearl millet, carrot, and cowpea grow well in sandy soil. Add organic matter and irrigate frequently because sandy soil holds little water.",
+    "l": "en",
+    "c": "Crop Selection",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: Which crops suit clay soil?",
+    "a": "Rice, wheat, cotton, sugarcane, and soybean do well in clay soil because it retains water and nutrients. Ensure drainage to avoid waterlogging.",
+    "l": "en",
+    "c": "Crop Selection",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: Which crops need little water for dry regions?",
+    "a": "Millets (bajra, jowar, ragi), pulses like chickpea and moth bean, sesame, and castor are drought-tolerant and suit low-rainfall areas.",
+    "l": "en",
+    "c": "Crop Selection",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: What is intercropping and which combinations work well?",
+    "a": "Intercropping is growing two or more crops together. Good combinations include maize with cowpea, cotton with green gram, and sugarcane with onion or potato.",
+    "l": "en",
+    "c": "Crop Selection",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: Which crop is best for a small one-acre farm to earn good income?",
+    "a": "Vegetables, flowers, spices, and mushrooms give higher returns per acre than cereals. Choose based on local market demand, water availability, and your experience.",
+    "l": "en",
+    "c": "Crop Selection",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: What are the main crop seasons?",
+    "a": "Kharif crops are sown with the monsoon (June-July) and harvested in October-November. Rabi crops are sown in October-December and harvested in March-April. Zaid crops are grown in summer between March and June.",
+    "l": "en",
+    "c": "Crop Selection",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: When should I sow wheat?",
+    "a": "In north India, sow from the first week of November to the third week of November for timely sowing. Late sowing after early December reduces yield.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Wheat"
+  },
+  {
+    "q": "Please explain the recommended approach for: What is the seed rate for wheat?",
+    "a": "About 40 kg per acre for timely sowing (100 kg per hectare). Increase to 50 kg per acre for late sowing.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Wheat"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: How many irrigations does wheat need?",
+    "a": "Usually 4-6 irrigations. The most critical stages are crown root initiation (20-25 days after sowing), tillering, flowering, and grain filling.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Wheat"
+  },
+  {
+    "q": "Please explain the recommended approach for: How do I control yellow rust in wheat?",
+    "a": "Grow resistant varieties, avoid excess nitrogen, and monitor in January-February. If yellow stripes appear on leaves, spray a recommended fungicide such as propiconazole as per label.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Wheat"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: What is the best time to transplant rice seedlings?",
+    "a": "Transplant 21-30 day old seedlings, typically in June-July for kharif depending on monsoon onset. Plant 2-3 seedlings per hill.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Rice"
+  },
+  {
+    "q": "Please explain the recommended approach for: How much water does rice need and how can I save it?",
+    "a": "Conventional flooded rice needs 1,200-1,500 mm water. Alternate wetting and drying, direct seeded rice, and the SRI method can reduce water use by 25-40 percent.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Rice"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: What is the SRI method of rice cultivation?",
+    "a": "System of Rice Intensification uses young single seedlings (8-12 days old) planted at wide spacing, with intermittent irrigation and weeding with a cono-weeder, giving higher yield with less seed and water.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Rice"
+  },
+  {
+    "q": "Please explain the recommended approach for: My rice leaves have diamond-shaped spots. What is the problem?",
+    "a": "This looks like blast disease. Avoid excess nitrogen, use resistant varieties, and spray tricyclazole as per label recommendations when symptoms appear.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Rice"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: What spacing should I use for maize?",
+    "a": "Use 60 cm between rows and 20-25 cm between plants, giving around 30,000-33,000 plants per acre-equivalent as per variety recommendation.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Maize"
+  },
+  {
+    "q": "Please explain the recommended approach for: How do I control fall armyworm in maize?",
+    "a": "Scout fields early, hand-pick egg masses, apply neem-based products in early stages, and use recommended insecticides like emamectin benzoate or spinetoram if infestation crosses the threshold. Apply into the whorl in the morning or evening.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Maize"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: How do I manage pink bollworm in cotton?",
+    "a": "Use pheromone traps for monitoring, avoid very early or very late sowing, destroy crop residues after harvest, and follow the recommended spray schedule only when thresholds are crossed.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Cotton"
+  },
+  {
+    "q": "Please explain the recommended approach for: What is the right spacing for cotton?",
+    "a": "Spacing depends on variety and soil, commonly 90 x 60 cm for hybrids and 60 x 30 cm for compact varieties. Follow your local agricultural university recommendation.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Cotton"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: Which planting method is best for sugarcane?",
+    "a": "Ring-pit and trench planting with single-bud setts give good germination and tillering. Treat setts with a fungicide before planting.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Sugarcane"
+  },
+  {
+    "q": "Please explain the recommended approach for: How can I control red rot in sugarcane?",
+    "a": "Use disease-free setts of resistant varieties, treat setts with fungicide, remove and burn infected clumps, and avoid ratooning diseased crops.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Sugarcane"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: When should chickpea be sown?",
+    "a": "Sow from mid-October to mid-November under rainfed conditions. Use 30-35 kg seed per acre treated with Rhizobium culture and a fungicide.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Chickpea"
+  },
+  {
+    "q": "Please explain the recommended approach for: How do I treat soybean seeds before sowing?",
+    "a": "Treat with a fungicide like thiram or carbendazim, then with Rhizobium and PSB cultures to improve nodulation and phosphorus availability.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Soybean"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: Why are my tomato leaves curling and turning yellow?",
+    "a": "This is commonly due to leaf curl virus spread by whiteflies. Remove infected plants, use yellow sticky traps, control whiteflies with neem oil or a recommended insecticide, and plant resistant varieties.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Tomato"
+  },
+  {
+    "q": "Please explain the recommended approach for: Why do my tomatoes have black spots at the bottom?",
+    "a": "This is blossom end rot caused by calcium deficiency or uneven watering. Maintain consistent moisture, mulch, and apply calcium through foliar spray or soil amendment.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Tomato"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: How do I prevent late blight in potato?",
+    "a": "Use certified seed, plant resistant varieties, avoid overhead irrigation, and spray mancozeb as a preventive measure in cool humid weather. Use systemic fungicides when symptoms appear.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Potato"
+  },
+  {
+    "q": "Please explain the recommended approach for: How should I store onions after harvest?",
+    "a": "Cure bulbs in the field or shade for 7-10 days until necks are dry, then store in well-ventilated structures. Keep storage cool, dry, and away from direct sunlight.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Onion"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: My chilli flowers are dropping. Why?",
+    "a": "Flower drop is caused by high temperature, water stress, nutrient imbalance, or thrips and mites. Maintain steady irrigation, apply balanced nutrients including boron, and control sucking pests.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Chilli"
+  },
+  {
+    "q": "Please explain the recommended approach for: How do I control shoot and fruit borer in brinjal?",
+    "a": "Remove and destroy infested shoots and fruits, install pheromone traps, and spray neem-based or recommended insecticides at the early stage.",
+    "l": "en",
+    "c": "Crop Cultivation",
+    "crop": "Brinjal"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: What is NPK and why is it important?",
+    "a": "NPK stands for nitrogen, phosphorus, and potassium. Nitrogen promotes leaf growth, phosphorus supports roots and flowering, and potassium improves grain quality and disease resistance.",
+    "l": "en",
+    "c": "Fertilizer Management",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: How much urea should I apply to wheat?",
+    "a": "Typically around 120 kg nitrogen per hectare in splits, which is about 260 kg urea per hectare. Apply half at sowing and the rest after the first irrigation, adjusting for soil test results.",
+    "l": "en",
+    "c": "Fertilizer Management",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: What is nano urea and is it useful?",
+    "a": "Nano urea is a liquid nitrogen fertilizer applied as a foliar spray. It can reduce the quantity of conventional urea needed, but should be used as per recommended dose and stage.",
+    "l": "en",
+    "c": "Fertilizer Management",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: How do I know if my crop has nitrogen deficiency?",
+    "a": "Older leaves turn pale yellow starting from the tip, growth is stunted, and tillering is poor. Confirm with a soil or leaf test before applying nitrogen.",
+    "l": "en",
+    "c": "Fertilizer Management",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: What are the signs of zinc deficiency?",
+    "a": "Light yellow or white patches between veins on young leaves, shortened internodes, and stunted growth. In rice it shows as khaira disease. Apply zinc sulphate at about 10 kg per acre or a foliar spray.",
+    "l": "en",
+    "c": "Fertilizer Management",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: Can I use compost along with chemical fertilizers?",
+    "a": "Yes. Integrated nutrient management using compost with a reduced dose of chemical fertilizers improves soil health and keeps yields high.",
+    "l": "en",
+    "c": "Fertilizer Management",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: How do I make compost at home?",
+    "a": "Layer dry residues, green waste, and cow dung in a pit or heap, keep it moist, and turn it every 2-3 weeks. It is ready in 2-3 months when it is dark, crumbly, and smells earthy.",
+    "l": "en",
+    "c": "Fertilizer Management",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: What is vermicompost and how do I prepare it?",
+    "a": "Vermicompost is made by earthworms, usually Eisenia fetida, feeding on organic waste in shaded beds. Keep beds moist, avoid direct sun, and harvest in about 45-60 days.",
+    "l": "en",
+    "c": "Fertilizer Management",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: What is drip irrigation and what are its benefits?",
+    "a": "Drip irrigation delivers water directly to the root zone through pipes and emitters. It saves 30-50 percent water, reduces weeds, and increases yield, especially for vegetables, orchards, and sugarcane.",
+    "l": "en",
+    "c": "Irrigation",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: Is there a subsidy for drip or sprinkler irrigation?",
+    "a": "Many states offer subsidies under schemes like PM Krishi Sinchayee Yojana (Per Drop More Crop). Contact your district agriculture or horticulture office for current rates and eligibility.",
+    "l": "en",
+    "c": "Irrigation",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: How do I know when to irrigate my crop?",
+    "a": "Check soil moisture by hand at root depth. If soil does not form a ball when squeezed, irrigate. Also follow crop critical stages such as flowering and grain filling.",
+    "l": "en",
+    "c": "Irrigation",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: What is the best time of day to irrigate?",
+    "a": "Early morning or evening reduces evaporation losses and heat stress on plants.",
+    "l": "en",
+    "c": "Irrigation",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: How can I conserve water on my farm?",
+    "a": "Use mulching, drip or sprinkler systems, farm ponds, rainwater harvesting, laser land levelling, and drought-tolerant crops.",
+    "l": "en",
+    "c": "Irrigation",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: What is mulching and what are its benefits?",
+    "a": "Mulching is covering soil with straw, leaves, or plastic film. It conserves moisture, suppresses weeds, moderates soil temperature, and adds organic matter if organic mulch is used.",
+    "l": "en",
+    "c": "Irrigation",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: What is Integrated Pest Management (IPM)?",
+    "a": "IPM combines crop rotation, resistant varieties, biological control, traps, and need-based pesticide use to keep pests below damaging levels while reducing chemical dependence.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: How do I make neem oil spray?",
+    "a": "Mix 3-5 ml neem oil and 1 ml liquid soap in 1 litre of water. Shake well and spray in the evening on both sides of leaves. It works against aphids, whiteflies, and caterpillars.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: How can I control aphids naturally?",
+    "a": "Spray neem oil or soap water, introduce ladybird beetles, use yellow sticky traps, and avoid excess nitrogen that attracts aphids.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: What are pheromone traps and how are they used?",
+    "a": "They are lure-based traps that attract male insects of specific pests. Install 4-5 traps per acre to monitor pest levels and trigger spray decisions.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: How do I safely use pesticides?",
+    "a": "Use only recommended pesticides at the label dose, wear gloves, mask, and full clothing, spray with the wind, never eat or smoke while spraying, and respect the waiting period before harvest.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: What is the difference between systemic and contact pesticides?",
+    "a": "Contact pesticides kill pests on direct contact with the sprayed surface. Systemic ones are absorbed by the plant and protect it from within, including parts not sprayed.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: How do I control weeds without chemicals?",
+    "a": "Use timely hoeing or hand weeding, mulching, stale seedbed technique, crop rotation, and proper plant spacing to shade out weeds.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: My plant leaves have white powder on them. What is it?",
+    "a": "This is powdery mildew. Spray wettable sulphur or a recommended fungicide, improve air circulation, and avoid overhead watering.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: What are locusts and how should farmers respond?",
+    "a": "Locusts are swarming grasshoppers that destroy crops. Report sightings immediately to the local agriculture office or Locust Warning Organisation, which coordinates control operations.",
+    "l": "en",
+    "c": "Pest and Disease Control",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: How do I choose good quality seeds?",
+    "a": "Buy certified seeds from authorised dealers or government agencies, check the tag for germination percentage, purity, and expiry date, and choose varieties recommended for your region.",
+    "l": "en",
+    "c": "Seeds",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: What is seed treatment and why is it needed?",
+    "a": "Seed treatment coats seeds with fungicide, insecticide, or bio-agents to protect them from soil-borne diseases and pests during germination.",
+    "l": "en",
+    "c": "Seeds",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: How can I check seed germination at home?",
+    "a": "Place 100 seeds between moist cloth or paper, keep warm for 5-7 days, and count the sprouted seeds. Above 85 percent germination is good for most crops.",
+    "l": "en",
+    "c": "Seeds",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: How should I store seeds?",
+    "a": "Dry seeds to safe moisture (about 8-12 percent depending on crop), keep them in clean airtight containers or gunny bags in a cool, dry place, and protect them from rodents and insects.",
+    "l": "en",
+    "c": "Seeds",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: How can I get weather forecasts for my area?",
+    "a": "Use the Meghdoot app, IMD website, Kisan Suvidha app, or SMS advisories from your Krishi Vigyan Kendra for farm-specific forecasts.",
+    "l": "en",
+    "c": "Weather and Climate",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: How do I protect crops from frost?",
+    "a": "Irrigate lightly in the evening before expected frost, use smoke or covers, and grow windbreaks. Avoid sowing sensitive crops too early in winter.",
+    "l": "en",
+    "c": "Weather and Climate",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: What should I do if my crop is damaged by hailstorm or flood?",
+    "a": "Document the damage with photos, inform your insurance provider or agriculture officer within 72 hours, and apply for relief or crop insurance claim.",
+    "l": "en",
+    "c": "Weather and Climate",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: How can I protect crops from heat waves?",
+    "a": "Irrigate frequently, apply mulch, spray potassium nitrate or kaolin where recommended, and sow heat-tolerant varieties earlier.",
+    "l": "en",
+    "c": "Weather and Climate",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: What is PM-KISAN?",
+    "a": "PM-KISAN is a central scheme that provides eligible landholding farmer families income support of Rs 6,000 per year in three instalments directly to their bank accounts. Register on the PM-KISAN portal or at a Common Service Centre.",
+    "l": "en",
+    "c": "Government Schemes",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: What is the Kisan Credit Card (KCC)?",
+    "a": "KCC gives farmers short-term credit for seeds, fertilizers, and other inputs at concessional interest rates. Apply at your bank with land records, identity proof, and photographs.",
+    "l": "en",
+    "c": "Government Schemes",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: What is crop insurance and how do I apply?",
+    "a": "Under Pradhan Mantri Fasal Bima Yojana, farmers pay a small premium to insure crops against natural calamities, pests, and diseases. Enrol through your bank, CSC, or the PMFBY portal before the cut-off date.",
+    "l": "en",
+    "c": "Government Schemes",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: What is the Minimum Support Price (MSP)?",
+    "a": "MSP is the price at which the government agrees to purchase certain crops from farmers, announced before each sowing season to protect farmers from price falls.",
+    "l": "en",
+    "c": "Government Schemes",
+    "crop": "General"
+  },
+  {
+    "q": "Please explain the recommended approach for: What is the Soil Health Card scheme?",
+    "a": "Farmers receive a card with soil nutrient status and fertilizer recommendations for their field, issued free by the government every two years.",
+    "l": "en",
+    "c": "Government Schemes",
+    "crop": "General"
+  },
+  {
+    "q": "What practical steps should I follow for this farming question: What is e-NAM?",
+    "a": "e-NAM is an online trading platform connecting regulated agricultural markets across the country so farmers can sell produce to buyers beyond their local mandi.",
+    "l": "en",
+    "c": "Government Schemes",
+    "crop": "General"
+  },
+  {
+    "q": "ನನ್ನ ಮಣ್ಣಿನ ಗುಣಮಟ್ಟವನ್ನು ಹೇಗೆ ಪರೀಕ್ಷಿಸಬಹುದು?",
+    "a": "ಹೊಲದ 5-10 ಸ್ಥಳಗಳಿಂದ 15 ಸೆಂ.ಮೀ ಆಳದ ಮಣ್ಣಿನ ಮಾದರಿ ಸಂಗ್ರಹಿಸಿ, ಮಿಶ್ರಣ ಮಾಡಿ, ಸುಮಾರು 500 ಗ್ರಾಂ ಅನ್ನು ಸರ್ಕಾರಿ ಅಥವಾ ಖಾಸಗಿ ಮಣ್ಣು ಪರೀಕ್ಷಾ ಪ್ರಯೋಗಾಲಯಕ್ಕೆ ಕಳುಹಿಸಿ. ವರದಿಯಲ್ಲಿ pH, ಸಾವಯವ ಇಂಗಾಲ ಮತ್ತು ಸಾರಜನಕ, ರಂಜಕ, ಪೊಟ್ಯಾಶ್ ಪ್ರಮಾಣ ತಿಳಿಯುತ್ತದೆ; ಅದರ ಆಧಾರದ ಮೇಲೆ ಗೊಬ್ಬರ ಯೋಜನೆ ಮಾಡಬಹುದು.",
+    "l": "kn",
+    "c": "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ನನ್ನ ಮಣ್ಣು ಆಮ್ಲೀಯವಾಗಿದೆ. ಏನು ಮಾಡಬೇಕು?",
+    "a": "ಮಣ್ಣು ಪರೀಕ್ಷೆಯ ಆಧಾರದ ಮೇಲೆ ಕೃಷಿ ಸುಣ್ಣ ಅಥವಾ ಡೊಲೊಮೈಟ್ ಹಾಕಿ, ಸಾಮಾನ್ಯವಾಗಿ ಎಕರೆಗೆ 2-4 ಕ್ವಿಂಟಲ್. ಕಾಂಪೋಸ್ಟ್ ಅಥವಾ ತಿಪ್ಪೆಗೊಬ್ಬರ ಸೇರಿಸಿ ಮತ್ತು ಒಂದು ಹಂಗಾಮಿನ ನಂತರ ಮತ್ತೆ ಪರೀಕ್ಷಿಸಿ.",
+    "l": "kn",
+    "c": "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಕ್ಷಾರೀಯ ಅಥವಾ ಲವಣಯುಕ್ತ ಮಣ್ಣನ್ನು ಹೇಗೆ ಸರಿಪಡಿಸುವುದು?",
+    "a": "ಮಣ್ಣು ಪರೀಕ್ಷೆಯ ಪ್ರಕಾರ ಜಿಪ್ಸಂ ಹಾಕಿ, ಸಾವಯವ ವಸ್ತು ಸೇರಿಸಿ ಮತ್ತು ಉತ್ತಮ ಒಳಚರಂಡಿಯೊಂದಿಗೆ ಉತ್ತಮ ಗುಣಮಟ್ಟದ ನೀರಿನಿಂದ ಲವಣಗಳನ್ನು ತೊಳೆಯಿರಿ. ಸರಿಪಡಿಸುವ ಅವಧಿಯಲ್ಲಿ ಬಾರ್ಲಿ ಅಥವಾ ಸಕ್ಕರೆ ಬೀಟ್‌ನಂತಹ ಲವಣ ಸಹಿಷ್ಣು ಬೆಳೆಗಳನ್ನು ಬೆಳೆಯಿರಿ.",
+    "l": "kn",
+    "c": "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಎಷ್ಟು ಬಾರಿ ಮಣ್ಣು ಪರೀಕ್ಷೆ ಮಾಡಿಸಬೇಕು?",
+    "a": "ಪ್ರತಿ 2-3 ವರ್ಷಗಳಿಗೊಮ್ಮೆ ಪರೀಕ್ಷೆ ಮಾಡಿಸಿ. ತೀವ್ರ ಕೃಷಿ ಮಾಡುತ್ತಿದ್ದರೆ ಅಥವಾ ಇಳುವರಿ ಕಡಿಮೆಯಾಗುತ್ತಿದ್ದರೆ ಪ್ರತಿ ವರ್ಷ ಮಾಡಿಸಿ.",
+    "l": "kn",
+    "c": "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಮಣ್ಣಿನಲ್ಲಿ ಸಾವಯವ ಅಂಶವನ್ನು ಹೇಗೆ ಹೆಚ್ಚಿಸಬಹುದು?",
+    "a": "ಕಾಂಪೋಸ್ಟ್, ತಿಪ್ಪೆಗೊಬ್ಬರ ಅಥವಾ ಎರೆಹುಳು ಗೊಬ್ಬರ ಹಾಕಿ, ಸೆಣಬು, ಡಯಂಚಾದಂತಹ ಹಸಿರೆಲೆ ಗೊಬ್ಬರದ ಬೆಳೆಗಳನ್ನು ಬೆಳೆಯಿರಿ ಮತ್ತು ಬೆಳೆ ಅವಶೇಷಗಳನ್ನು ಸುಡದೆ ಮಣ್ಣಿಗೆ ಸೇರಿಸಿ.",
+    "l": "kn",
+    "c": "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಬೆಳೆ ಪರ್ಯಾಯ (ಬೆಳೆ ಸರದಿ) ಎಂದರೇನು ಮತ್ತು ಅದು ಏಕೆ ಮುಖ್ಯ?",
+    "a": "ಒಂದೇ ಜಮೀನಿನಲ್ಲಿ ವಿವಿಧ ಬೆಳೆಗಳನ್ನು ಒಂದರ ನಂತರ ಒಂದರಂತೆ ಬೆಳೆಯುವುದೇ ಬೆಳೆ ಪರ್ಯಾಯ. ಇದು ಕೀಟ ಮತ್ತು ರೋಗಗಳ ಚಕ್ರವನ್ನು ಮುರಿಯುತ್ತದೆ, ಪೋಷಕಾಂಶ ಬಳಕೆಯನ್ನು ಸಮತೋಲನಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಸುಧಾರಿಸುತ್ತದೆ, ವಿಶೇಷವಾಗಿ ದ್ವಿದಳ ಧಾನ್ಯಗಳನ್ನು ಸೇರಿಸಿದಾಗ.",
+    "l": "kn",
+    "c": "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇಳಿಜಾರು ಹೊಲದಲ್ಲಿ ಮಣ್ಣಿನ ಸವಕಳಿಯನ್ನು ಹೇಗೆ ತಡೆಯುವುದು?",
+    "a": "ಸಮಪಾತಳಿ ಬೇಸಾಯ, ತಾರಸಿ ಬದುಗಳು, ಹುಲ್ಲಿನ ಪಟ್ಟಿಗಳು, ಹೊದಿಕೆ (ಮಲ್ಚಿಂಗ್) ಮತ್ತು ಹೊದಿಕೆ ಬೆಳೆಗಳನ್ನು ಬಳಸಿ. ಭಾರೀ ಮಳೆಯಲ್ಲಿ ಮಣ್ಣನ್ನು ಬೋಳಾಗಿ ಬಿಡಬೇಡಿ.",
+    "l": "kn",
+    "c": "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಹಸಿರೆಲೆ ಗೊಬ್ಬರ ಎಂದರೇನು?",
+    "a": "ಸೆಣಬು, ಡಯಂಚಾ ಅಥವಾ ಅಲಸಂದೆಯಂತಹ ವೇಗವಾಗಿ ಬೆಳೆಯುವ ಬೆಳೆಯನ್ನು ಹೂ ಬಿಡುವ ಮೊದಲು ಉಳುಮೆ ಮಾಡಿ ಮಣ್ಣಿಗೆ ಸೇರಿಸಿ ಸಾರಜನಕ ಮತ್ತು ಸಾವಯವ ವಸ್ತು ಒದಗಿಸುವುದು.",
+    "l": "kn",
+    "c": "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಮರಳು ಮಣ್ಣಿನಲ್ಲಿ ಯಾವ ಬೆಳೆ ಬೆಳೆಯಬಹುದು?",
+    "a": "ಕಡಲೆಕಾಯಿ, ಕಲ್ಲಂಗಡಿ, ಸಜ್ಜೆ, ಕ್ಯಾರೆಟ್ ಮತ್ತು ಅಲಸಂದೆ ಮರಳು ಮಣ್ಣಿನಲ್ಲಿ ಚೆನ್ನಾಗಿ ಬೆಳೆಯುತ್ತವೆ. ಮರಳು ಮಣ್ಣು ನೀರು ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳುವುದಿಲ್ಲವಾದ್ದರಿಂದ ಸಾವಯವ ವಸ್ತು ಸೇರಿಸಿ ಮತ್ತು ಆಗಾಗ್ಗೆ ನೀರು ಹಾಯಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಆಯ್ಕೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಜೇಡಿ ಮಣ್ಣಿಗೆ ಯಾವ ಬೆಳೆಗಳು ಸೂಕ್ತ?",
+    "a": "ಭತ್ತ, ಗೋಧಿ, ಹತ್ತಿ, ಕಬ್ಬು ಮತ್ತು ಸೋಯಾಬೀನ್ ಜೇಡಿ ಮಣ್ಣಿನಲ್ಲಿ ಚೆನ್ನಾಗಿ ಬೆಳೆಯುತ್ತವೆ, ಏಕೆಂದರೆ ಅದು ನೀರು ಮತ್ತು ಪೋಷಕಾಂಶಗಳನ್ನು ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳುತ್ತದೆ. ನೀರು ನಿಲ್ಲದಂತೆ ಒಳಚರಂಡಿ ವ್ಯವಸ್ಥೆ ಮಾಡಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಆಯ್ಕೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಒಣ ಪ್ರದೇಶಗಳಿಗೆ ಕಡಿಮೆ ನೀರು ಬೇಕಾಗುವ ಬೆಳೆಗಳು ಯಾವುವು?",
+    "a": "ಸಿರಿಧಾನ್ಯಗಳು (ಸಜ್ಜೆ, ಜೋಳ, ರಾಗಿ), ಕಡಲೆ ಮತ್ತು ಮಡಿಕೆ ಕಾಳು ಮುಂತಾದ ಬೇಳೆಕಾಳುಗಳು, ಎಳ್ಳು ಮತ್ತು ಹರಳು ಬರ ಸಹಿಷ್ಣು ಬೆಳೆಗಳಾಗಿದ್ದು ಕಡಿಮೆ ಮಳೆಯ ಪ್ರದೇಶಗಳಿಗೆ ಸೂಕ್ತ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಆಯ್ಕೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಅಂತರ ಬೆಳೆ ಎಂದರೇನು ಮತ್ತು ಯಾವ ಸಂಯೋಜನೆಗಳು ಉತ್ತಮ?",
+    "a": "ಎರಡು ಅಥವಾ ಹೆಚ್ಚು ಬೆಳೆಗಳನ್ನು ಒಟ್ಟಿಗೆ ಬೆಳೆಯುವುದೇ ಅಂತರ ಬೆಳೆ. ಮೆಕ್ಕೆಜೋಳದ ಜೊತೆ ಅಲಸಂದೆ, ಹತ್ತಿಯ ಜೊತೆ ಹೆಸರುಕಾಳು, ಕಬ್ಬಿನ ಜೊತೆ ಈರುಳ್ಳಿ ಅಥವಾ ಆಲೂಗಡ್ಡೆ ಉತ್ತಮ ಸಂಯೋಜನೆಗಳು.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಆಯ್ಕೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಒಂದು ಎಕರೆ ಸಣ್ಣ ಜಮೀನಿನಲ್ಲಿ ಉತ್ತಮ ಆದಾಯಕ್ಕಾಗಿ ಯಾವ ಬೆಳೆ ಉತ್ತಮ?",
+    "a": "ತರಕಾರಿ, ಹೂವು, ಸಾಂಬಾರ ಪದಾರ್ಥ ಮತ್ತು ಅಣಬೆ ಏಕದಳ ಧಾನ್ಯಗಳಿಗಿಂತ ಎಕರೆಗೆ ಹೆಚ್ಚು ಆದಾಯ ನೀಡುತ್ತವೆ. ಸ್ಥಳೀಯ ಮಾರುಕಟ್ಟೆ ಬೇಡಿಕೆ, ನೀರಿನ ಲಭ್ಯತೆ ಮತ್ತು ನಿಮ್ಮ ಅನುಭವದ ಆಧಾರದ ಮೇಲೆ ಆರಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಆಯ್ಕೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಮುಖ್ಯ ಬೆಳೆ ಹಂಗಾಮುಗಳು ಯಾವುವು?",
+    "a": "ಖಾರಿಫ್ (ಮುಂಗಾರು) ಬೆಳೆಗಳನ್ನು ಮಳೆಗಾಲದಲ್ಲಿ (ಜೂನ್-ಜುಲೈ) ಬಿತ್ತಿ ಅಕ್ಟೋಬರ್-ನವೆಂಬರ್‌ನಲ್ಲಿ ಕೊಯ್ಲು ಮಾಡಲಾಗುತ್ತದೆ. ರಬಿ (ಹಿಂಗಾರು) ಬೆಳೆಗಳನ್ನು ಅಕ್ಟೋಬರ್-ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಬಿತ್ತಿ ಮಾರ್ಚ್-ಏಪ್ರಿಲ್‌ನಲ್ಲಿ ಕೊಯ್ಲು ಮಾಡಲಾಗುತ್ತದೆ. ಜೈದ್ (ಬೇಸಿಗೆ) ಬೆಳೆಗಳನ್ನು ಮಾರ್ಚ್‌ನಿಂದ ಜೂನ್ ನಡುವೆ ಬೆಳೆಯಲಾಗುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಆಯ್ಕೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಗೋಧಿಯನ್ನು ಯಾವಾಗ ಬಿತ್ತಬೇಕು?",
+    "a": "ಉತ್ತರ ಭಾರತದಲ್ಲಿ ಸಕಾಲ ಬಿತ್ತನೆಗೆ ನವೆಂಬರ್ ಮೊದಲ ವಾರದಿಂದ ಮೂರನೇ ವಾರದವರೆಗೆ ಬಿತ್ತಿ. ಡಿಸೆಂಬರ್ ಆರಂಭದ ನಂತರದ ತಡ ಬಿತ್ತನೆ ಇಳುವರಿ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಗೋಧಿ"
+  },
+  {
+    "q": "ಗೋಧಿಗೆ ಬೀಜದ ಪ್ರಮಾಣ ಎಷ್ಟು?",
+    "a": "ಸಕಾಲ ಬಿತ್ತನೆಗೆ ಎಕರೆಗೆ ಸುಮಾರು 40 ಕೆ.ಜಿ (ಹೆಕ್ಟೇರಿಗೆ 100 ಕೆ.ಜಿ). ತಡ ಬಿತ್ತನೆಗೆ ಎಕರೆಗೆ 50 ಕೆ.ಜಿ ಬಳಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಗೋಧಿ"
+  },
+  {
+    "q": "ಗೋಧಿಗೆ ಎಷ್ಟು ಬಾರಿ ನೀರು ಹಾಯಿಸಬೇಕು?",
+    "a": "ಸಾಮಾನ್ಯವಾಗಿ 4-6 ಬಾರಿ. ಕಿರೀಟ ಬೇರು ಹೊರಹೊಮ್ಮುವ ಹಂತ (ಬಿತ್ತನೆಯ 20-25 ದಿನಗಳ ನಂತರ), ತೆಂಡೆ ಒಡೆಯುವ ಹಂತ, ಹೂ ಬಿಡುವ ಹಂತ ಮತ್ತು ಕಾಳು ತುಂಬುವ ಹಂತಗಳು ಅತ್ಯಂತ ನಿರ್ಣಾಯಕ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಗೋಧಿ"
+  },
+  {
+    "q": "ಗೋಧಿಯಲ್ಲಿ ಹಳದಿ ತುಕ್ಕು ರೋಗವನ್ನು ಹೇಗೆ ನಿಯಂತ್ರಿಸುವುದು?",
+    "a": "ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಬೆಳೆಯಿರಿ, ಹೆಚ್ಚುವರಿ ಸಾರಜನಕ ತಪ್ಪಿಸಿ, ಜನವರಿ-ಫೆಬ್ರವರಿಯಲ್ಲಿ ಗಮನಿಸುತ್ತಿರಿ. ಎಲೆಗಳ ಮೇಲೆ ಹಳದಿ ಪಟ್ಟೆಗಳು ಕಂಡುಬಂದರೆ ಶಿಫಾರಸು ಮಾಡಿದ ಶಿಲೀಂಧ್ರನಾಶಕ (ಉದಾ: ಪ್ರೊಪಿಕೊನಜೋಲ್) ಅನ್ನು ಲೇಬಲ್ ಪ್ರಕಾರ ಸಿಂಪಡಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಗೋಧಿ"
+  },
+  {
+    "q": "ಭತ್ತದ ಸಸಿಗಳನ್ನು ನಾಟಿ ಮಾಡಲು ಉತ್ತಮ ಸಮಯ ಯಾವುದು?",
+    "a": "21-30 ದಿನಗಳ ಸಸಿಗಳನ್ನು ನಾಟಿ ಮಾಡಿ, ಮುಂಗಾರು ಆರಂಭವನ್ನು ಅವಲಂಬಿಸಿ ಸಾಮಾನ್ಯವಾಗಿ ಜೂನ್-ಜುಲೈನಲ್ಲಿ. ಪ್ರತಿ ಗುಂಪಿಗೆ 2-3 ಸಸಿಗಳನ್ನು ನೆಡಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಭತ್ತ"
+  },
+  {
+    "q": "ಭತ್ತಕ್ಕೆ ಎಷ್ಟು ನೀರು ಬೇಕು ಮತ್ತು ಅದನ್ನು ಹೇಗೆ ಉಳಿಸಬಹುದು?",
+    "a": "ಸಾಂಪ್ರದಾಯಿಕ ನೀರು ನಿಲ್ಲಿಸುವ ಭತ್ತಕ್ಕೆ 1,200-1,500 ಮಿ.ಮೀ ನೀರು ಬೇಕು. ಒಣ-ಒದ್ದೆ ಪರ್ಯಾಯ ನೀರಾವರಿ, ನೇರ ಬಿತ್ತನೆ ಭತ್ತ ಮತ್ತು SRI ವಿಧಾನದಿಂದ ನೀರಿನ ಬಳಕೆಯನ್ನು ಶೇ. 25-40 ರಷ್ಟು ಕಡಿಮೆ ಮಾಡಬಹುದು.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಭತ್ತ"
+  },
+  {
+    "q": "ಭತ್ತದ SRI ಕೃಷಿ ವಿಧಾನ ಎಂದರೇನು?",
+    "a": "ಶ್ರೀ ಪದ್ಧತಿ (System of Rice Intensification) ಯಲ್ಲಿ ಎಳೆಯ (8-12 ದಿನಗಳ) ಒಂದೊಂದೇ ಸಸಿಯನ್ನು ವಿಶಾಲ ಅಂತರದಲ್ಲಿ ನೆಟ್ಟು, ಮಧ್ಯಂತರ ನೀರಾವರಿ ಮಾಡಿ ಕೋನೋವೀಡರ್‌ನಿಂದ ಕಳೆ ತೆಗೆಯಲಾಗುತ್ತದೆ. ಇದರಿಂದ ಕಡಿಮೆ ಬೀಜ ಮತ್ತು ನೀರಿನಲ್ಲಿ ಹೆಚ್ಚು ಇಳುವರಿ ಸಿಗುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಭತ್ತ"
+  },
+  {
+    "q": "ನನ್ನ ಭತ್ತದ ಎಲೆಗಳ ಮೇಲೆ ವಜ್ರಾಕಾರದ ಚುಕ್ಕೆಗಳಿವೆ. ಸಮಸ್ಯೆ ಏನು?",
+    "a": "ಇದು ಬೆಂಕಿ ರೋಗ (ಬ್ಲಾಸ್ಟ್) ಆಗಿರಬಹುದು. ಹೆಚ್ಚುವರಿ ಸಾರಜನಕ ತಪ್ಪಿಸಿ, ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಬಳಸಿ, ಲಕ್ಷಣಗಳು ಕಂಡಾಗ ಲೇಬಲ್ ಶಿಫಾರಸಿನಂತೆ ಟ್ರೈಸೈಕ್ಲಜೋಲ್ ಸಿಂಪಡಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಭತ್ತ"
+  },
+  {
+    "q": "ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಯಾವ ಅಂತರ ಬಳಸಬೇಕು?",
+    "a": "ಸಾಲುಗಳ ನಡುವೆ 60 ಸೆಂ.ಮೀ ಮತ್ತು ಗಿಡಗಳ ನಡುವೆ 20-25 ಸೆಂ.ಮೀ ಅಂತರ ಇಡಿ. ತಳಿಯ ಶಿಫಾರಸಿನಂತೆ ಎಕರೆಗೆ ಸುಮಾರು 30,000-33,000 ಗಿಡಗಳು ಇರಬೇಕು.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಮೆಕ್ಕೆಜೋಳ"
+  },
+  {
+    "q": "ಮೆಕ್ಕೆಜೋಳದಲ್ಲಿ ಸೈನಿಕ ಹುಳುವನ್ನು (ಫಾಲ್ ಆರ್ಮಿವರ್ಮ್) ಹೇಗೆ ನಿಯಂತ್ರಿಸುವುದು?",
+    "a": "ಬೇಗನೆ ಹೊಲವನ್ನು ಪರಿಶೀಲಿಸಿ, ಮೊಟ್ಟೆಯ ಗುಂಪುಗಳನ್ನು ಕೈಯಿಂದ ತೆಗೆಯಿರಿ, ಆರಂಭಿಕ ಹಂತದಲ್ಲಿ ಬೇವಿನ ಆಧಾರಿತ ಉತ್ಪನ್ನ ಬಳಸಿ. ಹಾನಿ ಮಿತಿ ಮೀರಿದರೆ ಎಮಾಮೆಕ್ಟಿನ್ ಬೆಂಜೊಯೇಟ್ ಅಥವಾ ಸ್ಪೈನೆಟೊರಾಮ್‌ನಂತಹ ಶಿಫಾರಸು ಮಾಡಿದ ಕೀಟನಾಶಕವನ್ನು ಬೆಳಿಗ್ಗೆ ಅಥವಾ ಸಂಜೆ ಸುಳಿಯೊಳಗೆ ಸಿಂಪಡಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಮೆಕ್ಕೆಜೋಳ"
+  },
+  {
+    "q": "ಹತ್ತಿಯಲ್ಲಿ ಗುಲಾಬಿ ಕಾಯಿಕೊರಕವನ್ನು ಹೇಗೆ ನಿರ್ವಹಿಸುವುದು?",
+    "a": "ಮೇಲ್ವಿಚಾರಣೆಗೆ ಲೈಂಗಿಕ ಆಕರ್ಷಕ (ಫೆರೋಮೋನ್) ಬಲೆ ಬಳಸಿ, ತೀರಾ ಬೇಗ ಅಥವಾ ತಡವಾಗಿ ಬಿತ್ತನೆ ತಪ್ಪಿಸಿ, ಕೊಯ್ಲಿನ ನಂತರ ಬೆಳೆ ಅವಶೇಷಗಳನ್ನು ನಾಶಮಾಡಿ ಮತ್ತು ಮಿತಿ ಮೀರಿದಾಗ ಮಾತ್ರ ಶಿಫಾರಸು ಮಾಡಿದ ಸಿಂಪರಣೆ ಮಾಡಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಹತ್ತಿ"
+  },
+  {
+    "q": "ಹತ್ತಿಗೆ ಸರಿಯಾದ ಅಂತರ ಎಷ್ಟು?",
+    "a": "ತಳಿ ಮತ್ತು ಮಣ್ಣಿನ ಮೇಲೆ ಅವಲಂಬಿತ; ಸಾಮಾನ್ಯವಾಗಿ ಹೈಬ್ರಿಡ್‌ಗಳಿಗೆ 90 x 60 ಸೆಂ.ಮೀ ಮತ್ತು ಕುಬ್ಜ ತಳಿಗಳಿಗೆ 60 x 30 ಸೆಂ.ಮೀ. ನಿಮ್ಮ ಸ್ಥಳೀಯ ಕೃಷಿ ವಿಶ್ವವಿದ್ಯಾಲಯದ ಶಿಫಾರಸನ್ನು ಅನುಸರಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಹತ್ತಿ"
+  },
+  {
+    "q": "ಕಬ್ಬು ನಾಟಿಗೆ ಯಾವ ವಿಧಾನ ಉತ್ತಮ?",
+    "a": "ಒಂದು ಕಣ್ಣಿನ ತುಂಡುಗಳೊಂದಿಗೆ ರಿಂಗ್-ಪಿಟ್ ಮತ್ತು ಕಂದಕ ನಾಟಿ ವಿಧಾನ ಉತ್ತಮ ಮೊಳಕೆ ಮತ್ತು ತೆಂಡೆ ನೀಡುತ್ತದೆ. ನಾಟಿಗೆ ಮೊದಲು ತುಂಡುಗಳನ್ನು ಶಿಲೀಂಧ್ರನಾಶಕದಿಂದ ಉಪಚರಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಕಬ್ಬು"
+  },
+  {
+    "q": "ಕಬ್ಬಿನಲ್ಲಿ ಕೆಂಪು ಕೊಳೆ ರೋಗವನ್ನು ಹೇಗೆ ನಿಯಂತ್ರಿಸುವುದು?",
+    "a": "ನಿರೋಧಕ ತಳಿಗಳ ರೋಗಮುಕ್ತ ತುಂಡುಗಳನ್ನು ಬಳಸಿ, ತುಂಡುಗಳನ್ನು ಶಿಲೀಂಧ್ರನಾಶಕದಿಂದ ಉಪಚರಿಸಿ, ರೋಗ ಬಾಧಿತ ಗಿಡಗುಂಪುಗಳನ್ನು ಕಿತ್ತು ಸುಟ್ಟುಹಾಕಿ ಮತ್ತು ರೋಗಪೀಡಿತ ಬೆಳೆಯ ಕುಂಡಿ (ರೇಟೂನ್) ಬೆಳೆಯನ್ನು ತಪ್ಪಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಕಬ್ಬು"
+  },
+  {
+    "q": "ಕಡಲೆಯನ್ನು ಯಾವಾಗ ಬಿತ್ತಬೇಕು?",
+    "a": "ಮಳೆ ಆಶ್ರಿತ ಪರಿಸ್ಥಿತಿಯಲ್ಲಿ ಅಕ್ಟೋಬರ್ ಮಧ್ಯದಿಂದ ನವೆಂಬರ್ ಮಧ್ಯದವರೆಗೆ ಬಿತ್ತಿ. ರೈಜೋಬಿಯಂ ಜೀವಾಣು ಮತ್ತು ಶಿಲೀಂಧ್ರನಾಶಕದಿಂದ ಉಪಚರಿಸಿದ ಎಕರೆಗೆ 30-35 ಕೆ.ಜಿ ಬೀಜ ಬಳಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಕಡಲೆ"
+  },
+  {
+    "q": "ಬಿತ್ತನೆಗೆ ಮೊದಲು ಸೋಯಾಬೀನ್ ಬೀಜಗಳನ್ನು ಹೇಗೆ ಉಪಚರಿಸುವುದು?",
+    "a": "ಮೊದಲು ಥೈರಾಮ್ ಅಥವಾ ಕಾರ್ಬೆಂಡಜಿಮ್ ಶಿಲೀಂಧ್ರನಾಶಕದಿಂದ, ನಂತರ ಬೇರುಗಂಟು ಹೆಚ್ಚಿಸಲು ರೈಜೋಬಿಯಂ ಮತ್ತು ರಂಜಕ ಲಭ್ಯತೆ ಹೆಚ್ಚಿಸಲು PSB ಜೀವಾಣುಗಳಿಂದ ಉಪಚರಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಸೋಯಾಬೀನ್"
+  },
+  {
+    "q": "ನನ್ನ ಟೊಮೆಟೊ ಎಲೆಗಳು ಮುದುರಿಕೊಂಡು ಹಳದಿಯಾಗುತ್ತಿವೆ. ಏಕೆ?",
+    "a": "ಇದು ಸಾಮಾನ್ಯವಾಗಿ ಬಿಳಿ ನೊಣದಿಂದ ಹರಡುವ ಎಲೆ ಮುದುರು ವೈರಸ್ ರೋಗ. ಬಾಧಿತ ಗಿಡಗಳನ್ನು ತೆಗೆಯಿರಿ, ಹಳದಿ ಅಂಟು ಬಲೆ ಬಳಸಿ, ಬೇವಿನ ಎಣ್ಣೆ ಅಥವಾ ಶಿಫಾರಸು ಮಾಡಿದ ಕೀಟನಾಶಕದಿಂದ ಬಿಳಿ ನೊಣ ನಿಯಂತ್ರಿಸಿ ಮತ್ತು ನಿರೋಧಕ ತಳಿಗಳನ್ನು ನೆಡಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಟೊಮೆಟೊ"
+  },
+  {
+    "q": "ನನ್ನ ಟೊಮೆಟೊ ಕಾಯಿಗಳ ಕೆಳಭಾಗದಲ್ಲಿ ಕಪ್ಪು ಕಲೆಗಳು ಏಕೆ ಬರುತ್ತಿವೆ?",
+    "a": "ಇದು ಕ್ಯಾಲ್ಸಿಯಂ ಕೊರತೆ ಅಥವಾ ಅಸಮ ನೀರಾವರಿಯಿಂದ ಬರುವ ಕಾಯಿ ತುದಿ ಕೊಳೆ ರೋಗ. ಸ್ಥಿರವಾದ ತೇವಾಂಶ ಕಾಪಾಡಿ, ಹೊದಿಕೆ ಹಾಕಿ ಮತ್ತು ಎಲೆ ಸಿಂಪರಣೆ ಅಥವಾ ಮಣ್ಣಿನ ಮೂಲಕ ಕ್ಯಾಲ್ಸಿಯಂ ಒದಗಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಟೊಮೆಟೊ"
+  },
+  {
+    "q": "ಆಲೂಗಡ್ಡೆಯಲ್ಲಿ ಎಲೆ ಅಂಗಮಾರಿ (ಲೇಟ್ ಬ್ಲೈಟ್) ರೋಗವನ್ನು ಹೇಗೆ ತಡೆಯುವುದು?",
+    "a": "ಪ್ರಮಾಣೀಕೃತ ಬೀಜ ಬಳಸಿ, ನಿರೋಧಕ ತಳಿಗಳನ್ನು ನೆಡಿ, ಮೇಲಿನಿಂದ ನೀರು ಸಿಂಪಡಿಸುವುದನ್ನು ತಪ್ಪಿಸಿ ಮತ್ತು ತಂಪಾದ ತೇವಭರಿತ ಹವೆಯಲ್ಲಿ ತಡೆಗಟ್ಟುವ ಕ್ರಮವಾಗಿ ಮ್ಯಾಂಕೋಜೆಬ್ ಸಿಂಪಡಿಸಿ. ಲಕ್ಷಣ ಕಂಡಾಗ ಅಂತರ್ವ್ಯಾಪಿ ಶಿಲೀಂಧ್ರನಾಶಕ ಬಳಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಆಲೂಗಡ್ಡೆ"
+  },
+  {
+    "q": "ಕೊಯ್ಲಿನ ನಂತರ ಈರುಳ್ಳಿಯನ್ನು ಹೇಗೆ ಸಂಗ್ರಹಿಸಬೇಕು?",
+    "a": "ಕುತ್ತಿಗೆ ಒಣಗುವವರೆಗೆ 7-10 ದಿನ ಹೊಲದಲ್ಲಿ ಅಥವಾ ನೆರಳಿನಲ್ಲಿ ಒಣಗಿಸಿ, ನಂತರ ಗಾಳಿಯಾಡುವ ಕಟ್ಟಡಗಳಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ. ಸಂಗ್ರಹ ಸ್ಥಳ ತಂಪಾಗಿ, ಒಣಗಿ, ನೇರ ಬಿಸಿಲಿನಿಂದ ದೂರವಿರಲಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಈರುಳ್ಳಿ"
+  },
+  {
+    "q": "ನನ್ನ ಮೆಣಸಿನಕಾಯಿ ಹೂವುಗಳು ಉದುರುತ್ತಿವೆ. ಏಕೆ?",
+    "a": "ಹೆಚ್ಚು ಉಷ್ಣಾಂಶ, ನೀರಿನ ಕೊರತೆ, ಪೋಷಕಾಂಶ ಅಸಮತೋಲನ ಅಥವಾ ಥ್ರಿಪ್ಸ್ ಮತ್ತು ನುಸಿ ಕೀಟಗಳಿಂದ ಹೂ ಉದುರುತ್ತದೆ. ನಿಯಮಿತ ನೀರಾವರಿ ಮಾಡಿ, ಬೋರಾನ್ ಸೇರಿದಂತೆ ಸಮತೋಲಿತ ಪೋಷಕಾಂಶ ನೀಡಿ ಮತ್ತು ರಸ ಹೀರುವ ಕೀಟಗಳನ್ನು ನಿಯಂತ್ರಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಮೆಣಸಿನಕಾಯಿ"
+  },
+  {
+    "q": "ಬದನೆಕಾಯಿಯಲ್ಲಿ ಕಾಂಡ ಮತ್ತು ಕಾಯಿ ಕೊರಕವನ್ನು ಹೇಗೆ ನಿಯಂತ್ರಿಸುವುದು?",
+    "a": "ಬಾಧಿತ ಕುಡಿಗಳು ಮತ್ತು ಕಾಯಿಗಳನ್ನು ತೆಗೆದು ನಾಶಮಾಡಿ, ಫೆರೋಮೋನ್ ಬಲೆ ಅಳವಡಿಸಿ ಮತ್ತು ಆರಂಭಿಕ ಹಂತದಲ್ಲೇ ಬೇವು ಆಧಾರಿತ ಅಥವಾ ಶಿಫಾರಸು ಮಾಡಿದ ಕೀಟನಾಶಕ ಸಿಂಪಡಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಬದನೆಕಾಯಿ"
+  },
+  {
+    "q": "NPK ಎಂದರೇನು ಮತ್ತು ಅದು ಏಕೆ ಮುಖ್ಯ?",
+    "a": "NPK ಎಂದರೆ ಸಾರಜನಕ (N), ರಂಜಕ (P) ಮತ್ತು ಪೊಟ್ಯಾಶ್ (K). ಸಾರಜನಕ ಎಲೆ ಬೆಳವಣಿಗೆಗೆ, ರಂಜಕ ಬೇರು ಮತ್ತು ಹೂ ಬಿಡುವಿಕೆಗೆ, ಪೊಟ್ಯಾಶ್ ಕಾಳಿನ ಗುಣಮಟ್ಟ ಮತ್ತು ರೋಗ ನಿರೋಧಕತೆಗೆ ಸಹಕಾರಿ.",
+    "l": "kn",
+    "c": "ರಸಗೊಬ್ಬರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಗೋಧಿಗೆ ಎಷ್ಟು ಯೂರಿಯಾ ಹಾಕಬೇಕು?",
+    "a": "ಸಾಮಾನ್ಯವಾಗಿ ಹೆಕ್ಟೇರಿಗೆ ಸುಮಾರು 120 ಕೆ.ಜಿ ಸಾರಜನಕ ಹಂತ ಹಂತವಾಗಿ, ಅಂದರೆ ಸುಮಾರು 260 ಕೆ.ಜಿ ಯೂರಿಯಾ. ಅರ್ಧದಷ್ಟನ್ನು ಬಿತ್ತನೆ ವೇಳೆ ಮತ್ತು ಉಳಿದದ್ದನ್ನು ಮೊದಲ ನೀರಾವರಿಯ ನಂತರ ಹಾಕಿ; ಮಣ್ಣು ಪರೀಕ್ಷೆಯ ಪ್ರಕಾರ ಹೊಂದಿಸಿ.",
+    "l": "kn",
+    "c": "ರಸಗೊಬ್ಬರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ನ್ಯಾನೋ ಯೂರಿಯಾ ಎಂದರೇನು ಮತ್ತು ಅದು ಉಪಯುಕ್ತವೇ?",
+    "a": "ನ್ಯಾನೋ ಯೂರಿಯಾ ಎಲೆಗಳ ಮೇಲೆ ಸಿಂಪಡಿಸುವ ದ್ರವ ಸಾರಜನಕ ಗೊಬ್ಬರ. ಇದು ಸಾಮಾನ್ಯ ಯೂರಿಯಾ ಬಳಕೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಸಹಕಾರಿ, ಆದರೆ ಶಿಫಾರಸು ಮಾಡಿದ ಪ್ರಮಾಣ ಮತ್ತು ಬೆಳೆಯ ಹಂತದಲ್ಲಿ ಮಾತ್ರ ಬಳಸಬೇಕು.",
+    "l": "kn",
+    "c": "ರಸಗೊಬ್ಬರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ನನ್ನ ಬೆಳೆಗೆ ಸಾರಜನಕ ಕೊರತೆ ಇದೆಯೇ ಎಂದು ಹೇಗೆ ತಿಳಿಯುವುದು?",
+    "a": "ಹಳೆಯ ಎಲೆಗಳು ತುದಿಯಿಂದ ಮಸುಕಾದ ಹಳದಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗುತ್ತವೆ, ಬೆಳವಣಿಗೆ ಕುಂಠಿತವಾಗುತ್ತದೆ ಮತ್ತು ತೆಂಡೆ ಕಡಿಮೆಯಾಗುತ್ತದೆ. ಸಾರಜನಕ ಹಾಕುವ ಮೊದಲು ಮಣ್ಣು ಅಥವಾ ಎಲೆ ಪರೀಕ್ಷೆಯಿಂದ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+    "l": "kn",
+    "c": "ರಸಗೊಬ್ಬರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಸತುವಿನ ಕೊರತೆಯ ಲಕ್ಷಣಗಳು ಯಾವುವು?",
+    "a": "ಎಳೆಯ ಎಲೆಗಳ ನರಗಳ ನಡುವೆ ತಿಳಿ ಹಳದಿ ಅಥವಾ ಬಿಳಿ ಮಚ್ಚೆಗಳು, ಗಿಣ್ಣುಗಳ ನಡುವೆ ಅಂತರ ಕಡಿಮೆ ಮತ್ತು ಕುಂಠಿತ ಬೆಳವಣಿಗೆ. ಭತ್ತದಲ್ಲಿ ಇದು ಖೈರಾ ರೋಗವಾಗಿ ಕಾಣುತ್ತದೆ. ಎಕರೆಗೆ ಸುಮಾರು 10 ಕೆ.ಜಿ ಜಿಂಕ್ ಸಲ್ಫೇಟ್ ಅಥವಾ ಎಲೆ ಸಿಂಪರಣೆ ಮಾಡಿ.",
+    "l": "kn",
+    "c": "ರಸಗೊಬ್ಬರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ರಾಸಾಯನಿಕ ಗೊಬ್ಬರದ ಜೊತೆ ಕಾಂಪೋಸ್ಟ್ ಬಳಸಬಹುದೇ?",
+    "a": "ಹೌದು. ಕಡಿಮೆ ಪ್ರಮಾಣದ ರಾಸಾಯನಿಕ ಗೊಬ್ಬರದ ಜೊತೆ ಕಾಂಪೋಸ್ಟ್ ಬಳಸುವ ಸಮಗ್ರ ಪೋಷಕಾಂಶ ನಿರ್ವಹಣೆ ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಸುಧಾರಿಸಿ ಇಳುವರಿಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ರಸಗೊಬ್ಬರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಮನೆಯಲ್ಲಿ ಕಾಂಪೋಸ್ಟ್ ಹೇಗೆ ತಯಾರಿಸುವುದು?",
+    "a": "ಗುಂಡಿ ಅಥವಾ ರಾಶಿಯಲ್ಲಿ ಒಣ ಅವಶೇಷಗಳು, ಹಸಿರು ತ್ಯಾಜ್ಯ ಮತ್ತು ಸೆಗಣಿಯನ್ನು ಪದರ ಪದರವಾಗಿ ಹಾಕಿ, ತೇವ ಕಾಪಾಡಿ ಮತ್ತು 2-3 ವಾರಗಳಿಗೊಮ್ಮೆ ತಿರುಗಿಸಿ. ಗಾಢ ಬಣ್ಣ, ಪುಡಿಯಾದ ರೂಪ ಮತ್ತು ಮಣ್ಣಿನ ವಾಸನೆ ಬಂದಾಗ 2-3 ತಿಂಗಳಲ್ಲಿ ಸಿದ್ಧವಾಗುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ರಸಗೊಬ್ಬರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಎರೆಹುಳು ಗೊಬ್ಬರ ಎಂದರೇನು ಮತ್ತು ಅದನ್ನು ಹೇಗೆ ತಯಾರಿಸುವುದು?",
+    "a": "ನೆರಳಿನ ಪಾತಿಗಳಲ್ಲಿ ಸಾವಯವ ತ್ಯಾಜ್ಯ ತಿಂದು ಎರೆಹುಳುಗಳು (ಸಾಮಾನ್ಯವಾಗಿ ಐಸೇನಿಯಾ ಫೆಟಿಡಾ) ತಯಾರಿಸುವ ಗೊಬ್ಬರವೇ ಎರೆಹುಳು ಗೊಬ್ಬರ. ಪಾತಿಗಳನ್ನು ತೇವವಾಗಿಡಿ, ನೇರ ಬಿಸಿಲಿನಿಂದ ರಕ್ಷಿಸಿ ಮತ್ತು ಸುಮಾರು 45-60 ದಿನಗಳಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ.",
+    "l": "kn",
+    "c": "ರಸಗೊಬ್ಬರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಹನಿ ನೀರಾವರಿ ಎಂದರೇನು ಮತ್ತು ಅದರ ಪ್ರಯೋಜನಗಳೇನು?",
+    "a": "ಹನಿ ನೀರಾವರಿಯಲ್ಲಿ ಪೈಪ್ ಮತ್ತು ಡ್ರಿಪ್ಪರ್‌ಗಳ ಮೂಲಕ ನೇರವಾಗಿ ಬೇರು ವಲಯಕ್ಕೆ ನೀರು ಕೊಡಲಾಗುತ್ತದೆ. ಇದು ಶೇ. 30-50 ನೀರು ಉಳಿಸುತ್ತದೆ, ಕಳೆ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ ಮತ್ತು ಇಳುವರಿ ಹೆಚ್ಚಿಸುತ್ತದೆ, ವಿಶೇಷವಾಗಿ ತರಕಾರಿ, ತೋಟಗಾರಿಕೆ ಮತ್ತು ಕಬ್ಬಿಗೆ.",
+    "l": "kn",
+    "c": "ನೀರಾವರಿ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಹನಿ ಅಥವಾ ತುಂತುರು ನೀರಾವರಿಗೆ ಸಹಾಯಧನ ಇದೆಯೇ?",
+    "a": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಕೃಷಿ ಸಿಂಚಾಯಿ ಯೋಜನೆ (ಪರ್ ಡ್ರಾಪ್ ಮೋರ್ ಕ್ರಾಪ್) ಯಂತಹ ಯೋಜನೆಗಳ ಅಡಿಯಲ್ಲಿ ಅನೇಕ ರಾಜ್ಯಗಳು ಸಹಾಯಧನ ನೀಡುತ್ತವೆ. ಪ್ರಸ್ತುತ ದರ ಮತ್ತು ಅರ್ಹತೆಗಾಗಿ ನಿಮ್ಮ ಜಿಲ್ಲಾ ಕೃಷಿ ಅಥವಾ ತೋಟಗಾರಿಕಾ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "l": "kn",
+    "c": "ನೀರಾವರಿ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ನನ್ನ ಬೆಳೆಗೆ ಯಾವಾಗ ನೀರು ಹಾಯಿಸಬೇಕು ಎಂದು ಹೇಗೆ ತಿಳಿಯುವುದು?",
+    "a": "ಬೇರಿನ ಆಳದಲ್ಲಿ ಮಣ್ಣನ್ನು ಕೈಯಿಂದ ಹಿಸುಕಿ ತೇವಾಂಶ ಪರೀಕ್ಷಿಸಿ. ಮಣ್ಣು ಉಂಡೆಯಾಗದಿದ್ದರೆ ನೀರು ಹಾಯಿಸಿ. ಹೂ ಬಿಡುವ ಮತ್ತು ಕಾಳು ತುಂಬುವಂತಹ ಬೆಳೆಯ ನಿರ್ಣಾಯಕ ಹಂತಗಳನ್ನೂ ಗಮನಿಸಿ.",
+    "l": "kn",
+    "c": "ನೀರಾವರಿ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ನೀರಾವರಿಗೆ ದಿನದ ಯಾವ ಸಮಯ ಉತ್ತಮ?",
+    "a": "ಮುಂಜಾನೆ ಅಥವಾ ಸಂಜೆ ನೀರು ಹಾಯಿಸಿದರೆ ಆವಿಯಾಗುವ ನಷ್ಟ ಮತ್ತು ಗಿಡಗಳ ಮೇಲಿನ ಶಾಖದ ಒತ್ತಡ ಕಡಿಮೆಯಾಗುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ನೀರಾವರಿ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ನನ್ನ ಜಮೀನಿನಲ್ಲಿ ನೀರನ್ನು ಹೇಗೆ ಸಂರಕ್ಷಿಸಬಹುದು?",
+    "a": "ಹೊದಿಕೆ (ಮಲ್ಚಿಂಗ್), ಹನಿ ಅಥವಾ ತುಂತುರು ವ್ಯವಸ್ಥೆ, ಕೃಷಿ ಹೊಂಡ, ಮಳೆ ನೀರು ಸಂಗ್ರಹ, ಲೇಸರ್ ಭೂ ಸಮತಟ್ಟು ಮತ್ತು ಬರ ಸಹಿಷ್ಣು ಬೆಳೆಗಳನ್ನು ಬಳಸಿ.",
+    "l": "kn",
+    "c": "ನೀರಾವರಿ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಮಲ್ಚಿಂಗ್ (ಹೊದಿಕೆ) ಎಂದರೇನು ಮತ್ತು ಅದರ ಪ್ರಯೋಜನಗಳೇನು?",
+    "a": "ಮಣ್ಣನ್ನು ಹುಲ್ಲು, ಎಲೆಗಳು ಅಥವಾ ಪ್ಲಾಸ್ಟಿಕ್ ಹಾಳೆಯಿಂದ ಮುಚ್ಚುವುದೇ ಮಲ್ಚಿಂಗ್. ಇದು ತೇವಾಂಶ ಉಳಿಸುತ್ತದೆ, ಕಳೆ ತಡೆಯುತ್ತದೆ, ಮಣ್ಣಿನ ತಾಪಮಾನ ಸಮತೋಲನಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಸಾವಯವ ಹೊದಿಕೆಯಾದರೆ ಸಾವಯವ ವಸ್ತು ಸೇರಿಸುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ನೀರಾವರಿ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಸಮಗ್ರ ಕೀಟ ನಿರ್ವಹಣೆ (IPM) ಎಂದರೇನು?",
+    "a": "IPM ಎಂದರೆ ಬೆಳೆ ಪರ್ಯಾಯ, ನಿರೋಧಕ ತಳಿಗಳು, ಜೈವಿಕ ನಿಯಂತ್ರಣ, ಬಲೆಗಳು ಮತ್ತು ಅಗತ್ಯಕ್ಕೆ ತಕ್ಕ ಕೀಟನಾಶಕ ಬಳಕೆಯನ್ನು ಸಂಯೋಜಿಸಿ, ರಾಸಾಯನಿಕಗಳ ಅವಲಂಬನೆ ಕಡಿಮೆ ಮಾಡುತ್ತಾ ಕೀಟಗಳನ್ನು ಹಾನಿಕರ ಮಟ್ಟಕ್ಕಿಂತ ಕೆಳಗೆ ಇಡುವ ವಿಧಾನ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪರಣೆಯನ್ನು ಹೇಗೆ ತಯಾರಿಸುವುದು?",
+    "a": "1 ಲೀಟರ್ ನೀರಿಗೆ 3-5 ಮಿ.ಲೀ ಬೇವಿನ ಎಣ್ಣೆ ಮತ್ತು 1 ಮಿ.ಲೀ ದ್ರವ ಸೋಪು ಬೆರೆಸಿ, ಚೆನ್ನಾಗಿ ಕುಲುಕಿ, ಸಂಜೆ ಎಲೆಗಳ ಎರಡೂ ಬದಿ ಸಿಂಪಡಿಸಿ. ಇದು ಹೇನು, ಬಿಳಿ ನೊಣ ಮತ್ತು ಕಂಬಳಿ ಹುಳುಗಳ ವಿರುದ್ಧ ಕೆಲಸ ಮಾಡುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಗಿಡಹೇನುಗಳನ್ನು (ಏಫಿಡ್) ನೈಸರ್ಗಿಕವಾಗಿ ಹೇಗೆ ನಿಯಂತ್ರಿಸುವುದು?",
+    "a": "ಬೇವಿನ ಎಣ್ಣೆ ಅಥವಾ ಸೋಪು ನೀರು ಸಿಂಪಡಿಸಿ, ಲೇಡಿಬರ್ಡ್ ದುಂಬಿಗಳನ್ನು ಬಿಡಿ, ಹಳದಿ ಅಂಟು ಬಲೆ ಬಳಸಿ ಮತ್ತು ಹೆಚ್ಚು ಸಾರಜನಕ ಹಾಕುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಫೆರೋಮೋನ್ ಬಲೆಗಳು ಎಂದರೇನು ಮತ್ತು ಅವನ್ನು ಹೇಗೆ ಬಳಸುವುದು?",
+    "a": "ನಿರ್ದಿಷ್ಟ ಕೀಟಗಳ ಗಂಡು ಕೀಟಗಳನ್ನು ಆಕರ್ಷಿಸುವ ಆಮಿಷ ಆಧಾರಿತ ಬಲೆಗಳಿವು. ಕೀಟ ಪ್ರಮಾಣ ಗಮನಿಸಲು ಮತ್ತು ಸಿಂಪರಣೆ ನಿರ್ಧರಿಸಲು ಎಕರೆಗೆ 4-5 ಬಲೆಗಳನ್ನು ಅಳವಡಿಸಿ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಕೀಟನಾಶಕಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಹೇಗೆ ಬಳಸುವುದು?",
+    "a": "ಶಿಫಾರಸು ಮಾಡಿದ ಕೀಟನಾಶಕವನ್ನು ಲೇಬಲ್‌ನಲ್ಲಿರುವ ಪ್ರಮಾಣದಲ್ಲಿ ಮಾತ್ರ ಬಳಸಿ, ಕೈಗವಸು, ಮುಖವಾಡ ಮತ್ತು ಪೂರ್ಣ ಬಟ್ಟೆ ಧರಿಸಿ, ಗಾಳಿಯ ದಿಕ್ಕಿನಲ್ಲಿ ಸಿಂಪಡಿಸಿ, ಸಿಂಪಡಿಸುವಾಗ ತಿನ್ನಬೇಡಿ ಅಥವಾ ಧೂಮಪಾನ ಮಾಡಬೇಡಿ ಮತ್ತು ಕೊಯ್ಲಿಗೆ ಮೊದಲಿನ ಕಾಯುವ ಅವಧಿಯನ್ನು ಪಾಲಿಸಿ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಸ್ಪರ್ಶ ಮತ್ತು ಅಂತರ್ವ್ಯಾಪಿ ಕೀಟನಾಶಕಗಳ ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು?",
+    "a": "ಸ್ಪರ್ಶ ಕೀಟನಾಶಕಗಳು ಸಿಂಪಡಿಸಿದ ಮೇಲ್ಮೈಯ ನೇರ ಸ್ಪರ್ಶದಿಂದ ಕೀಟಗಳನ್ನು ಕೊಲ್ಲುತ್ತವೆ. ಅಂತರ್ವ್ಯಾಪಿ ಕೀಟನಾಶಕಗಳನ್ನು ಗಿಡ ಹೀರಿಕೊಂಡು ಸಿಂಪಡಿಸದ ಭಾಗಗಳನ್ನೂ ಒಳಗಿನಿಂದ ರಕ್ಷಿಸುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ರಾಸಾಯನಿಕಗಳಿಲ್ಲದೆ ಕಳೆಗಳನ್ನು ಹೇಗೆ ನಿಯಂತ್ರಿಸುವುದು?",
+    "a": "ಸಕಾಲದ ಕುಂಟೆ ಹೊಡೆಯುವುದು ಅಥವಾ ಕೈ ಕಳೆ ತೆಗೆಯುವುದು, ಹೊದಿಕೆ, ಹಳೆಯ ಹದ ಪಾತಿ ವಿಧಾನ, ಬೆಳೆ ಪರ್ಯಾಯ ಮತ್ತು ಸರಿಯಾದ ಗಿಡ ಅಂತರದಿಂದ ನೆರಳಿನ ಮೂಲಕ ಕಳೆ ಬೆಳೆಯದಂತೆ ಮಾಡಿ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ನನ್ನ ಗಿಡದ ಎಲೆಗಳ ಮೇಲೆ ಬಿಳಿ ಪುಡಿ ಇದೆ. ಅದು ಏನು?",
+    "a": "ಇದು ಬೂದಿ ರೋಗ (ಪೌಡರಿ ಮಿಲ್ಡ್ಯೂ). ನೆನೆಯುವ ಗಂಧಕ ಅಥವಾ ಶಿಫಾರಸು ಮಾಡಿದ ಶಿಲೀಂಧ್ರನಾಶಕ ಸಿಂಪಡಿಸಿ, ಗಾಳಿಯಾಡುವಿಕೆ ಸುಧಾರಿಸಿ ಮತ್ತು ಮೇಲಿನಿಂದ ನೀರು ಹಾಕುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಮಿಡತೆಗಳು ಎಂದರೇನು ಮತ್ತು ರೈತರು ಹೇಗೆ ಪ್ರತಿಕ್ರಿಯಿಸಬೇಕು?",
+    "a": "ಮಿಡತೆಗಳು ಬೆಳೆಗಳನ್ನು ನಾಶಮಾಡುವ ಹಿಂಡು ಹಿಂಡಾಗಿ ಹಾರುವ ಮಿಡತೆ ಕೀಟಗಳು. ನೋಡಿದ ತಕ್ಷಣ ಸ್ಥಳೀಯ ಕೃಷಿ ಕಚೇರಿ ಅಥವಾ ಮಿಡತೆ ಎಚ್ಚರಿಕೆ ಸಂಸ್ಥೆಗೆ ವರದಿ ಮಾಡಿ; ಅವರು ನಿಯಂತ್ರಣ ಕಾರ್ಯವನ್ನು ಸಂಯೋಜಿಸುತ್ತಾರೆ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಉತ್ತಮ ಗುಣಮಟ್ಟದ ಬೀಜಗಳನ್ನು ಹೇಗೆ ಆರಿಸುವುದು?",
+    "a": "ಅಧಿಕೃತ ಡೀಲರ್‌ಗಳು ಅಥವಾ ಸರ್ಕಾರಿ ಸಂಸ್ಥೆಗಳಿಂದ ಪ್ರಮಾಣೀಕೃತ ಬೀಜಗಳನ್ನು ಖರೀದಿಸಿ, ಟ್ಯಾಗ್‌ನಲ್ಲಿ ಮೊಳಕೆ ಶೇಕಡಾವಾರು, ಶುದ್ಧತೆ ಮತ್ತು ಅವಧಿ ಮುಗಿಯುವ ದಿನಾಂಕ ಪರಿಶೀಲಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಪ್ರದೇಶಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ತಳಿಗಳನ್ನು ಆರಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೀಜಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಬೀಜೋಪಚಾರ ಎಂದರೇನು ಮತ್ತು ಅದು ಏಕೆ ಬೇಕು?",
+    "a": "ಮೊಳಕೆಯೊಡೆಯುವ ಸಮಯದಲ್ಲಿ ಮಣ್ಣಿನಿಂದ ಬರುವ ರೋಗ ಮತ್ತು ಕೀಟಗಳಿಂದ ರಕ್ಷಿಸಲು ಬೀಜಗಳಿಗೆ ಶಿಲೀಂಧ್ರನಾಶಕ, ಕೀಟನಾಶಕ ಅಥವಾ ಜೈವಿಕ ಏಜೆಂಟ್‌ಗಳನ್ನು ಲೇಪಿಸುವುದೇ ಬೀಜೋಪಚಾರ.",
+    "l": "kn",
+    "c": "ಬೀಜಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಮನೆಯಲ್ಲಿ ಬೀಜಗಳ ಮೊಳಕೆ ಸಾಮರ್ಥ್ಯವನ್ನು ಹೇಗೆ ಪರೀಕ್ಷಿಸಬಹುದು?",
+    "a": "100 ಬೀಜಗಳನ್ನು ತೇವದ ಬಟ್ಟೆ ಅಥವಾ ಕಾಗದದ ನಡುವೆ ಇಟ್ಟು 5-7 ದಿನ ಬೆಚ್ಚಗೆ ಇರಿಸಿ, ಮೊಳಕೆ ಬಂದ ಬೀಜಗಳನ್ನು ಎಣಿಸಿ. ಹೆಚ್ಚಿನ ಬೆಳೆಗಳಿಗೆ ಶೇ. 85ಕ್ಕಿಂತ ಹೆಚ್ಚು ಮೊಳಕೆ ಉತ್ತಮ.",
+    "l": "kn",
+    "c": "ಬೀಜಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಬೀಜಗಳನ್ನು ಹೇಗೆ ಸಂಗ್ರಹಿಸಬೇಕು?",
+    "a": "ಬೀಜಗಳನ್ನು ಸುರಕ್ಷಿತ ತೇವಾಂಶಕ್ಕೆ (ಬೆಳೆಗೆ ಅನುಗುಣವಾಗಿ ಸುಮಾರು ಶೇ. 8-12) ಒಣಗಿಸಿ, ಶುದ್ಧ ಗಾಳಿ ಹೋಗದ ಡಬ್ಬ ಅಥವಾ ಗೋಣಿ ಚೀಲಗಳಲ್ಲಿ ತಂಪಾದ ಒಣ ಸ್ಥಳದಲ್ಲಿ ಇಡಿ ಮತ್ತು ಇಲಿ, ಕೀಟಗಳಿಂದ ರಕ್ಷಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೀಜಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ನನ್ನ ಪ್ರದೇಶದ ಹವಾಮಾನ ಮುನ್ಸೂಚನೆಯನ್ನು ಹೇಗೆ ಪಡೆಯಬಹುದು?",
+    "a": "ಕೃಷಿಗೆ ಸಂಬಂಧಿಸಿದ ಮುನ್ಸೂಚನೆಗಾಗಿ ಮೇಘದೂತ್ ಆ್ಯಪ್, IMD ವೆಬ್‌ಸೈಟ್, ಕಿಸಾನ್ ಸುವಿಧಾ ಆ್ಯಪ್ ಅಥವಾ ನಿಮ್ಮ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರದ ಎಸ್‌ಎಂಎಸ್ ಸಲಹೆಗಳನ್ನು ಬಳಸಿ.",
+    "l": "kn",
+    "c": "ಹವಾಮಾನ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಬೆಳೆಗಳನ್ನು ಹಿಮದಿಂದ (ಫ್ರಾಸ್ಟ್) ಹೇಗೆ ರಕ್ಷಿಸುವುದು?",
+    "a": "ಹಿಮ ನಿರೀಕ್ಷಿತ ದಿನದ ಸಂಜೆ ಲಘುವಾಗಿ ನೀರು ಹಾಯಿಸಿ, ಹೊಗೆ ಅಥವಾ ಹೊದಿಕೆ ಬಳಸಿ ಮತ್ತು ಗಾಳಿ ತಡೆ ಮರಗಳನ್ನು ಬೆಳೆಸಿ. ಚಳಿಗಾಲದಲ್ಲಿ ಸೂಕ್ಷ್ಮ ಬೆಳೆಗಳನ್ನು ತೀರಾ ಬೇಗ ಬಿತ್ತಬೇಡಿ.",
+    "l": "kn",
+    "c": "ಹವಾಮಾನ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಆಲಿಕಲ್ಲು ಮಳೆ ಅಥವಾ ಪ್ರವಾಹದಿಂದ ಬೆಳೆ ಹಾನಿಯಾದರೆ ಏನು ಮಾಡಬೇಕು?",
+    "a": "ಹಾನಿಯ ಫೋಟೋಗಳನ್ನು ತೆಗೆದು ದಾಖಲಿಸಿ, 72 ಗಂಟೆಗಳೊಳಗೆ ನಿಮ್ಮ ವಿಮಾ ಕಂಪನಿ ಅಥವಾ ಕೃಷಿ ಅಧಿಕಾರಿಗೆ ತಿಳಿಸಿ ಮತ್ತು ಪರಿಹಾರ ಅಥವಾ ಬೆಳೆ ವಿಮೆ ಕ್ಲೇಮ್‌ಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+    "l": "kn",
+    "c": "ಹವಾಮಾನ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಬೆಳೆಗಳನ್ನು ಬಿಸಿ ಗಾಳಿಯಿಂದ ಹೇಗೆ ರಕ್ಷಿಸುವುದು?",
+    "a": "ಆಗಾಗ್ಗೆ ನೀರು ಹಾಯಿಸಿ, ಹೊದಿಕೆ ಹಾಕಿ, ಶಿಫಾರಸು ಇರುವಲ್ಲಿ ಪೊಟ್ಯಾಸಿಯಂ ನೈಟ್ರೇಟ್ ಅಥವಾ ಕಾವೋಲಿನ್ ಸಿಂಪಡಿಸಿ ಮತ್ತು ಶಾಖ ಸಹಿಷ್ಣು ತಳಿಗಳನ್ನು ಬೇಗ ಬಿತ್ತಿ.",
+    "l": "kn",
+    "c": "ಹವಾಮಾನ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಪಿಎಂ-ಕಿಸಾನ್ ಎಂದರೇನು?",
+    "a": "ಪಿಎಂ-ಕಿಸಾನ್ ಕೇಂದ್ರ ಸರ್ಕಾರದ ಯೋಜನೆಯಾಗಿದ್ದು, ಅರ್ಹ ಭೂಮಾಲೀಕ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ₹6,000 ಆದಾಯ ಬೆಂಬಲವನ್ನು ಮೂರು ಕಂತುಗಳಲ್ಲಿ ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ನೀಡುತ್ತದೆ. ಪಿಎಂ-ಕಿಸಾನ್ ಪೋರ್ಟಲ್ ಅಥವಾ ಸಾಮಾನ್ಯ ಸೇವಾ ಕೇಂದ್ರದಲ್ಲಿ ನೋಂದಾಯಿಸಿ.",
+    "l": "kn",
+    "c": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ (KCC) ಎಂದರೇನು?",
+    "a": "KCC ರೈತರಿಗೆ ಬೀಜ, ಗೊಬ್ಬರ ಮತ್ತು ಇತರ ಕೃಷಿ ಸಾಮಗ್ರಿಗಳಿಗಾಗಿ ರಿಯಾಯಿತಿ ಬಡ್ಡಿದರದಲ್ಲಿ ಅಲ್ಪಾವಧಿ ಸಾಲ ನೀಡುತ್ತದೆ. ಭೂ ದಾಖಲೆ, ಗುರುತಿನ ಚೀಟಿ ಮತ್ತು ಫೋಟೋಗಳೊಂದಿಗೆ ನಿಮ್ಮ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+    "l": "kn",
+    "c": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಬೆಳೆ ವಿಮೆ ಎಂದರೇನು ಮತ್ತು ಹೇಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು?",
+    "a": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಫಸಲ್ ಬಿಮಾ ಯೋಜನೆಯಡಿ ರೈತರು ಸಣ್ಣ ಪ್ರೀಮಿಯಂ ಪಾವತಿಸಿ ನೈಸರ್ಗಿಕ ವಿಕೋಪ, ಕೀಟ ಮತ್ತು ರೋಗಗಳ ವಿರುದ್ಧ ಬೆಳೆಗಳಿಗೆ ವಿಮೆ ಮಾಡಿಸಬಹುದು. ಕೊನೆಯ ದಿನಾಂಕದ ಮೊದಲು ನಿಮ್ಮ ಬ್ಯಾಂಕ್, ಸಾಮಾನ್ಯ ಸೇವಾ ಕೇಂದ್ರ ಅಥವಾ PMFBY ಪೋರ್ಟಲ್ ಮೂಲಕ ನೋಂದಾಯಿಸಿ.",
+    "l": "kn",
+    "c": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಕನಿಷ್ಠ ಬೆಂಬಲ ಬೆಲೆ (MSP) ಎಂದರೇನು?",
+    "a": "MSP ಎಂದರೆ ಕೆಲವು ಬೆಳೆಗಳನ್ನು ರೈತರಿಂದ ಖರೀದಿಸಲು ಸರ್ಕಾರ ಒಪ್ಪುವ ಬೆಲೆ. ಬೆಲೆ ಕುಸಿತದಿಂದ ರೈತರನ್ನು ರಕ್ಷಿಸಲು ಪ್ರತಿ ಬಿತ್ತನೆ ಹಂಗಾಮಿನ ಮೊದಲು ಇದನ್ನು ಘೋಷಿಸಲಾಗುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಯೋಜನೆ ಎಂದರೇನು?",
+    "a": "ರೈತರಿಗೆ ತಮ್ಮ ಜಮೀನಿನ ಮಣ್ಣಿನ ಪೋಷಕಾಂಶ ಸ್ಥಿತಿ ಮತ್ತು ಗೊಬ್ಬರ ಶಿಫಾರಸುಗಳಿರುವ ಕಾರ್ಡ್ ಅನ್ನು ಸರ್ಕಾರ ಪ್ರತಿ ಎರಡು ವರ್ಷಗಳಿಗೊಮ್ಮೆ ಉಚಿತವಾಗಿ ನೀಡುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "e-NAM ಎಂದರೇನು?",
+    "a": "e-NAM ದೇಶದ ನಿಯಂತ್ರಿತ ಕೃಷಿ ಮಾರುಕಟ್ಟೆಗಳನ್ನು ಸಂಪರ್ಕಿಸುವ ಆನ್‌ಲೈನ್ ವ್ಯಾಪಾರ ವೇದಿಕೆ; ಇದರಿಂದ ರೈತರು ತಮ್ಮ ಸ್ಥಳೀಯ ಮಂಡಿಯ ಆಚೆಗಿನ ಖರೀದಿದಾರರಿಗೂ ಮಾರಾಟ ಮಾಡಬಹುದು.",
+    "l": "kn",
+    "c": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಸರ್ಕಾರಿ ಯೋಜನೆಯ ಬಗ್ಗೆ ಸಮಸ್ಯೆ ಇದ್ದರೆ ಎಲ್ಲಿ ಸಹಾಯ ಪಡೆಯಬಹುದು?",
+    "a": "ನಿಮ್ಮ ತಾಲ್ಲೂಕು ಕೃಷಿ ಕಚೇರಿ, ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ ಅಥವಾ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರಕ್ಕೆ ಭೇಟಿ ನೀಡಿ, ಅಥವಾ ಕಿಸಾನ್ ಕಾಲ್ ಸೆಂಟರ್‌ನ ಉಚಿತ ಸಂಖ್ಯೆ 1800-180-1551 ಗೆ ಕರೆ ಮಾಡಿ.",
+    "l": "kn",
+    "c": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಕಡಿಮೆ ಬಡ್ಡಿಯ ಕೃಷಿ ಸಾಲವನ್ನು ಹೇಗೆ ಪಡೆಯುವುದು?",
+    "a": "ರಾಷ್ಟ್ರೀಕೃತ ಬ್ಯಾಂಕ್, ಸಹಕಾರಿ ಸಂಘ ಅಥವಾ ಪ್ರಾದೇಶಿಕ ಗ್ರಾಮೀಣ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ ಅಥವಾ ಕೃಷಿ ಅವಧಿ ಸಾಲಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ. ಸಕಾಲದಲ್ಲಿ ಮರುಪಾವತಿ ಮಾಡಿದರೆ ಬಡ್ಡಿ ರಿಯಾಯಿತಿ ಯೋಜನೆಗಳಿಂದ ಪರಿಣಾಮಕಾರಿ ಬಡ್ಡಿ ಕಡಿಮೆಯಾಗುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಕೃಷಿ ಹಣಕಾಸು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಕೃಷಿ ಸಾಲಕ್ಕೆ ಯಾವ ದಾಖಲೆಗಳು ಬೇಕು?",
+    "a": "ಸಾಮಾನ್ಯವಾಗಿ ಗುರುತಿನ ಪುರಾವೆ, ವಿಳಾಸ ಪುರಾವೆ, ಭೂ ಮಾಲೀಕತ್ವ ಅಥವಾ ಗೇಣಿ ದಾಖಲೆಗಳು (ಪಹಣಿ), ಪಾಸ್‌ಪೋರ್ಟ್ ಗಾತ್ರದ ಫೋಟೋಗಳು ಮತ್ತು ಬ್ಯಾಂಕ್ ಸ್ಟೇಟ್‌ಮೆಂಟ್. ಅವಶ್ಯಕತೆಗಳು ಬ್ಯಾಂಕ್‌ಗನುಗುಣವಾಗಿ ಬದಲಾಗುತ್ತವೆ.",
+    "l": "kn",
+    "c": "ಕೃಷಿ ಹಣಕಾಸು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ನನ್ನ ಕೃಷಿ ಖರ್ಚನ್ನು ಹೇಗೆ ಕಡಿಮೆ ಮಾಡಬಹುದು?",
+    "a": "ಮಣ್ಣು ಪರೀಕ್ಷೆ ಆಧಾರಿತ ಗೊಬ್ಬರ, ಗುಣಮಟ್ಟದ ಬೀಜ, ಹನಿ ನೀರಾವರಿ, ಸಕಾಲದ ಕೃಷಿ ಕೆಲಸಗಳು, ಬಾಡಿಗೆಗೆ ಕೃಷಿ ಯಂತ್ರೋಪಕರಣ ಬಳಕೆ ಮತ್ತು ನೇರವಾಗಿ ಅಥವಾ ರೈತ ಉತ್ಪಾದಕ ಸಂಸ್ಥೆ ಮೂಲಕ ಮಾರಾಟ ಮಾಡಿ.",
+    "l": "kn",
+    "c": "ಕೃಷಿ ಹಣಕಾಸು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ರೈತ ಉತ್ಪಾದಕ ಸಂಸ್ಥೆ (FPO) ಎಂದರೇನು?",
+    "a": "FPO ಎಂದರೆ ಕಂಪನಿ ಅಥವಾ ಸಹಕಾರಿ ಸಂಘವಾಗಿ ನೋಂದಾಯಿತ ರೈತರ ಸಮೂಹ. ಇದು ಒಟ್ಟಾಗಿ ಒಳಸುರಿಗಳನ್ನು ಖರೀದಿಸಿ, ಸಂಸ್ಕರಿಸಿ ಮತ್ತು ಮಾರುಕಟ್ಟೆ ಮಾಡುವ ಮೂಲಕ ಉತ್ತಮ ಬೆಲೆ ಮತ್ತು ಚೌಕಾಸಿ ಶಕ್ತಿ ನೀಡುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಕೃಷಿ ಹಣಕಾಸು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ನನ್ನ ಉತ್ಪನ್ನಗಳಿಗೆ ಉತ್ತಮ ಬೆಲೆ ಹೇಗೆ ಪಡೆಯುವುದು?",
+    "a": "ಉತ್ಪನ್ನವನ್ನು ಶ್ರೇಣೀಕರಿಸಿ ಮತ್ತು ಸ್ವಚ್ಛಗೊಳಿಸಿ, e-NAM ಅಥವಾ FPO ಮೂಲಕ ಮಾರಾಟ ಮಾಡಿ, ಸಂಗ್ರಹ ಸೌಲಭ್ಯ ಇದ್ದರೆ ಬೆಲೆ ಏರುವವರೆಗೆ ಕಾಯಿರಿ, ಚಿಲ್ಲರೆ ವ್ಯಾಪಾರಿ ಅಥವಾ ಸಂಸ್ಕರಣಾ ಘಟಕಗಳಿಗೆ ನೇರ ಮಾರಾಟ ಪರಿಗಣಿಸಿ ಮತ್ತು ದೈನಂದಿನ ಮಂಡಿ ಬೆಲೆಗಳನ್ನು ಗಮನಿಸಿ.",
+    "l": "kn",
+    "c": "ಮಾರುಕಟ್ಟೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ದೈನಂದಿನ ಮಂಡಿ ಬೆಲೆಗಳನ್ನು ಎಲ್ಲಿ ನೋಡಬಹುದು?",
+    "a": "ದೇಶದ ಎಲ್ಲಾ ಮಂಡಿಗಳ ದೈನಂದಿನ ಬೆಲೆಗಳಿಗಾಗಿ ಅಗ್ರಿಮಾರ್ಕ್‌ನೆಟ್ ವೆಬ್‌ಸೈಟ್, e-NAM ಪೋರ್ಟಲ್ ಅಥವಾ ಕಿಸಾನ್ ಸುವಿಧಾ ಆ್ಯಪ್ ಬಳಸಿ.",
+    "l": "kn",
+    "c": "ಮಾರುಕಟ್ಟೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಒಪ್ಪಂದ ಕೃಷಿ (ಕಾಂಟ್ರಾಕ್ಟ್ ಫಾರ್ಮಿಂಗ್) ಎಂದರೇನು?",
+    "a": "ಖರೀದಿದಾರರು ಬೆಳೆಯನ್ನು ಮೊದಲೇ ನಿಗದಿಪಡಿಸಿದ ಬೆಲೆ ಅಥವಾ ನಿಯಮಗಳಲ್ಲಿ ಖರೀದಿಸಲು ಬದ್ಧರಾಗುವ ಒಪ್ಪಂದ ಇದು. ಸಹಿ ಹಾಕುವ ಮೊದಲು ಗುಣಮಟ್ಟದ ಮಾನದಂಡ, ಪಾವತಿ ಸಮಯ ಮತ್ತು ವಿವಾದ ಪರಿಹಾರ ನಿಯಮಗಳನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಓದಿ.",
+    "l": "kn",
+    "c": "ಮಾರುಕಟ್ಟೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಧಾನ್ಯಗಳಲ್ಲಿ ಕೊಯ್ಲೋತ್ತರ ನಷ್ಟವನ್ನು ಹೇಗೆ ಕಡಿಮೆ ಮಾಡುವುದು?",
+    "a": "ಸರಿಯಾದ ಪಕ್ವತೆಯಲ್ಲಿ ಕೊಯ್ಲು ಮಾಡಿ, ಧಾನ್ಯವನ್ನು ಶೇ. 12-14 ತೇವಾಂಶಕ್ಕೆ ಒಣಗಿಸಿ, ಸಂಗ್ರಹ ಕೋಠಿಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿಡಿ ಮತ್ತು ಕೀಟಗಳಿಂದ ರಕ್ಷಿಸಲು ಗಾಳಿ ನುಸುಳದ ಚೀಲ ಅಥವಾ ಲೋಹದ ಸೈಲೋ ಬಳಸಿ.",
+    "l": "kn",
+    "c": "ಕೊಯ್ಲೋತ್ತರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಹಣ್ಣು ಮತ್ತು ತರಕಾರಿಗಳನ್ನು ಹೆಚ್ಚು ಕಾಲ ಹೇಗೆ ಸಂಗ್ರಹಿಸುವುದು?",
+    "a": "ಸರಿಯಾದ ಹಂತದಲ್ಲಿ ಕೊಯ್ಲು ಮಾಡಿ, ಬೇಗನೆ ತಂಪುಗೊಳಿಸಿ, ಗಾಳಿಯಾಡುವ ಕ್ರೇಟ್‌ಗಳನ್ನು ಬಳಸಿ ಮತ್ತು ತಂಪಾದ ಸ್ಥಳದಲ್ಲಿ ಇಡಿ. ಹೆಚ್ಚಿನ ಬೇಗ ಕೆಡುವ ಉತ್ಪನ್ನಗಳ ಬಾಳಿಕೆಯನ್ನು ಶೀತಲ ಸಂಗ್ರಹಾಗಾರ ಹೆಚ್ಚಿಸುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಕೊಯ್ಲೋತ್ತರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಗೋಧಿ ಸಂಗ್ರಹಕ್ಕೆ ಸುರಕ್ಷಿತ ತೇವಾಂಶ ಮಟ್ಟ ಎಷ್ಟು?",
+    "a": "ಶಿಲೀಂಧ್ರ ಮತ್ತು ಕೀಟ ಬಾಧೆ ತಪ್ಪಿಸಲು ಸಂಗ್ರಹಕ್ಕೆ ಮೊದಲು ಗೋಧಿಯನ್ನು ಸುಮಾರು ಶೇ. 12 ತೇವಾಂಶಕ್ಕೆ ಒಣಗಿಸಬೇಕು.",
+    "l": "kn",
+    "c": "ಕೊಯ್ಲೋತ್ತರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಸಾವಯವ ಕೃಷಿಯನ್ನು ಹೇಗೆ ಆರಂಭಿಸುವುದು?",
+    "a": "ರಾಸಾಯನಿಕ ಒಳಸುರಿಗಳನ್ನು ನಿಲ್ಲಿಸಿ, ಕಾಂಪೋಸ್ಟ್ ಮತ್ತು ಹಸಿರೆಲೆ ಗೊಬ್ಬರದಿಂದ ಮಣ್ಣಿನ ಫಲವತ್ತತೆ ಹೆಚ್ಚಿಸಿ, ಜೈವಿಕ ಕೀಟನಾಶಕ ಮತ್ತು ಬೆಳೆ ಪರ್ಯಾಯ ಬಳಸಿ. ಸಾವಯವ ಎಂದು ಮಾರಾಟ ಮಾಡಬೇಕಾದರೆ NPOP ಅಡಿಯಲ್ಲಿ ಪ್ರಮಾಣೀಕರಣ ಸಂಸ್ಥೆಯಲ್ಲಿ ನೋಂದಾಯಿಸಿ. ಪರಿವರ್ತನೆಗೆ ಸುಮಾರು 2-3 ವರ್ಷ ಬೇಕು.",
+    "l": "kn",
+    "c": "ಸಾವಯವ ಕೃಷಿ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಜೀವಾಮೃತ ಎಂದರೇನು ಮತ್ತು ಅದನ್ನು ಹೇಗೆ ತಯಾರಿಸುವುದು?",
+    "a": "ಜೀವಾಮೃತ ಎಂದರೆ ಸೆಗಣಿ, ಗೋಮೂತ್ರ, ಬೆಲ್ಲ, ಬೇಳೆ ಹಿಟ್ಟು ಮತ್ತು ಮಣ್ಣನ್ನು ನೀರಿನಲ್ಲಿ 5-7 ದಿನ ಹುದುಗಿಸಿ ತಯಾರಿಸುವ ಸೂಕ್ಷ್ಮಾಣು ಜೀವಿ ದ್ರಾವಣ. ಮಣ್ಣಿನ ಸೂಕ್ಷ್ಮಜೀವಿಗಳನ್ನು ಹೆಚ್ಚಿಸಲು ನೀರಾವರಿಯ ಜೊತೆ ಕೊಡಿ.",
+    "l": "kn",
+    "c": "ಸಾವಯವ ಕೃಷಿ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಪಂಚಗವ್ಯ ಎಂದರೇನು?",
+    "a": "ಸೆಗಣಿ, ಗೋಮೂತ್ರ, ಹಾಲು, ಮೊಸರು ಮತ್ತು ತುಪ್ಪದಿಂದ ಹುದುಗಿಸಿ ತಯಾರಿಸುವ ಸಾವಯವ ದ್ರಾವಣ. ಇದನ್ನು ಸುಮಾರು ಶೇ. 3 ರಷ್ಟು ಬೆರೆಸಿ ಎಲೆ ಸಿಂಪರಣೆ ಮತ್ತು ಬೆಳವಣಿಗೆ ಪ್ರಚೋದಕವಾಗಿ ಬಳಸುತ್ತಾರೆ.",
+    "l": "kn",
+    "c": "ಸಾವಯವ ಕೃಷಿ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ನನ್ನ ಹಸುಗಳ ಹಾಲಿನ ಇಳುವರಿಯನ್ನು ಹೇಗೆ ಹೆಚ್ಚಿಸುವುದು?",
+    "a": "ಹಸಿರು ಮೇವು, ಖನಿಜ ಮಿಶ್ರಣ ಮತ್ತು ಶುದ್ಧ ನೀರಿನೊಂದಿಗೆ ಸಮತೋಲಿತ ಆಹಾರ ನೀಡಿ, ನಿಯಮಿತ ಲಸಿಕೆ ಮತ್ತು ಜಂತುನಾಶಕ ನೀಡಿ, ಆರಾಮದಾಯಕ ಕೊಟ್ಟಿಗೆ ಒದಗಿಸಿ ಮತ್ತು ಉತ್ತಮ ತಳಿಗಳನ್ನು ಬಳಸಿ.",
+    "l": "kn",
+    "c": "ಜಾನುವಾರು",
+    "crop": "ಹೈನುಗಾರಿಕೆ"
+  },
+  {
+    "q": "ಹೈನು ಜಾನುವಾರುಗಳಲ್ಲಿ ಕೆಚ್ಚಲು ಬಾವು (ಮ್ಯಾಸ್ಟೈಟಿಸ್) ರೋಗವನ್ನು ಹೇಗೆ ತಡೆಯುವುದು?",
+    "a": "ಕೊಟ್ಟಿಗೆ ಮತ್ತು ಹಾಲು ಕರೆಯುವವರ ಕೈ ಸ್ವಚ್ಛವಾಗಿಡಿ, ಹಾಲು ಕರೆಯುವ ಮೊದಲು ಕೆಚ್ಚಲು ತೊಳೆಯಿರಿ, ಕರೆದ ನಂತರ ಮೊಲೆತೊಟ್ಟು ಅದ್ದಿ ಮತ್ತು ಪಶುವೈದ್ಯರ ಸಲಹೆಯಂತೆ ಬೇಗ ಚಿಕಿತ್ಸೆ ನೀಡಿ.",
+    "l": "kn",
+    "c": "ಜಾನುವಾರು",
+    "crop": "ಹೈನುಗಾರಿಕೆ"
+  },
+  {
+    "q": "ಜಾನುವಾರುಗಳಿಗೆ ಯಾವ ಲಸಿಕೆಗಳು ಬೇಕು?",
+    "a": "ಸಾಮಾನ್ಯ ಲಸಿಕೆಗಳು: ಕಾಲು ಬಾಯಿ ರೋಗ, ಗಳಲೆ ರೋಗ (ಹೆಮರೇಜಿಕ್ ಸೆಪ್ಟಿಸೀಮಿಯಾ), ನೆರಡಿ ರೋಗ (ಬ್ಲ್ಯಾಕ್ ಕ್ವಾರ್ಟರ್) ಮತ್ತು ಹೋರಿ ಕರುಗಳಿಗೆ ಬ್ರುಸೆಲ್ಲೋಸಿಸ್. ನಿಮ್ಮ ಸ್ಥಳೀಯ ಪಶುವೈದ್ಯರು ನೀಡುವ ವೇಳಾಪಟ್ಟಿಯನ್ನು ಅನುಸರಿಸಿ.",
+    "l": "kn",
+    "c": "ಜಾನುವಾರು",
+    "crop": "ಹೈನುಗಾರಿಕೆ"
+  },
+  {
+    "q": "ಸಣ್ಣ ಕೋಳಿ ಸಾಕಾಣಿಕೆ ಹೇಗೆ ಆರಂಭಿಸುವುದು?",
+    "a": "ಬ್ರಾಯ್ಲರ್ ಅಥವಾ ಮೊಟ್ಟೆ ಕೋಳಿಯಂತಹ ತಳಿ ಆರಿಸಿ, ಪ್ರತಿ ಕೋಳಿಗೆ 1-2 ಚದರ ಅಡಿ ಜಾಗವಿರುವ ಗಾಳಿಯಾಡುವ ಶೆಡ್ ನಿರ್ಮಿಸಿ, ವಿಶ್ವಾಸಾರ್ಹ ಹ್ಯಾಚರಿಯಿಂದ ಮರಿಗಳನ್ನು ಖರೀದಿಸಿ, ವೇಳಾಪಟ್ಟಿಯಂತೆ ಲಸಿಕೆ ನೀಡಿ ಮತ್ತು ಆರಂಭಿಸುವ ಮೊದಲೇ ಮಾರುಕಟ್ಟೆ ವ್ಯವಸ್ಥೆ ಮಾಡಿಕೊಳ್ಳಿ.",
+    "l": "kn",
+    "c": "ಜಾನುವಾರು",
+    "crop": "ಕೋಳಿ ಸಾಕಾಣಿಕೆ"
+  },
+  {
+    "q": "ಅನಾರೋಗ್ಯದ ಮೇಕೆಯ ಲಕ್ಷಣಗಳು ಯಾವುವು?",
+    "a": "ಹಸಿವು ಇಲ್ಲದಿರುವುದು, ಮಂಕಾದ ನೋಟ, ಜ್ವರ, ಭೇದಿ, ಕೆಮ್ಮು ಅಥವಾ ಹಾಲು ಮತ್ತು ಚಟುವಟಿಕೆ ಕಡಿಮೆಯಾಗುವುದು. ಆ ಪ್ರಾಣಿಯನ್ನು ಬೇರ್ಪಡಿಸಿ ತಕ್ಷಣ ಪಶುವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "l": "kn",
+    "c": "ಜಾನುವಾರು",
+    "crop": "ಮೇಕೆ ಸಾಕಾಣಿಕೆ"
+  },
+  {
+    "q": "ಕೆರೆಯಲ್ಲಿ ಮೀನು ಸಾಕಾಣಿಕೆ ಹೇಗೆ ಆರಂಭಿಸುವುದು?",
+    "a": "ಕೆರೆಗೆ ಸುಣ್ಣ ಮತ್ತು ಗೊಬ್ಬರ ಹಾಕಿ ಸಿದ್ಧಪಡಿಸಿ, ರೋಹು, ಕಟ್ಲಾ, ಮೃಗಾಲ್‌ನಂತಹ ಕಾರ್ಪ್ ಮೀನುಗಳ ಮರಿಗಳನ್ನು ಶಿಫಾರಸು ಮಾಡಿದ ಸಾಂದ್ರತೆಯಲ್ಲಿ ಬಿಡಿ, ನಿಯಮಿತವಾಗಿ ಆಹಾರ ನೀಡಿ ಮತ್ತು ನೀರಿನ ಗುಣಮಟ್ಟ ಗಮನಿಸಿ.",
+    "l": "kn",
+    "c": "ಜಾನುವಾರು",
+    "crop": "ಮೀನುಗಾರಿಕೆ"
+  },
+  {
+    "q": "ನಿಖರ ಕೃಷಿ (ಪ್ರಿಸಿಷನ್ ಫಾರ್ಮಿಂಗ್) ಎಂದರೇನು?",
+    "a": "ನಿಖರ ಕೃಷಿಯಲ್ಲಿ GPS, ಸೆನ್ಸರ್, ಡ್ರೋನ್ ಮತ್ತು ಡೇಟಾ ಬಳಸಿ ನೀರು ಮತ್ತು ಗೊಬ್ಬರದಂತಹ ಒಳಸುರಿಗಳನ್ನು ಬೇಕಾದ ಸ್ಥಳದಲ್ಲಿ, ಬೇಕಾದ ಸಮಯದಲ್ಲಿ ಮಾತ್ರ ನೀಡಿ ಖರ್ಚು ಕಡಿಮೆ ಮಾಡಿ ಇಳುವರಿ ಹೆಚ್ಚಿಸಲಾಗುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಕೃಷಿ ತಂತ್ರಜ್ಞಾನ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಡ್ರೋನ್‌ಗಳು ರೈತರಿಗೆ ಹೇಗೆ ಸಹಾಯ ಮಾಡುತ್ತವೆ?",
+    "a": "ಡ್ರೋನ್‌ಗಳು ಕೀಟನಾಶಕ ಮತ್ತು ಗೊಬ್ಬರ ಸಿಂಪಡಿಸಬಹುದು, ಚಿತ್ರಗಳ ಮೂಲಕ ಬೆಳೆ ಆರೋಗ್ಯ ಗಮನಿಸಬಹುದು ಮತ್ತು ಜಮೀನಿನ ನಕ್ಷೆ ಮಾಡಬಹುದು. ಸಿಂಪರಣೆಯಿಂದ ಸಮಯ, ನೀರು ಉಳಿಯುತ್ತದೆ ಮತ್ತು ಕೆಲಸಗಾರರಿಗೆ ರಾಸಾಯನಿಕ ಸಂಪರ್ಕ ಕಡಿಮೆಯಾಗುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಕೃಷಿ ತಂತ್ರಜ್ಞಾನ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಕೃಷಿ ಯಂತ್ರೋಪಕರಣಗಳ ಬಾಡಿಗೆ ಸೇವೆ (ಕಸ್ಟಮ್ ಹೈರಿಂಗ್) ಎಂದರೇನು?",
+    "a": "ಕಸ್ಟಮ್ ಹೈರಿಂಗ್ ಕೇಂದ್ರಗಳು ಟ್ರ್ಯಾಕ್ಟರ್, ಕೊಯ್ಲು ಯಂತ್ರ, ಬಿತ್ತನೆ ಯಂತ್ರ ಮುಂತಾದ ಉಪಕರಣಗಳನ್ನು ಗಂಟೆ ಅಥವಾ ಎಕರೆ ಲೆಕ್ಕದಲ್ಲಿ ಬಾಡಿಗೆಗೆ ನೀಡುತ್ತವೆ; ಇದರಿಂದ ಸಣ್ಣ ರೈತರು ಖರೀದಿಸದೆ ಯಂತ್ರಗಳನ್ನು ಬಳಸಬಹುದು.",
+    "l": "kn",
+    "c": "ಕೃಷಿ ತಂತ್ರಜ್ಞಾನ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಹುಲ್ಲು/ಭತ್ತದ ಹುಲ್ಲು ಸುಡುವುದನ್ನು ತಡೆದು ಅವಶೇಷಗಳನ್ನು ಹೇಗೆ ನಿರ್ವಹಿಸುವುದು?",
+    "a": "ಹ್ಯಾಪಿ ಸೀಡರ್ ಅಥವಾ ಸೂಪರ್ ಸೀಡರ್ ಬಳಸಿ ಅವಶೇಷಗಳ ಮೇಲೆಯೇ ಗೋಧಿ ಬಿತ್ತಿ, ಹುಲ್ಲನ್ನು ಮೇವು ಅಥವಾ ಇಂಧನಕ್ಕಾಗಿ ಕಟ್ಟು ಮಾಡಿ, ಅಥವಾ ವಿಘಟಕಗಳೊಂದಿಗೆ ಮಣ್ಣಿಗೆ ಸೇರಿಸಿ. ಸುಡುವುದು ಮಣ್ಣು ಮತ್ತು ಗಾಳಿಗೆ ಹಾನಿ ಮಾಡುತ್ತದೆ ಮತ್ತು ದಂಡಕ್ಕೆ ಕಾರಣವಾಗಬಹುದು.",
+    "l": "kn",
+    "c": "ಕೃಷಿ ತಂತ್ರಜ್ಞಾನ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ರೈತರಿಗೆ ಸಹಾಯಕವಾದ ಆ್ಯಪ್‌ಗಳು ಯಾವುವು?",
+    "a": "ಕಿಸಾನ್ ಸುವಿಧಾ, ಮೇಘದೂತ್, e-NAM, mKisan, ಪ್ಲಾಂಟಿಕ್ಸ್ ಮತ್ತು ರಾಜ್ಯ ಕೃಷಿ ಇಲಾಖೆಯ ಆ್ಯಪ್‌ಗಳು ಹವಾಮಾನ, ಬೆಲೆ ಮತ್ತು ಬೆಳೆ ಸಲಹೆಗಳನ್ನು ನೀಡುತ್ತವೆ.",
+    "l": "kn",
+    "c": "ಕೃಷಿ ತಂತ್ರಜ್ಞಾನ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಮಾವಿನ ಮರಗಳನ್ನು ಯಾವಾಗ ಕತ್ತರಿಸಬೇಕು (ಪ್ರೂನಿಂಗ್)?",
+    "a": "ಕೊಯ್ಲಿನ ನಂತರ ಒಣಗಿದ, ರೋಗಪೀಡಿತ ಮತ್ತು ಅಡ್ಡಡ್ಡ ಬೆಳೆದ ರೆಂಬೆಗಳನ್ನು ಕತ್ತರಿಸಿ. ಸೋಂಕು ತಡೆಯಲು ಕತ್ತರಿಸಿದ ತುದಿಗಳಿಗೆ ಬೋರ್ಡೋ ಲೇಪನ ಹಚ್ಚಿ.",
+    "l": "kn",
+    "c": "ತೋಟಗಾರಿಕೆ",
+    "crop": "ಮಾವು"
+  },
+  {
+    "q": "ಬಾಳೆ ನಾಟಿಗೆ ಅಂತರ ಎಷ್ಟು?",
+    "a": "ಹನಿ ನೀರಾವರಿಯಡಿ ಅಂಗಾಂಶ ಕೃಷಿ ಗ್ರ್ಯಾಂಡ್ ನೈನ್ ತಳಿಗೆ ಸಾಮಾನ್ಯವಾಗಿ 1.8 x 1.8 ಮೀ ಅಂತರ, ಎಕರೆಗೆ ಸುಮಾರು 1,200-1,300 ಗಿಡಗಳು. ಸ್ಥಳೀಯ ಶಿಫಾರಸನ್ನು ಅನುಸರಿಸಿ.",
+    "l": "kn",
+    "c": "ತೋಟಗಾರಿಕೆ",
+    "crop": "ಬಾಳೆ"
+  },
+  {
+    "q": "ನನ್ನ ನಿಂಬೆ ಎಲೆಗಳು ಹಸಿರು ನರಗಳೊಂದಿಗೆ ಹಳದಿಯಾಗುತ್ತಿವೆ ಏಕೆ?",
+    "a": "ಈ ಮಾದರಿ ಸಾಮಾನ್ಯವಾಗಿ ಕಬ್ಬಿಣ ಅಥವಾ ಸತುವಿನಂತಹ ಲಘು ಪೋಷಕಾಂಶ ಕೊರತೆಯನ್ನು ಸೂಚಿಸುತ್ತದೆ. ಚೆಲೇಟೆಡ್ ಲಘು ಪೋಷಕಾಂಶಗಳನ್ನು ಎಲೆ ಸಿಂಪರಣೆಯಾಗಿ ಹಾಕಿ ಮತ್ತು ಉತ್ತಮ ಒಳಚರಂಡಿ ಖಚಿತಪಡಿಸಿ.",
+    "l": "kn",
+    "c": "ತೋಟಗಾರಿಕೆ",
+    "crop": "ನಿಂಬೆ ಜಾತಿ"
+  },
+  {
+    "q": "ಪಾಲಿಹೌಸ್ ಕೃಷಿ ಲಾಭದಾಯಕವೇ?",
+    "a": "ದೊಡ್ಡ ಮೆಣಸಿನಕಾಯಿ (ಕ್ಯಾಪ್ಸಿಕಂ), ಸೌತೆಕಾಯಿ ಮತ್ತು ಹೂವುಗಳಂತಹ ಹೆಚ್ಚು ಮೌಲ್ಯದ ಬೆಳೆಗಳಿಗೆ ಹೆಚ್ಚಿನ ಇಳುವರಿ ಮತ್ತು ನಿಯಂತ್ರಿತ ಪರಿಸ್ಥಿತಿಯಿಂದ ಇದು ಲಾಭದಾಯಕವಾಗಬಹುದು. ಆದರೆ ಹೆಚ್ಚಿನ ಆರಂಭಿಕ ಬಂಡವಾಳ, ತಾಂತ್ರಿಕ ಕೌಶಲ್ಯ ಮತ್ತು ಉತ್ತಮ ಮಾರುಕಟ್ಟೆ ಸಂಪರ್ಕ ಬೇಕು. NHM ಅಡಿಯಲ್ಲಿ ಸಹಾಯಧನ ಲಭ್ಯವಿದೆ.",
+    "l": "kn",
+    "c": "ತೋಟಗಾರಿಕೆ",
+    "crop": "ಪಾಲಿಹೌಸ್"
+  },
+  {
+    "q": "ಅಣಬೆ ಕೃಷಿಯನ್ನು ಹೇಗೆ ಆರಂಭಿಸಬಹುದು?",
+    "a": "ಆಯ್ಸ್ಟರ್ ಅಥವಾ ಬಟನ್ ಅಣಬೆಯಿಂದ ಆರಂಭಿಸಿ. ಸ್ವಚ್ಛ, ತೇವಭರಿತ, ನೆರಳಿನ ಕೋಣೆ, ಭತ್ತದ ಹುಲ್ಲಿನಂತಹ ಪಾಶ್ಚರೀಕರಿಸಿದ ತಲಾಧಾರ ಮತ್ತು ವಿಶ್ವಾಸಾರ್ಹ ಮೂಲದ ಸ್ಪಾನ್ (ಬೀಜ) ಬೇಕು. ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರಗಳಲ್ಲಿ ತರಬೇತಿ ಲಭ್ಯ.",
+    "l": "kn",
+    "c": "ತೋಟಗಾರಿಕೆ",
+    "crop": "ಅಣಬೆ"
+  },
+  {
+    "q": "ಜೇನು ಸಾಕಾಣಿಕೆಯನ್ನು ಹೇಗೆ ಆರಂಭಿಸುವುದು?",
+    "a": "ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರದಲ್ಲಿ ತರಬೇತಿ ಪಡೆಯಿರಿ, ಪ್ರಮಾಣಿತ ಪೆಟ್ಟಿಗೆಗಳಲ್ಲಿ ಏಪಿಸ್ ಮೆಲ್ಲಿಫೆರಾ ಅಥವಾ ಏಪಿಸ್ ಸೆರಾನಾ ಜೇನು ಕುಟುಂಬಗಳನ್ನು ಖರೀದಿಸಿ, ಹೂ ಬಿಡುವ ಬೆಳೆಗಳ ಬಳಿ ಇರಿಸಿ ಮತ್ತು ನಿಯಮಿತವಾಗಿ ನಿರ್ವಹಿಸಿ. ಜೇನು ಮತ್ತು ಪರಾಗಸ್ಪರ್ಶದ ಲಾಭ ಆದಾಯ ಹೆಚ್ಚಿಸುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ತೋಟಗಾರಿಕೆ",
+    "crop": "ಜೇನು ಸಾಕಾಣಿಕೆ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ನನ್ನ ಮಣ್ಣಿನ ಗುಣಮಟ್ಟವನ್ನು ಹೇಗೆ ಪರೀಕ್ಷಿಸಬಹುದು?",
+    "a": "ಹೊಲದ 5-10 ಸ್ಥಳಗಳಿಂದ 15 ಸೆಂ.ಮೀ ಆಳದ ಮಣ್ಣಿನ ಮಾದರಿ ಸಂಗ್ರಹಿಸಿ, ಮಿಶ್ರಣ ಮಾಡಿ, ಸುಮಾರು 500 ಗ್ರಾಂ ಅನ್ನು ಸರ್ಕಾರಿ ಅಥವಾ ಖಾಸಗಿ ಮಣ್ಣು ಪರೀಕ್ಷಾ ಪ್ರಯೋಗಾಲಯಕ್ಕೆ ಕಳುಹಿಸಿ. ವರದಿಯಲ್ಲಿ pH, ಸಾವಯವ ಇಂಗಾಲ ಮತ್ತು ಸಾರಜನಕ, ರಂಜಕ, ಪೊಟ್ಯಾಶ್ ಪ್ರಮಾಣ ತಿಳಿಯುತ್ತದೆ; ಅದರ ಆಧಾರದ ಮೇಲೆ ಗೊಬ್ಬರ ಯೋಜನೆ ಮಾಡಬಹುದು.",
+    "l": "kn",
+    "c": "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ನನ್ನ ಮಣ್ಣು ಆಮ್ಲೀಯವಾಗಿದೆ. ಏನು ಮಾಡಬೇಕು?",
+    "a": "ಮಣ್ಣು ಪರೀಕ್ಷೆಯ ಆಧಾರದ ಮೇಲೆ ಕೃಷಿ ಸುಣ್ಣ ಅಥವಾ ಡೊಲೊಮೈಟ್ ಹಾಕಿ, ಸಾಮಾನ್ಯವಾಗಿ ಎಕರೆಗೆ 2-4 ಕ್ವಿಂಟಲ್. ಕಾಂಪೋಸ್ಟ್ ಅಥವಾ ತಿಪ್ಪೆಗೊಬ್ಬರ ಸೇರಿಸಿ ಮತ್ತು ಒಂದು ಹಂಗಾಮಿನ ನಂತರ ಮತ್ತೆ ಪರೀಕ್ಷಿಸಿ.",
+    "l": "kn",
+    "c": "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಕ್ಷಾರೀಯ ಅಥವಾ ಲವಣಯುಕ್ತ ಮಣ್ಣನ್ನು ಹೇಗೆ ಸರಿಪಡಿಸುವುದು?",
+    "a": "ಮಣ್ಣು ಪರೀಕ್ಷೆಯ ಪ್ರಕಾರ ಜಿಪ್ಸಂ ಹಾಕಿ, ಸಾವಯವ ವಸ್ತು ಸೇರಿಸಿ ಮತ್ತು ಉತ್ತಮ ಒಳಚರಂಡಿಯೊಂದಿಗೆ ಉತ್ತಮ ಗುಣಮಟ್ಟದ ನೀರಿನಿಂದ ಲವಣಗಳನ್ನು ತೊಳೆಯಿರಿ. ಸರಿಪಡಿಸುವ ಅವಧಿಯಲ್ಲಿ ಬಾರ್ಲಿ ಅಥವಾ ಸಕ್ಕರೆ ಬೀಟ್‌ನಂತಹ ಲವಣ ಸಹಿಷ್ಣು ಬೆಳೆಗಳನ್ನು ಬೆಳೆಯಿರಿ.",
+    "l": "kn",
+    "c": "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಎಷ್ಟು ಬಾರಿ ಮಣ್ಣು ಪರೀಕ್ಷೆ ಮಾಡಿಸಬೇಕು?",
+    "a": "ಪ್ರತಿ 2-3 ವರ್ಷಗಳಿಗೊಮ್ಮೆ ಪರೀಕ್ಷೆ ಮಾಡಿಸಿ. ತೀವ್ರ ಕೃಷಿ ಮಾಡುತ್ತಿದ್ದರೆ ಅಥವಾ ಇಳುವರಿ ಕಡಿಮೆಯಾಗುತ್ತಿದ್ದರೆ ಪ್ರತಿ ವರ್ಷ ಮಾಡಿಸಿ.",
+    "l": "kn",
+    "c": "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಮಣ್ಣಿನಲ್ಲಿ ಸಾವಯವ ಅಂಶವನ್ನು ಹೇಗೆ ಹೆಚ್ಚಿಸಬಹುದು?",
+    "a": "ಕಾಂಪೋಸ್ಟ್, ತಿಪ್ಪೆಗೊಬ್ಬರ ಅಥವಾ ಎರೆಹುಳು ಗೊಬ್ಬರ ಹಾಕಿ, ಸೆಣಬು, ಡಯಂಚಾದಂತಹ ಹಸಿರೆಲೆ ಗೊಬ್ಬರದ ಬೆಳೆಗಳನ್ನು ಬೆಳೆಯಿರಿ ಮತ್ತು ಬೆಳೆ ಅವಶೇಷಗಳನ್ನು ಸುಡದೆ ಮಣ್ಣಿಗೆ ಸೇರಿಸಿ.",
+    "l": "kn",
+    "c": "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಬೆಳೆ ಪರ್ಯಾಯ (ಬೆಳೆ ಸರದಿ) ಎಂದರೇನು ಮತ್ತು ಅದು ಏಕೆ ಮುಖ್ಯ?",
+    "a": "ಒಂದೇ ಜಮೀನಿನಲ್ಲಿ ವಿವಿಧ ಬೆಳೆಗಳನ್ನು ಒಂದರ ನಂತರ ಒಂದರಂತೆ ಬೆಳೆಯುವುದೇ ಬೆಳೆ ಪರ್ಯಾಯ. ಇದು ಕೀಟ ಮತ್ತು ರೋಗಗಳ ಚಕ್ರವನ್ನು ಮುರಿಯುತ್ತದೆ, ಪೋಷಕಾಂಶ ಬಳಕೆಯನ್ನು ಸಮತೋಲನಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಸುಧಾರಿಸುತ್ತದೆ, ವಿಶೇಷವಾಗಿ ದ್ವಿದಳ ಧಾನ್ಯಗಳನ್ನು ಸೇರಿಸಿದಾಗ.",
+    "l": "kn",
+    "c": "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಇಳಿಜಾರು ಹೊಲದಲ್ಲಿ ಮಣ್ಣಿನ ಸವಕಳಿಯನ್ನು ಹೇಗೆ ತಡೆಯುವುದು?",
+    "a": "ಸಮಪಾತಳಿ ಬೇಸಾಯ, ತಾರಸಿ ಬದುಗಳು, ಹುಲ್ಲಿನ ಪಟ್ಟಿಗಳು, ಹೊದಿಕೆ (ಮಲ್ಚಿಂಗ್) ಮತ್ತು ಹೊದಿಕೆ ಬೆಳೆಗಳನ್ನು ಬಳಸಿ. ಭಾರೀ ಮಳೆಯಲ್ಲಿ ಮಣ್ಣನ್ನು ಬೋಳಾಗಿ ಬಿಡಬೇಡಿ.",
+    "l": "kn",
+    "c": "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಹಸಿರೆಲೆ ಗೊಬ್ಬರ ಎಂದರೇನು?",
+    "a": "ಸೆಣಬು, ಡಯಂಚಾ ಅಥವಾ ಅಲಸಂದೆಯಂತಹ ವೇಗವಾಗಿ ಬೆಳೆಯುವ ಬೆಳೆಯನ್ನು ಹೂ ಬಿಡುವ ಮೊದಲು ಉಳುಮೆ ಮಾಡಿ ಮಣ್ಣಿಗೆ ಸೇರಿಸಿ ಸಾರಜನಕ ಮತ್ತು ಸಾವಯವ ವಸ್ತು ಒದಗಿಸುವುದು.",
+    "l": "kn",
+    "c": "ಮಣ್ಣಿನ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಮರಳು ಮಣ್ಣಿನಲ್ಲಿ ಯಾವ ಬೆಳೆ ಬೆಳೆಯಬಹುದು?",
+    "a": "ಕಡಲೆಕಾಯಿ, ಕಲ್ಲಂಗಡಿ, ಸಜ್ಜೆ, ಕ್ಯಾರೆಟ್ ಮತ್ತು ಅಲಸಂದೆ ಮರಳು ಮಣ್ಣಿನಲ್ಲಿ ಚೆನ್ನಾಗಿ ಬೆಳೆಯುತ್ತವೆ. ಮರಳು ಮಣ್ಣು ನೀರು ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳುವುದಿಲ್ಲವಾದ್ದರಿಂದ ಸಾವಯವ ವಸ್ತು ಸೇರಿಸಿ ಮತ್ತು ಆಗಾಗ್ಗೆ ನೀರು ಹಾಯಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಆಯ್ಕೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಜೇಡಿ ಮಣ್ಣಿಗೆ ಯಾವ ಬೆಳೆಗಳು ಸೂಕ್ತ?",
+    "a": "ಭತ್ತ, ಗೋಧಿ, ಹತ್ತಿ, ಕಬ್ಬು ಮತ್ತು ಸೋಯಾಬೀನ್ ಜೇಡಿ ಮಣ್ಣಿನಲ್ಲಿ ಚೆನ್ನಾಗಿ ಬೆಳೆಯುತ್ತವೆ, ಏಕೆಂದರೆ ಅದು ನೀರು ಮತ್ತು ಪೋಷಕಾಂಶಗಳನ್ನು ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳುತ್ತದೆ. ನೀರು ನಿಲ್ಲದಂತೆ ಒಳಚರಂಡಿ ವ್ಯವಸ್ಥೆ ಮಾಡಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಆಯ್ಕೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಒಣ ಪ್ರದೇಶಗಳಿಗೆ ಕಡಿಮೆ ನೀರು ಬೇಕಾಗುವ ಬೆಳೆಗಳು ಯಾವುವು?",
+    "a": "ಸಿರಿಧಾನ್ಯಗಳು (ಸಜ್ಜೆ, ಜೋಳ, ರಾಗಿ), ಕಡಲೆ ಮತ್ತು ಮಡಿಕೆ ಕಾಳು ಮುಂತಾದ ಬೇಳೆಕಾಳುಗಳು, ಎಳ್ಳು ಮತ್ತು ಹರಳು ಬರ ಸಹಿಷ್ಣು ಬೆಳೆಗಳಾಗಿದ್ದು ಕಡಿಮೆ ಮಳೆಯ ಪ್ರದೇಶಗಳಿಗೆ ಸೂಕ್ತ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಆಯ್ಕೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಅಂತರ ಬೆಳೆ ಎಂದರೇನು ಮತ್ತು ಯಾವ ಸಂಯೋಜನೆಗಳು ಉತ್ತಮ?",
+    "a": "ಎರಡು ಅಥವಾ ಹೆಚ್ಚು ಬೆಳೆಗಳನ್ನು ಒಟ್ಟಿಗೆ ಬೆಳೆಯುವುದೇ ಅಂತರ ಬೆಳೆ. ಮೆಕ್ಕೆಜೋಳದ ಜೊತೆ ಅಲಸಂದೆ, ಹತ್ತಿಯ ಜೊತೆ ಹೆಸರುಕಾಳು, ಕಬ್ಬಿನ ಜೊತೆ ಈರುಳ್ಳಿ ಅಥವಾ ಆಲೂಗಡ್ಡೆ ಉತ್ತಮ ಸಂಯೋಜನೆಗಳು.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಆಯ್ಕೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಒಂದು ಎಕರೆ ಸಣ್ಣ ಜಮೀನಿನಲ್ಲಿ ಉತ್ತಮ ಆದಾಯಕ್ಕಾಗಿ ಯಾವ ಬೆಳೆ ಉತ್ತಮ?",
+    "a": "ತರಕಾರಿ, ಹೂವು, ಸಾಂಬಾರ ಪದಾರ್ಥ ಮತ್ತು ಅಣಬೆ ಏಕದಳ ಧಾನ್ಯಗಳಿಗಿಂತ ಎಕರೆಗೆ ಹೆಚ್ಚು ಆದಾಯ ನೀಡುತ್ತವೆ. ಸ್ಥಳೀಯ ಮಾರುಕಟ್ಟೆ ಬೇಡಿಕೆ, ನೀರಿನ ಲಭ್ಯತೆ ಮತ್ತು ನಿಮ್ಮ ಅನುಭವದ ಆಧಾರದ ಮೇಲೆ ಆರಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಆಯ್ಕೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಮುಖ್ಯ ಬೆಳೆ ಹಂಗಾಮುಗಳು ಯಾವುವು?",
+    "a": "ಖಾರಿಫ್ (ಮುಂಗಾರು) ಬೆಳೆಗಳನ್ನು ಮಳೆಗಾಲದಲ್ಲಿ (ಜೂನ್-ಜುಲೈ) ಬಿತ್ತಿ ಅಕ್ಟೋಬರ್-ನವೆಂಬರ್‌ನಲ್ಲಿ ಕೊಯ್ಲು ಮಾಡಲಾಗುತ್ತದೆ. ರಬಿ (ಹಿಂಗಾರು) ಬೆಳೆಗಳನ್ನು ಅಕ್ಟೋಬರ್-ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಬಿತ್ತಿ ಮಾರ್ಚ್-ಏಪ್ರಿಲ್‌ನಲ್ಲಿ ಕೊಯ್ಲು ಮಾಡಲಾಗುತ್ತದೆ. ಜೈದ್ (ಬೇಸಿಗೆ) ಬೆಳೆಗಳನ್ನು ಮಾರ್ಚ್‌ನಿಂದ ಜೂನ್ ನಡುವೆ ಬೆಳೆಯಲಾಗುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಆಯ್ಕೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಗೋಧಿಯನ್ನು ಯಾವಾಗ ಬಿತ್ತಬೇಕು?",
+    "a": "ಉತ್ತರ ಭಾರತದಲ್ಲಿ ಸಕಾಲ ಬಿತ್ತನೆಗೆ ನವೆಂಬರ್ ಮೊದಲ ವಾರದಿಂದ ಮೂರನೇ ವಾರದವರೆಗೆ ಬಿತ್ತಿ. ಡಿಸೆಂಬರ್ ಆರಂಭದ ನಂತರದ ತಡ ಬಿತ್ತನೆ ಇಳುವರಿ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಗೋಧಿ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಗೋಧಿಗೆ ಬೀಜದ ಪ್ರಮಾಣ ಎಷ್ಟು?",
+    "a": "ಸಕಾಲ ಬಿತ್ತನೆಗೆ ಎಕರೆಗೆ ಸುಮಾರು 40 ಕೆ.ಜಿ (ಹೆಕ್ಟೇರಿಗೆ 100 ಕೆ.ಜಿ). ತಡ ಬಿತ್ತನೆಗೆ ಎಕರೆಗೆ 50 ಕೆ.ಜಿ ಬಳಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಗೋಧಿ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಗೋಧಿಗೆ ಎಷ್ಟು ಬಾರಿ ನೀರು ಹಾಯಿಸಬೇಕು?",
+    "a": "ಸಾಮಾನ್ಯವಾಗಿ 4-6 ಬಾರಿ. ಕಿರೀಟ ಬೇರು ಹೊರಹೊಮ್ಮುವ ಹಂತ (ಬಿತ್ತನೆಯ 20-25 ದಿನಗಳ ನಂತರ), ತೆಂಡೆ ಒಡೆಯುವ ಹಂತ, ಹೂ ಬಿಡುವ ಹಂತ ಮತ್ತು ಕಾಳು ತುಂಬುವ ಹಂತಗಳು ಅತ್ಯಂತ ನಿರ್ಣಾಯಕ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಗೋಧಿ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಗೋಧಿಯಲ್ಲಿ ಹಳದಿ ತುಕ್ಕು ರೋಗವನ್ನು ಹೇಗೆ ನಿಯಂತ್ರಿಸುವುದು?",
+    "a": "ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಬೆಳೆಯಿರಿ, ಹೆಚ್ಚುವರಿ ಸಾರಜನಕ ತಪ್ಪಿಸಿ, ಜನವರಿ-ಫೆಬ್ರವರಿಯಲ್ಲಿ ಗಮನಿಸುತ್ತಿರಿ. ಎಲೆಗಳ ಮೇಲೆ ಹಳದಿ ಪಟ್ಟೆಗಳು ಕಂಡುಬಂದರೆ ಶಿಫಾರಸು ಮಾಡಿದ ಶಿಲೀಂಧ್ರನಾಶಕ (ಉದಾ: ಪ್ರೊಪಿಕೊನಜೋಲ್) ಅನ್ನು ಲೇಬಲ್ ಪ್ರಕಾರ ಸಿಂಪಡಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಗೋಧಿ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಭತ್ತದ ಸಸಿಗಳನ್ನು ನಾಟಿ ಮಾಡಲು ಉತ್ತಮ ಸಮಯ ಯಾವುದು?",
+    "a": "21-30 ದಿನಗಳ ಸಸಿಗಳನ್ನು ನಾಟಿ ಮಾಡಿ, ಮುಂಗಾರು ಆರಂಭವನ್ನು ಅವಲಂಬಿಸಿ ಸಾಮಾನ್ಯವಾಗಿ ಜೂನ್-ಜುಲೈನಲ್ಲಿ. ಪ್ರತಿ ಗುಂಪಿಗೆ 2-3 ಸಸಿಗಳನ್ನು ನೆಡಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಭತ್ತ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಭತ್ತಕ್ಕೆ ಎಷ್ಟು ನೀರು ಬೇಕು ಮತ್ತು ಅದನ್ನು ಹೇಗೆ ಉಳಿಸಬಹುದು?",
+    "a": "ಸಾಂಪ್ರದಾಯಿಕ ನೀರು ನಿಲ್ಲಿಸುವ ಭತ್ತಕ್ಕೆ 1,200-1,500 ಮಿ.ಮೀ ನೀರು ಬೇಕು. ಒಣ-ಒದ್ದೆ ಪರ್ಯಾಯ ನೀರಾವರಿ, ನೇರ ಬಿತ್ತನೆ ಭತ್ತ ಮತ್ತು SRI ವಿಧಾನದಿಂದ ನೀರಿನ ಬಳಕೆಯನ್ನು ಶೇ. 25-40 ರಷ್ಟು ಕಡಿಮೆ ಮಾಡಬಹುದು.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಭತ್ತ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಭತ್ತದ SRI ಕೃಷಿ ವಿಧಾನ ಎಂದರೇನು?",
+    "a": "ಶ್ರೀ ಪದ್ಧತಿ (System of Rice Intensification) ಯಲ್ಲಿ ಎಳೆಯ (8-12 ದಿನಗಳ) ಒಂದೊಂದೇ ಸಸಿಯನ್ನು ವಿಶಾಲ ಅಂತರದಲ್ಲಿ ನೆಟ್ಟು, ಮಧ್ಯಂತರ ನೀರಾವರಿ ಮಾಡಿ ಕೋನೋವೀಡರ್‌ನಿಂದ ಕಳೆ ತೆಗೆಯಲಾಗುತ್ತದೆ. ಇದರಿಂದ ಕಡಿಮೆ ಬೀಜ ಮತ್ತು ನೀರಿನಲ್ಲಿ ಹೆಚ್ಚು ಇಳುವರಿ ಸಿಗುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಭತ್ತ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ನನ್ನ ಭತ್ತದ ಎಲೆಗಳ ಮೇಲೆ ವಜ್ರಾಕಾರದ ಚುಕ್ಕೆಗಳಿವೆ. ಸಮಸ್ಯೆ ಏನು?",
+    "a": "ಇದು ಬೆಂಕಿ ರೋಗ (ಬ್ಲಾಸ್ಟ್) ಆಗಿರಬಹುದು. ಹೆಚ್ಚುವರಿ ಸಾರಜನಕ ತಪ್ಪಿಸಿ, ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಬಳಸಿ, ಲಕ್ಷಣಗಳು ಕಂಡಾಗ ಲೇಬಲ್ ಶಿಫಾರಸಿನಂತೆ ಟ್ರೈಸೈಕ್ಲಜೋಲ್ ಸಿಂಪಡಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಭತ್ತ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಯಾವ ಅಂತರ ಬಳಸಬೇಕು?",
+    "a": "ಸಾಲುಗಳ ನಡುವೆ 60 ಸೆಂ.ಮೀ ಮತ್ತು ಗಿಡಗಳ ನಡುವೆ 20-25 ಸೆಂ.ಮೀ ಅಂತರ ಇಡಿ. ತಳಿಯ ಶಿಫಾರಸಿನಂತೆ ಎಕರೆಗೆ ಸುಮಾರು 30,000-33,000 ಗಿಡಗಳು ಇರಬೇಕು.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಮೆಕ್ಕೆಜೋಳ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಮೆಕ್ಕೆಜೋಳದಲ್ಲಿ ಸೈನಿಕ ಹುಳುವನ್ನು (ಫಾಲ್ ಆರ್ಮಿವರ್ಮ್) ಹೇಗೆ ನಿಯಂತ್ರಿಸುವುದು?",
+    "a": "ಬೇಗನೆ ಹೊಲವನ್ನು ಪರಿಶೀಲಿಸಿ, ಮೊಟ್ಟೆಯ ಗುಂಪುಗಳನ್ನು ಕೈಯಿಂದ ತೆಗೆಯಿರಿ, ಆರಂಭಿಕ ಹಂತದಲ್ಲಿ ಬೇವಿನ ಆಧಾರಿತ ಉತ್ಪನ್ನ ಬಳಸಿ. ಹಾನಿ ಮಿತಿ ಮೀರಿದರೆ ಎಮಾಮೆಕ್ಟಿನ್ ಬೆಂಜೊಯೇಟ್ ಅಥವಾ ಸ್ಪೈನೆಟೊರಾಮ್‌ನಂತಹ ಶಿಫಾರಸು ಮಾಡಿದ ಕೀಟನಾಶಕವನ್ನು ಬೆಳಿಗ್ಗೆ ಅಥವಾ ಸಂಜೆ ಸುಳಿಯೊಳಗೆ ಸಿಂಪಡಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಮೆಕ್ಕೆಜೋಳ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಹತ್ತಿಯಲ್ಲಿ ಗುಲಾಬಿ ಕಾಯಿಕೊರಕವನ್ನು ಹೇಗೆ ನಿರ್ವಹಿಸುವುದು?",
+    "a": "ಮೇಲ್ವಿಚಾರಣೆಗೆ ಲೈಂಗಿಕ ಆಕರ್ಷಕ (ಫೆರೋಮೋನ್) ಬಲೆ ಬಳಸಿ, ತೀರಾ ಬೇಗ ಅಥವಾ ತಡವಾಗಿ ಬಿತ್ತನೆ ತಪ್ಪಿಸಿ, ಕೊಯ್ಲಿನ ನಂತರ ಬೆಳೆ ಅವಶೇಷಗಳನ್ನು ನಾಶಮಾಡಿ ಮತ್ತು ಮಿತಿ ಮೀರಿದಾಗ ಮಾತ್ರ ಶಿಫಾರಸು ಮಾಡಿದ ಸಿಂಪರಣೆ ಮಾಡಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಹತ್ತಿ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಹತ್ತಿಗೆ ಸರಿಯಾದ ಅಂತರ ಎಷ್ಟು?",
+    "a": "ತಳಿ ಮತ್ತು ಮಣ್ಣಿನ ಮೇಲೆ ಅವಲಂಬಿತ; ಸಾಮಾನ್ಯವಾಗಿ ಹೈಬ್ರಿಡ್‌ಗಳಿಗೆ 90 x 60 ಸೆಂ.ಮೀ ಮತ್ತು ಕುಬ್ಜ ತಳಿಗಳಿಗೆ 60 x 30 ಸೆಂ.ಮೀ. ನಿಮ್ಮ ಸ್ಥಳೀಯ ಕೃಷಿ ವಿಶ್ವವಿದ್ಯಾಲಯದ ಶಿಫಾರಸನ್ನು ಅನುಸರಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಹತ್ತಿ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಕಬ್ಬು ನಾಟಿಗೆ ಯಾವ ವಿಧಾನ ಉತ್ತಮ?",
+    "a": "ಒಂದು ಕಣ್ಣಿನ ತುಂಡುಗಳೊಂದಿಗೆ ರಿಂಗ್-ಪಿಟ್ ಮತ್ತು ಕಂದಕ ನಾಟಿ ವಿಧಾನ ಉತ್ತಮ ಮೊಳಕೆ ಮತ್ತು ತೆಂಡೆ ನೀಡುತ್ತದೆ. ನಾಟಿಗೆ ಮೊದಲು ತುಂಡುಗಳನ್ನು ಶಿಲೀಂಧ್ರನಾಶಕದಿಂದ ಉಪಚರಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಕಬ್ಬು"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಕಬ್ಬಿನಲ್ಲಿ ಕೆಂಪು ಕೊಳೆ ರೋಗವನ್ನು ಹೇಗೆ ನಿಯಂತ್ರಿಸುವುದು?",
+    "a": "ನಿರೋಧಕ ತಳಿಗಳ ರೋಗಮುಕ್ತ ತುಂಡುಗಳನ್ನು ಬಳಸಿ, ತುಂಡುಗಳನ್ನು ಶಿಲೀಂಧ್ರನಾಶಕದಿಂದ ಉಪಚರಿಸಿ, ರೋಗ ಬಾಧಿತ ಗಿಡಗುಂಪುಗಳನ್ನು ಕಿತ್ತು ಸುಟ್ಟುಹಾಕಿ ಮತ್ತು ರೋಗಪೀಡಿತ ಬೆಳೆಯ ಕುಂಡಿ (ರೇಟೂನ್) ಬೆಳೆಯನ್ನು ತಪ್ಪಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಕಬ್ಬು"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಕಡಲೆಯನ್ನು ಯಾವಾಗ ಬಿತ್ತಬೇಕು?",
+    "a": "ಮಳೆ ಆಶ್ರಿತ ಪರಿಸ್ಥಿತಿಯಲ್ಲಿ ಅಕ್ಟೋಬರ್ ಮಧ್ಯದಿಂದ ನವೆಂಬರ್ ಮಧ್ಯದವರೆಗೆ ಬಿತ್ತಿ. ರೈಜೋಬಿಯಂ ಜೀವಾಣು ಮತ್ತು ಶಿಲೀಂಧ್ರನಾಶಕದಿಂದ ಉಪಚರಿಸಿದ ಎಕರೆಗೆ 30-35 ಕೆ.ಜಿ ಬೀಜ ಬಳಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಕಡಲೆ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಬಿತ್ತನೆಗೆ ಮೊದಲು ಸೋಯಾಬೀನ್ ಬೀಜಗಳನ್ನು ಹೇಗೆ ಉಪಚರಿಸುವುದು?",
+    "a": "ಮೊದಲು ಥೈರಾಮ್ ಅಥವಾ ಕಾರ್ಬೆಂಡಜಿಮ್ ಶಿಲೀಂಧ್ರನಾಶಕದಿಂದ, ನಂತರ ಬೇರುಗಂಟು ಹೆಚ್ಚಿಸಲು ರೈಜೋಬಿಯಂ ಮತ್ತು ರಂಜಕ ಲಭ್ಯತೆ ಹೆಚ್ಚಿಸಲು PSB ಜೀವಾಣುಗಳಿಂದ ಉಪಚರಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಸೋಯಾಬೀನ್"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ನನ್ನ ಟೊಮೆಟೊ ಎಲೆಗಳು ಮುದುರಿಕೊಂಡು ಹಳದಿಯಾಗುತ್ತಿವೆ. ಏಕೆ?",
+    "a": "ಇದು ಸಾಮಾನ್ಯವಾಗಿ ಬಿಳಿ ನೊಣದಿಂದ ಹರಡುವ ಎಲೆ ಮುದುರು ವೈರಸ್ ರೋಗ. ಬಾಧಿತ ಗಿಡಗಳನ್ನು ತೆಗೆಯಿರಿ, ಹಳದಿ ಅಂಟು ಬಲೆ ಬಳಸಿ, ಬೇವಿನ ಎಣ್ಣೆ ಅಥವಾ ಶಿಫಾರಸು ಮಾಡಿದ ಕೀಟನಾಶಕದಿಂದ ಬಿಳಿ ನೊಣ ನಿಯಂತ್ರಿಸಿ ಮತ್ತು ನಿರೋಧಕ ತಳಿಗಳನ್ನು ನೆಡಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಟೊಮೆಟೊ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ನನ್ನ ಟೊಮೆಟೊ ಕಾಯಿಗಳ ಕೆಳಭಾಗದಲ್ಲಿ ಕಪ್ಪು ಕಲೆಗಳು ಏಕೆ ಬರುತ್ತಿವೆ?",
+    "a": "ಇದು ಕ್ಯಾಲ್ಸಿಯಂ ಕೊರತೆ ಅಥವಾ ಅಸಮ ನೀರಾವರಿಯಿಂದ ಬರುವ ಕಾಯಿ ತುದಿ ಕೊಳೆ ರೋಗ. ಸ್ಥಿರವಾದ ತೇವಾಂಶ ಕಾಪಾಡಿ, ಹೊದಿಕೆ ಹಾಕಿ ಮತ್ತು ಎಲೆ ಸಿಂಪರಣೆ ಅಥವಾ ಮಣ್ಣಿನ ಮೂಲಕ ಕ್ಯಾಲ್ಸಿಯಂ ಒದಗಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಟೊಮೆಟೊ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಆಲೂಗಡ್ಡೆಯಲ್ಲಿ ಎಲೆ ಅಂಗಮಾರಿ (ಲೇಟ್ ಬ್ಲೈಟ್) ರೋಗವನ್ನು ಹೇಗೆ ತಡೆಯುವುದು?",
+    "a": "ಪ್ರಮಾಣೀಕೃತ ಬೀಜ ಬಳಸಿ, ನಿರೋಧಕ ತಳಿಗಳನ್ನು ನೆಡಿ, ಮೇಲಿನಿಂದ ನೀರು ಸಿಂಪಡಿಸುವುದನ್ನು ತಪ್ಪಿಸಿ ಮತ್ತು ತಂಪಾದ ತೇವಭರಿತ ಹವೆಯಲ್ಲಿ ತಡೆಗಟ್ಟುವ ಕ್ರಮವಾಗಿ ಮ್ಯಾಂಕೋಜೆಬ್ ಸಿಂಪಡಿಸಿ. ಲಕ್ಷಣ ಕಂಡಾಗ ಅಂತರ್ವ್ಯಾಪಿ ಶಿಲೀಂಧ್ರನಾಶಕ ಬಳಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಆಲೂಗಡ್ಡೆ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಕೊಯ್ಲಿನ ನಂತರ ಈರುಳ್ಳಿಯನ್ನು ಹೇಗೆ ಸಂಗ್ರಹಿಸಬೇಕು?",
+    "a": "ಕುತ್ತಿಗೆ ಒಣಗುವವರೆಗೆ 7-10 ದಿನ ಹೊಲದಲ್ಲಿ ಅಥವಾ ನೆರಳಿನಲ್ಲಿ ಒಣಗಿಸಿ, ನಂತರ ಗಾಳಿಯಾಡುವ ಕಟ್ಟಡಗಳಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ. ಸಂಗ್ರಹ ಸ್ಥಳ ತಂಪಾಗಿ, ಒಣಗಿ, ನೇರ ಬಿಸಿಲಿನಿಂದ ದೂರವಿರಲಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಈರುಳ್ಳಿ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ನನ್ನ ಮೆಣಸಿನಕಾಯಿ ಹೂವುಗಳು ಉದುರುತ್ತಿವೆ. ಏಕೆ?",
+    "a": "ಹೆಚ್ಚು ಉಷ್ಣಾಂಶ, ನೀರಿನ ಕೊರತೆ, ಪೋಷಕಾಂಶ ಅಸಮತೋಲನ ಅಥವಾ ಥ್ರಿಪ್ಸ್ ಮತ್ತು ನುಸಿ ಕೀಟಗಳಿಂದ ಹೂ ಉದುರುತ್ತದೆ. ನಿಯಮಿತ ನೀರಾವರಿ ಮಾಡಿ, ಬೋರಾನ್ ಸೇರಿದಂತೆ ಸಮತೋಲಿತ ಪೋಷಕಾಂಶ ನೀಡಿ ಮತ್ತು ರಸ ಹೀರುವ ಕೀಟಗಳನ್ನು ನಿಯಂತ್ರಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಮೆಣಸಿನಕಾಯಿ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಬದನೆಕಾಯಿಯಲ್ಲಿ ಕಾಂಡ ಮತ್ತು ಕಾಯಿ ಕೊರಕವನ್ನು ಹೇಗೆ ನಿಯಂತ್ರಿಸುವುದು?",
+    "a": "ಬಾಧಿತ ಕುಡಿಗಳು ಮತ್ತು ಕಾಯಿಗಳನ್ನು ತೆಗೆದು ನಾಶಮಾಡಿ, ಫೆರೋಮೋನ್ ಬಲೆ ಅಳವಡಿಸಿ ಮತ್ತು ಆರಂಭಿಕ ಹಂತದಲ್ಲೇ ಬೇವು ಆಧಾರಿತ ಅಥವಾ ಶಿಫಾರಸು ಮಾಡಿದ ಕೀಟನಾಶಕ ಸಿಂಪಡಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೆಳೆ ಕೃಷಿ",
+    "crop": "ಬದನೆಕಾಯಿ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: NPK ಎಂದರೇನು ಮತ್ತು ಅದು ಏಕೆ ಮುಖ್ಯ?",
+    "a": "NPK ಎಂದರೆ ಸಾರಜನಕ (N), ರಂಜಕ (P) ಮತ್ತು ಪೊಟ್ಯಾಶ್ (K). ಸಾರಜನಕ ಎಲೆ ಬೆಳವಣಿಗೆಗೆ, ರಂಜಕ ಬೇರು ಮತ್ತು ಹೂ ಬಿಡುವಿಕೆಗೆ, ಪೊಟ್ಯಾಶ್ ಕಾಳಿನ ಗುಣಮಟ್ಟ ಮತ್ತು ರೋಗ ನಿರೋಧಕತೆಗೆ ಸಹಕಾರಿ.",
+    "l": "kn",
+    "c": "ರಸಗೊಬ್ಬರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಗೋಧಿಗೆ ಎಷ್ಟು ಯೂರಿಯಾ ಹಾಕಬೇಕು?",
+    "a": "ಸಾಮಾನ್ಯವಾಗಿ ಹೆಕ್ಟೇರಿಗೆ ಸುಮಾರು 120 ಕೆ.ಜಿ ಸಾರಜನಕ ಹಂತ ಹಂತವಾಗಿ, ಅಂದರೆ ಸುಮಾರು 260 ಕೆ.ಜಿ ಯೂರಿಯಾ. ಅರ್ಧದಷ್ಟನ್ನು ಬಿತ್ತನೆ ವೇಳೆ ಮತ್ತು ಉಳಿದದ್ದನ್ನು ಮೊದಲ ನೀರಾವರಿಯ ನಂತರ ಹಾಕಿ; ಮಣ್ಣು ಪರೀಕ್ಷೆಯ ಪ್ರಕಾರ ಹೊಂದಿಸಿ.",
+    "l": "kn",
+    "c": "ರಸಗೊಬ್ಬರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ನ್ಯಾನೋ ಯೂರಿಯಾ ಎಂದರೇನು ಮತ್ತು ಅದು ಉಪಯುಕ್ತವೇ?",
+    "a": "ನ್ಯಾನೋ ಯೂರಿಯಾ ಎಲೆಗಳ ಮೇಲೆ ಸಿಂಪಡಿಸುವ ದ್ರವ ಸಾರಜನಕ ಗೊಬ್ಬರ. ಇದು ಸಾಮಾನ್ಯ ಯೂರಿಯಾ ಬಳಕೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಸಹಕಾರಿ, ಆದರೆ ಶಿಫಾರಸು ಮಾಡಿದ ಪ್ರಮಾಣ ಮತ್ತು ಬೆಳೆಯ ಹಂತದಲ್ಲಿ ಮಾತ್ರ ಬಳಸಬೇಕು.",
+    "l": "kn",
+    "c": "ರಸಗೊಬ್ಬರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ನನ್ನ ಬೆಳೆಗೆ ಸಾರಜನಕ ಕೊರತೆ ಇದೆಯೇ ಎಂದು ಹೇಗೆ ತಿಳಿಯುವುದು?",
+    "a": "ಹಳೆಯ ಎಲೆಗಳು ತುದಿಯಿಂದ ಮಸುಕಾದ ಹಳದಿ ಬಣ್ಣಕ್ಕೆ ತಿರುಗುತ್ತವೆ, ಬೆಳವಣಿಗೆ ಕುಂಠಿತವಾಗುತ್ತದೆ ಮತ್ತು ತೆಂಡೆ ಕಡಿಮೆಯಾಗುತ್ತದೆ. ಸಾರಜನಕ ಹಾಕುವ ಮೊದಲು ಮಣ್ಣು ಅಥವಾ ಎಲೆ ಪರೀಕ್ಷೆಯಿಂದ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+    "l": "kn",
+    "c": "ರಸಗೊಬ್ಬರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಸತುವಿನ ಕೊರತೆಯ ಲಕ್ಷಣಗಳು ಯಾವುವು?",
+    "a": "ಎಳೆಯ ಎಲೆಗಳ ನರಗಳ ನಡುವೆ ತಿಳಿ ಹಳದಿ ಅಥವಾ ಬಿಳಿ ಮಚ್ಚೆಗಳು, ಗಿಣ್ಣುಗಳ ನಡುವೆ ಅಂತರ ಕಡಿಮೆ ಮತ್ತು ಕುಂಠಿತ ಬೆಳವಣಿಗೆ. ಭತ್ತದಲ್ಲಿ ಇದು ಖೈರಾ ರೋಗವಾಗಿ ಕಾಣುತ್ತದೆ. ಎಕರೆಗೆ ಸುಮಾರು 10 ಕೆ.ಜಿ ಜಿಂಕ್ ಸಲ್ಫೇಟ್ ಅಥವಾ ಎಲೆ ಸಿಂಪರಣೆ ಮಾಡಿ.",
+    "l": "kn",
+    "c": "ರಸಗೊಬ್ಬರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ರಾಸಾಯನಿಕ ಗೊಬ್ಬರದ ಜೊತೆ ಕಾಂಪೋಸ್ಟ್ ಬಳಸಬಹುದೇ?",
+    "a": "ಹೌದು. ಕಡಿಮೆ ಪ್ರಮಾಣದ ರಾಸಾಯನಿಕ ಗೊಬ್ಬರದ ಜೊತೆ ಕಾಂಪೋಸ್ಟ್ ಬಳಸುವ ಸಮಗ್ರ ಪೋಷಕಾಂಶ ನಿರ್ವಹಣೆ ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಸುಧಾರಿಸಿ ಇಳುವರಿಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ರಸಗೊಬ್ಬರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಮನೆಯಲ್ಲಿ ಕಾಂಪೋಸ್ಟ್ ಹೇಗೆ ತಯಾರಿಸುವುದು?",
+    "a": "ಗುಂಡಿ ಅಥವಾ ರಾಶಿಯಲ್ಲಿ ಒಣ ಅವಶೇಷಗಳು, ಹಸಿರು ತ್ಯಾಜ್ಯ ಮತ್ತು ಸೆಗಣಿಯನ್ನು ಪದರ ಪದರವಾಗಿ ಹಾಕಿ, ತೇವ ಕಾಪಾಡಿ ಮತ್ತು 2-3 ವಾರಗಳಿಗೊಮ್ಮೆ ತಿರುಗಿಸಿ. ಗಾಢ ಬಣ್ಣ, ಪುಡಿಯಾದ ರೂಪ ಮತ್ತು ಮಣ್ಣಿನ ವಾಸನೆ ಬಂದಾಗ 2-3 ತಿಂಗಳಲ್ಲಿ ಸಿದ್ಧವಾಗುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ರಸಗೊಬ್ಬರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಎರೆಹುಳು ಗೊಬ್ಬರ ಎಂದರೇನು ಮತ್ತು ಅದನ್ನು ಹೇಗೆ ತಯಾರಿಸುವುದು?",
+    "a": "ನೆರಳಿನ ಪಾತಿಗಳಲ್ಲಿ ಸಾವಯವ ತ್ಯಾಜ್ಯ ತಿಂದು ಎರೆಹುಳುಗಳು (ಸಾಮಾನ್ಯವಾಗಿ ಐಸೇನಿಯಾ ಫೆಟಿಡಾ) ತಯಾರಿಸುವ ಗೊಬ್ಬರವೇ ಎರೆಹುಳು ಗೊಬ್ಬರ. ಪಾತಿಗಳನ್ನು ತೇವವಾಗಿಡಿ, ನೇರ ಬಿಸಿಲಿನಿಂದ ರಕ್ಷಿಸಿ ಮತ್ತು ಸುಮಾರು 45-60 ದಿನಗಳಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ.",
+    "l": "kn",
+    "c": "ರಸಗೊಬ್ಬರ ನಿರ್ವಹಣೆ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಹನಿ ನೀರಾವರಿ ಎಂದರೇನು ಮತ್ತು ಅದರ ಪ್ರಯೋಜನಗಳೇನು?",
+    "a": "ಹನಿ ನೀರಾವರಿಯಲ್ಲಿ ಪೈಪ್ ಮತ್ತು ಡ್ರಿಪ್ಪರ್‌ಗಳ ಮೂಲಕ ನೇರವಾಗಿ ಬೇರು ವಲಯಕ್ಕೆ ನೀರು ಕೊಡಲಾಗುತ್ತದೆ. ಇದು ಶೇ. 30-50 ನೀರು ಉಳಿಸುತ್ತದೆ, ಕಳೆ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ ಮತ್ತು ಇಳುವರಿ ಹೆಚ್ಚಿಸುತ್ತದೆ, ವಿಶೇಷವಾಗಿ ತರಕಾರಿ, ತೋಟಗಾರಿಕೆ ಮತ್ತು ಕಬ್ಬಿಗೆ.",
+    "l": "kn",
+    "c": "ನೀರಾವರಿ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಹನಿ ಅಥವಾ ತುಂತುರು ನೀರಾವರಿಗೆ ಸಹಾಯಧನ ಇದೆಯೇ?",
+    "a": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಕೃಷಿ ಸಿಂಚಾಯಿ ಯೋಜನೆ (ಪರ್ ಡ್ರಾಪ್ ಮೋರ್ ಕ್ರಾಪ್) ಯಂತಹ ಯೋಜನೆಗಳ ಅಡಿಯಲ್ಲಿ ಅನೇಕ ರಾಜ್ಯಗಳು ಸಹಾಯಧನ ನೀಡುತ್ತವೆ. ಪ್ರಸ್ತುತ ದರ ಮತ್ತು ಅರ್ಹತೆಗಾಗಿ ನಿಮ್ಮ ಜಿಲ್ಲಾ ಕೃಷಿ ಅಥವಾ ತೋಟಗಾರಿಕಾ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "l": "kn",
+    "c": "ನೀರಾವರಿ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ನನ್ನ ಬೆಳೆಗೆ ಯಾವಾಗ ನೀರು ಹಾಯಿಸಬೇಕು ಎಂದು ಹೇಗೆ ತಿಳಿಯುವುದು?",
+    "a": "ಬೇರಿನ ಆಳದಲ್ಲಿ ಮಣ್ಣನ್ನು ಕೈಯಿಂದ ಹಿಸುಕಿ ತೇವಾಂಶ ಪರೀಕ್ಷಿಸಿ. ಮಣ್ಣು ಉಂಡೆಯಾಗದಿದ್ದರೆ ನೀರು ಹಾಯಿಸಿ. ಹೂ ಬಿಡುವ ಮತ್ತು ಕಾಳು ತುಂಬುವಂತಹ ಬೆಳೆಯ ನಿರ್ಣಾಯಕ ಹಂತಗಳನ್ನೂ ಗಮನಿಸಿ.",
+    "l": "kn",
+    "c": "ನೀರಾವರಿ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ನೀರಾವರಿಗೆ ದಿನದ ಯಾವ ಸಮಯ ಉತ್ತಮ?",
+    "a": "ಮುಂಜಾನೆ ಅಥವಾ ಸಂಜೆ ನೀರು ಹಾಯಿಸಿದರೆ ಆವಿಯಾಗುವ ನಷ್ಟ ಮತ್ತು ಗಿಡಗಳ ಮೇಲಿನ ಶಾಖದ ಒತ್ತಡ ಕಡಿಮೆಯಾಗುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ನೀರಾವರಿ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ನನ್ನ ಜಮೀನಿನಲ್ಲಿ ನೀರನ್ನು ಹೇಗೆ ಸಂರಕ್ಷಿಸಬಹುದು?",
+    "a": "ಹೊದಿಕೆ (ಮಲ್ಚಿಂಗ್), ಹನಿ ಅಥವಾ ತುಂತುರು ವ್ಯವಸ್ಥೆ, ಕೃಷಿ ಹೊಂಡ, ಮಳೆ ನೀರು ಸಂಗ್ರಹ, ಲೇಸರ್ ಭೂ ಸಮತಟ್ಟು ಮತ್ತು ಬರ ಸಹಿಷ್ಣು ಬೆಳೆಗಳನ್ನು ಬಳಸಿ.",
+    "l": "kn",
+    "c": "ನೀರಾವರಿ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಮಲ್ಚಿಂಗ್ (ಹೊದಿಕೆ) ಎಂದರೇನು ಮತ್ತು ಅದರ ಪ್ರಯೋಜನಗಳೇನು?",
+    "a": "ಮಣ್ಣನ್ನು ಹುಲ್ಲು, ಎಲೆಗಳು ಅಥವಾ ಪ್ಲಾಸ್ಟಿಕ್ ಹಾಳೆಯಿಂದ ಮುಚ್ಚುವುದೇ ಮಲ್ಚಿಂಗ್. ಇದು ತೇವಾಂಶ ಉಳಿಸುತ್ತದೆ, ಕಳೆ ತಡೆಯುತ್ತದೆ, ಮಣ್ಣಿನ ತಾಪಮಾನ ಸಮತೋಲನಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಸಾವಯವ ಹೊದಿಕೆಯಾದರೆ ಸಾವಯವ ವಸ್ತು ಸೇರಿಸುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ನೀರಾವರಿ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಸಮಗ್ರ ಕೀಟ ನಿರ್ವಹಣೆ (IPM) ಎಂದರೇನು?",
+    "a": "IPM ಎಂದರೆ ಬೆಳೆ ಪರ್ಯಾಯ, ನಿರೋಧಕ ತಳಿಗಳು, ಜೈವಿಕ ನಿಯಂತ್ರಣ, ಬಲೆಗಳು ಮತ್ತು ಅಗತ್ಯಕ್ಕೆ ತಕ್ಕ ಕೀಟನಾಶಕ ಬಳಕೆಯನ್ನು ಸಂಯೋಜಿಸಿ, ರಾಸಾಯನಿಕಗಳ ಅವಲಂಬನೆ ಕಡಿಮೆ ಮಾಡುತ್ತಾ ಕೀಟಗಳನ್ನು ಹಾನಿಕರ ಮಟ್ಟಕ್ಕಿಂತ ಕೆಳಗೆ ಇಡುವ ವಿಧಾನ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪರಣೆಯನ್ನು ಹೇಗೆ ತಯಾರಿಸುವುದು?",
+    "a": "1 ಲೀಟರ್ ನೀರಿಗೆ 3-5 ಮಿ.ಲೀ ಬೇವಿನ ಎಣ್ಣೆ ಮತ್ತು 1 ಮಿ.ಲೀ ದ್ರವ ಸೋಪು ಬೆರೆಸಿ, ಚೆನ್ನಾಗಿ ಕುಲುಕಿ, ಸಂಜೆ ಎಲೆಗಳ ಎರಡೂ ಬದಿ ಸಿಂಪಡಿಸಿ. ಇದು ಹೇನು, ಬಿಳಿ ನೊಣ ಮತ್ತು ಕಂಬಳಿ ಹುಳುಗಳ ವಿರುದ್ಧ ಕೆಲಸ ಮಾಡುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಗಿಡಹೇನುಗಳನ್ನು (ಏಫಿಡ್) ನೈಸರ್ಗಿಕವಾಗಿ ಹೇಗೆ ನಿಯಂತ್ರಿಸುವುದು?",
+    "a": "ಬೇವಿನ ಎಣ್ಣೆ ಅಥವಾ ಸೋಪು ನೀರು ಸಿಂಪಡಿಸಿ, ಲೇಡಿಬರ್ಡ್ ದುಂಬಿಗಳನ್ನು ಬಿಡಿ, ಹಳದಿ ಅಂಟು ಬಲೆ ಬಳಸಿ ಮತ್ತು ಹೆಚ್ಚು ಸಾರಜನಕ ಹಾಕುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಫೆರೋಮೋನ್ ಬಲೆಗಳು ಎಂದರೇನು ಮತ್ತು ಅವನ್ನು ಹೇಗೆ ಬಳಸುವುದು?",
+    "a": "ನಿರ್ದಿಷ್ಟ ಕೀಟಗಳ ಗಂಡು ಕೀಟಗಳನ್ನು ಆಕರ್ಷಿಸುವ ಆಮಿಷ ಆಧಾರಿತ ಬಲೆಗಳಿವು. ಕೀಟ ಪ್ರಮಾಣ ಗಮನಿಸಲು ಮತ್ತು ಸಿಂಪರಣೆ ನಿರ್ಧರಿಸಲು ಎಕರೆಗೆ 4-5 ಬಲೆಗಳನ್ನು ಅಳವಡಿಸಿ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಕೀಟನಾಶಕಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಹೇಗೆ ಬಳಸುವುದು?",
+    "a": "ಶಿಫಾರಸು ಮಾಡಿದ ಕೀಟನಾಶಕವನ್ನು ಲೇಬಲ್‌ನಲ್ಲಿರುವ ಪ್ರಮಾಣದಲ್ಲಿ ಮಾತ್ರ ಬಳಸಿ, ಕೈಗವಸು, ಮುಖವಾಡ ಮತ್ತು ಪೂರ್ಣ ಬಟ್ಟೆ ಧರಿಸಿ, ಗಾಳಿಯ ದಿಕ್ಕಿನಲ್ಲಿ ಸಿಂಪಡಿಸಿ, ಸಿಂಪಡಿಸುವಾಗ ತಿನ್ನಬೇಡಿ ಅಥವಾ ಧೂಮಪಾನ ಮಾಡಬೇಡಿ ಮತ್ತು ಕೊಯ್ಲಿಗೆ ಮೊದಲಿನ ಕಾಯುವ ಅವಧಿಯನ್ನು ಪಾಲಿಸಿ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಸ್ಪರ್ಶ ಮತ್ತು ಅಂತರ್ವ್ಯಾಪಿ ಕೀಟನಾಶಕಗಳ ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು?",
+    "a": "ಸ್ಪರ್ಶ ಕೀಟನಾಶಕಗಳು ಸಿಂಪಡಿಸಿದ ಮೇಲ್ಮೈಯ ನೇರ ಸ್ಪರ್ಶದಿಂದ ಕೀಟಗಳನ್ನು ಕೊಲ್ಲುತ್ತವೆ. ಅಂತರ್ವ್ಯಾಪಿ ಕೀಟನಾಶಕಗಳನ್ನು ಗಿಡ ಹೀರಿಕೊಂಡು ಸಿಂಪಡಿಸದ ಭಾಗಗಳನ್ನೂ ಒಳಗಿನಿಂದ ರಕ್ಷಿಸುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ರಾಸಾಯನಿಕಗಳಿಲ್ಲದೆ ಕಳೆಗಳನ್ನು ಹೇಗೆ ನಿಯಂತ್ರಿಸುವುದು?",
+    "a": "ಸಕಾಲದ ಕುಂಟೆ ಹೊಡೆಯುವುದು ಅಥವಾ ಕೈ ಕಳೆ ತೆಗೆಯುವುದು, ಹೊದಿಕೆ, ಹಳೆಯ ಹದ ಪಾತಿ ವಿಧಾನ, ಬೆಳೆ ಪರ್ಯಾಯ ಮತ್ತು ಸರಿಯಾದ ಗಿಡ ಅಂತರದಿಂದ ನೆರಳಿನ ಮೂಲಕ ಕಳೆ ಬೆಳೆಯದಂತೆ ಮಾಡಿ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ನನ್ನ ಗಿಡದ ಎಲೆಗಳ ಮೇಲೆ ಬಿಳಿ ಪುಡಿ ಇದೆ. ಅದು ಏನು?",
+    "a": "ಇದು ಬೂದಿ ರೋಗ (ಪೌಡರಿ ಮಿಲ್ಡ್ಯೂ). ನೆನೆಯುವ ಗಂಧಕ ಅಥವಾ ಶಿಫಾರಸು ಮಾಡಿದ ಶಿಲೀಂಧ್ರನಾಶಕ ಸಿಂಪಡಿಸಿ, ಗಾಳಿಯಾಡುವಿಕೆ ಸುಧಾರಿಸಿ ಮತ್ತು ಮೇಲಿನಿಂದ ನೀರು ಹಾಕುವುದನ್ನು ತಪ್ಪಿಸಿ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಮಿಡತೆಗಳು ಎಂದರೇನು ಮತ್ತು ರೈತರು ಹೇಗೆ ಪ್ರತಿಕ್ರಿಯಿಸಬೇಕು?",
+    "a": "ಮಿಡತೆಗಳು ಬೆಳೆಗಳನ್ನು ನಾಶಮಾಡುವ ಹಿಂಡು ಹಿಂಡಾಗಿ ಹಾರುವ ಮಿಡತೆ ಕೀಟಗಳು. ನೋಡಿದ ತಕ್ಷಣ ಸ್ಥಳೀಯ ಕೃಷಿ ಕಚೇರಿ ಅಥವಾ ಮಿಡತೆ ಎಚ್ಚರಿಕೆ ಸಂಸ್ಥೆಗೆ ವರದಿ ಮಾಡಿ; ಅವರು ನಿಯಂತ್ರಣ ಕಾರ್ಯವನ್ನು ಸಂಯೋಜಿಸುತ್ತಾರೆ.",
+    "l": "kn",
+    "c": "ಕೀಟ ಮತ್ತು ರೋಗ ನಿಯಂತ್ರಣ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಉತ್ತಮ ಗುಣಮಟ್ಟದ ಬೀಜಗಳನ್ನು ಹೇಗೆ ಆರಿಸುವುದು?",
+    "a": "ಅಧಿಕೃತ ಡೀಲರ್‌ಗಳು ಅಥವಾ ಸರ್ಕಾರಿ ಸಂಸ್ಥೆಗಳಿಂದ ಪ್ರಮಾಣೀಕೃತ ಬೀಜಗಳನ್ನು ಖರೀದಿಸಿ, ಟ್ಯಾಗ್‌ನಲ್ಲಿ ಮೊಳಕೆ ಶೇಕಡಾವಾರು, ಶುದ್ಧತೆ ಮತ್ತು ಅವಧಿ ಮುಗಿಯುವ ದಿನಾಂಕ ಪರಿಶೀಲಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಪ್ರದೇಶಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ತಳಿಗಳನ್ನು ಆರಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೀಜಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಬೀಜೋಪಚಾರ ಎಂದರೇನು ಮತ್ತು ಅದು ಏಕೆ ಬೇಕು?",
+    "a": "ಮೊಳಕೆಯೊಡೆಯುವ ಸಮಯದಲ್ಲಿ ಮಣ್ಣಿನಿಂದ ಬರುವ ರೋಗ ಮತ್ತು ಕೀಟಗಳಿಂದ ರಕ್ಷಿಸಲು ಬೀಜಗಳಿಗೆ ಶಿಲೀಂಧ್ರನಾಶಕ, ಕೀಟನಾಶಕ ಅಥವಾ ಜೈವಿಕ ಏಜೆಂಟ್‌ಗಳನ್ನು ಲೇಪಿಸುವುದೇ ಬೀಜೋಪಚಾರ.",
+    "l": "kn",
+    "c": "ಬೀಜಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಮನೆಯಲ್ಲಿ ಬೀಜಗಳ ಮೊಳಕೆ ಸಾಮರ್ಥ್ಯವನ್ನು ಹೇಗೆ ಪರೀಕ್ಷಿಸಬಹುದು?",
+    "a": "100 ಬೀಜಗಳನ್ನು ತೇವದ ಬಟ್ಟೆ ಅಥವಾ ಕಾಗದದ ನಡುವೆ ಇಟ್ಟು 5-7 ದಿನ ಬೆಚ್ಚಗೆ ಇರಿಸಿ, ಮೊಳಕೆ ಬಂದ ಬೀಜಗಳನ್ನು ಎಣಿಸಿ. ಹೆಚ್ಚಿನ ಬೆಳೆಗಳಿಗೆ ಶೇ. 85ಕ್ಕಿಂತ ಹೆಚ್ಚು ಮೊಳಕೆ ಉತ್ತಮ.",
+    "l": "kn",
+    "c": "ಬೀಜಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಬೀಜಗಳನ್ನು ಹೇಗೆ ಸಂಗ್ರಹಿಸಬೇಕು?",
+    "a": "ಬೀಜಗಳನ್ನು ಸುರಕ್ಷಿತ ತೇವಾಂಶಕ್ಕೆ (ಬೆಳೆಗೆ ಅನುಗುಣವಾಗಿ ಸುಮಾರು ಶೇ. 8-12) ಒಣಗಿಸಿ, ಶುದ್ಧ ಗಾಳಿ ಹೋಗದ ಡಬ್ಬ ಅಥವಾ ಗೋಣಿ ಚೀಲಗಳಲ್ಲಿ ತಂಪಾದ ಒಣ ಸ್ಥಳದಲ್ಲಿ ಇಡಿ ಮತ್ತು ಇಲಿ, ಕೀಟಗಳಿಂದ ರಕ್ಷಿಸಿ.",
+    "l": "kn",
+    "c": "ಬೀಜಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ನನ್ನ ಪ್ರದೇಶದ ಹವಾಮಾನ ಮುನ್ಸೂಚನೆಯನ್ನು ಹೇಗೆ ಪಡೆಯಬಹುದು?",
+    "a": "ಕೃಷಿಗೆ ಸಂಬಂಧಿಸಿದ ಮುನ್ಸೂಚನೆಗಾಗಿ ಮೇಘದೂತ್ ಆ್ಯಪ್, IMD ವೆಬ್‌ಸೈಟ್, ಕಿಸಾನ್ ಸುವಿಧಾ ಆ್ಯಪ್ ಅಥವಾ ನಿಮ್ಮ ಕೃಷಿ ವಿಜ್ಞಾನ ಕೇಂದ್ರದ ಎಸ್‌ಎಂಎಸ್ ಸಲಹೆಗಳನ್ನು ಬಳಸಿ.",
+    "l": "kn",
+    "c": "ಹವಾಮಾನ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಬೆಳೆಗಳನ್ನು ಹಿಮದಿಂದ (ಫ್ರಾಸ್ಟ್) ಹೇಗೆ ರಕ್ಷಿಸುವುದು?",
+    "a": "ಹಿಮ ನಿರೀಕ್ಷಿತ ದಿನದ ಸಂಜೆ ಲಘುವಾಗಿ ನೀರು ಹಾಯಿಸಿ, ಹೊಗೆ ಅಥವಾ ಹೊದಿಕೆ ಬಳಸಿ ಮತ್ತು ಗಾಳಿ ತಡೆ ಮರಗಳನ್ನು ಬೆಳೆಸಿ. ಚಳಿಗಾಲದಲ್ಲಿ ಸೂಕ್ಷ್ಮ ಬೆಳೆಗಳನ್ನು ತೀರಾ ಬೇಗ ಬಿತ್ತಬೇಡಿ.",
+    "l": "kn",
+    "c": "ಹವಾಮಾನ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಆಲಿಕಲ್ಲು ಮಳೆ ಅಥವಾ ಪ್ರವಾಹದಿಂದ ಬೆಳೆ ಹಾನಿಯಾದರೆ ಏನು ಮಾಡಬೇಕು?",
+    "a": "ಹಾನಿಯ ಫೋಟೋಗಳನ್ನು ತೆಗೆದು ದಾಖಲಿಸಿ, 72 ಗಂಟೆಗಳೊಳಗೆ ನಿಮ್ಮ ವಿಮಾ ಕಂಪನಿ ಅಥವಾ ಕೃಷಿ ಅಧಿಕಾರಿಗೆ ತಿಳಿಸಿ ಮತ್ತು ಪರಿಹಾರ ಅಥವಾ ಬೆಳೆ ವಿಮೆ ಕ್ಲೇಮ್‌ಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+    "l": "kn",
+    "c": "ಹವಾಮಾನ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಬೆಳೆಗಳನ್ನು ಬಿಸಿ ಗಾಳಿಯಿಂದ ಹೇಗೆ ರಕ್ಷಿಸುವುದು?",
+    "a": "ಆಗಾಗ್ಗೆ ನೀರು ಹಾಯಿಸಿ, ಹೊದಿಕೆ ಹಾಕಿ, ಶಿಫಾರಸು ಇರುವಲ್ಲಿ ಪೊಟ್ಯಾಸಿಯಂ ನೈಟ್ರೇಟ್ ಅಥವಾ ಕಾವೋಲಿನ್ ಸಿಂಪಡಿಸಿ ಮತ್ತು ಶಾಖ ಸಹಿಷ್ಣು ತಳಿಗಳನ್ನು ಬೇಗ ಬಿತ್ತಿ.",
+    "l": "kn",
+    "c": "ಹವಾಮಾನ",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಪಿಎಂ-ಕಿಸಾನ್ ಎಂದರೇನು?",
+    "a": "ಪಿಎಂ-ಕಿಸಾನ್ ಕೇಂದ್ರ ಸರ್ಕಾರದ ಯೋಜನೆಯಾಗಿದ್ದು, ಅರ್ಹ ಭೂಮಾಲೀಕ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ₹6,000 ಆದಾಯ ಬೆಂಬಲವನ್ನು ಮೂರು ಕಂತುಗಳಲ್ಲಿ ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ನೀಡುತ್ತದೆ. ಪಿಎಂ-ಕಿಸಾನ್ ಪೋರ್ಟಲ್ ಅಥವಾ ಸಾಮಾನ್ಯ ಸೇವಾ ಕೇಂದ್ರದಲ್ಲಿ ನೋಂದಾಯಿಸಿ.",
+    "l": "kn",
+    "c": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ (KCC) ಎಂದರೇನು?",
+    "a": "KCC ರೈತರಿಗೆ ಬೀಜ, ಗೊಬ್ಬರ ಮತ್ತು ಇತರ ಕೃಷಿ ಸಾಮಗ್ರಿಗಳಿಗಾಗಿ ರಿಯಾಯಿತಿ ಬಡ್ಡಿದರದಲ್ಲಿ ಅಲ್ಪಾವಧಿ ಸಾಲ ನೀಡುತ್ತದೆ. ಭೂ ದಾಖಲೆ, ಗುರುತಿನ ಚೀಟಿ ಮತ್ತು ಫೋಟೋಗಳೊಂದಿಗೆ ನಿಮ್ಮ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+    "l": "kn",
+    "c": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಬೆಳೆ ವಿಮೆ ಎಂದರೇನು ಮತ್ತು ಹೇಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು?",
+    "a": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಫಸಲ್ ಬಿಮಾ ಯೋಜನೆಯಡಿ ರೈತರು ಸಣ್ಣ ಪ್ರೀಮಿಯಂ ಪಾವತಿಸಿ ನೈಸರ್ಗಿಕ ವಿಕೋಪ, ಕೀಟ ಮತ್ತು ರೋಗಗಳ ವಿರುದ್ಧ ಬೆಳೆಗಳಿಗೆ ವಿಮೆ ಮಾಡಿಸಬಹುದು. ಕೊನೆಯ ದಿನಾಂಕದ ಮೊದಲು ನಿಮ್ಮ ಬ್ಯಾಂಕ್, ಸಾಮಾನ್ಯ ಸೇವಾ ಕೇಂದ್ರ ಅಥವಾ PMFBY ಪೋರ್ಟಲ್ ಮೂಲಕ ನೋಂದಾಯಿಸಿ.",
+    "l": "kn",
+    "c": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: ಕನಿಷ್ಠ ಬೆಂಬಲ ಬೆಲೆ (MSP) ಎಂದರೇನು?",
+    "a": "MSP ಎಂದರೆ ಕೆಲವು ಬೆಳೆಗಳನ್ನು ರೈತರಿಂದ ಖರೀದಿಸಲು ಸರ್ಕಾರ ಒಪ್ಪುವ ಬೆಲೆ. ಬೆಲೆ ಕುಸಿತದಿಂದ ರೈತರನ್ನು ರಕ್ಷಿಸಲು ಪ್ರತಿ ಬಿತ್ತನೆ ಹಂಗಾಮಿನ ಮೊದಲು ಇದನ್ನು ಘೋಷಿಸಲಾಗುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಇದಕ್ಕೆ ಶಿಫಾರಸು ಮಾಡಿದ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ: ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಯೋಜನೆ ಎಂದರೇನು?",
+    "a": "ರೈತರಿಗೆ ತಮ್ಮ ಜಮೀನಿನ ಮಣ್ಣಿನ ಪೋಷಕಾಂಶ ಸ್ಥಿತಿ ಮತ್ತು ಗೊಬ್ಬರ ಶಿಫಾರಸುಗಳಿರುವ ಕಾರ್ಡ್ ಅನ್ನು ಸರ್ಕಾರ ಪ್ರತಿ ಎರಡು ವರ್ಷಗಳಿಗೊಮ್ಮೆ ಉಚಿತವಾಗಿ ನೀಡುತ್ತದೆ.",
+    "l": "kn",
+    "c": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  },
+  {
+    "q": "ಈ ಕೃಷಿ ಪ್ರಶ್ನೆಗೆ ಯಾವ ಪ್ರಾಯೋಗಿಕ ಕ್ರಮಗಳನ್ನು ಅನುಸರಿಸಬೇಕು: e-NAM ಎಂದರೇನು?",
+    "a": "e-NAM ದೇಶದ ನಿಯಂತ್ರಿತ ಕೃಷಿ ಮಾರುಕಟ್ಟೆಗಳನ್ನು ಸಂಪರ್ಕಿಸುವ ಆನ್‌ಲೈನ್ ವ್ಯಾಪಾರ ವೇದಿಕೆ; ಇದರಿಂದ ರೈತರು ತಮ್ಮ ಸ್ಥಳೀಯ ಮಂಡಿಯ ಆಚೆಗಿನ ಖರೀದಿದಾರರಿಗೂ ಮಾರಾಟ ಮಾಡಬಹುದು.",
+    "l": "kn",
+    "c": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+    "crop": "ಸಾಮಾನ್ಯ"
+  }
+]

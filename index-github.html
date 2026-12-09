@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raitha Mitra - Farmer Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Poppins',Arial;background:linear-gradient(135deg,#e8f5e9,#fff8e1);min-height:100vh}
+.top{background:linear-gradient(90deg,#1b5e20,#2e7d32,#43a047);color:#fff;padding:14px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:10}
+.logo{font-size:38px;background:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.top h1{font-size:22px}.top p{font-size:13px;opacity:.9}
+.badge{margin-left:auto;background:#ffeb3b;color:#1b5e20;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:700}
+.wrap{max-width:760px;margin:16px auto;padding:0 14px 30px}
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+.card{background:#fff;border-radius:14px;padding:12px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.card b{font-size:20px;color:#2e7d32;display:block}.card span{font-size:12px;color:#666}
+.lang{display:flex;justify-content:center;gap:10px;margin:10px 0}
+.lang button{padding:10px 26px;border-radius:25px;border:2px solid #2e7d32;background:#fff;color:#2e7d32;font-weight:700;cursor:pointer;font-size:14px}
+.lang button.active{background:#2e7d32;color:#fff}
+#chat{background:#fff;border-radius:18px;height:440px;overflow-y:auto;padding:16px;box-shadow:0 4px 18px rgba(0,0,0,.1)}
+.msg{max-width:88%;padding:12px 14px;border-radius:16px;margin:10px 0;line-height:1.6;font-size:14.5px;white-space:pre-wrap}
+.user{background:linear-gradient(135deg,#2e7d32,#43a047);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.bot{background:#f1f8e9;border:1px solid #c8e6c9;border-bottom-left-radius:4px}
+.src{font-size:11px;color:#888;margin-top:6px;border-top:1px dashed #ddd;padding-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chips button{background:#fff;border:1.5px solid #81c784;color:#2e7d32;padding:8px 14px;border-radius:20px;cursor:pointer;font-size:13px}
+.input{display:flex;gap:8px;background:#fff;padding:8px;border-radius:30px;box-shadow:0 3px 12px rgba(0,0,0,.12);margin-top:6px}
+.input input{flex:1;border:none;outline:none;padding:10px 14px;font-size:15px}
+.input button{background:#2e7d32;color:#fff;border:none;padding:11px 22px;border-radius:25px;font-weight:700;cursor:pointer}
+.footer{text-align:center;color:#777;font-size:12px;margin-top:12px}
+.cat{font-size:11px;background:#e8f5e9;color:#2e7d32;padding:2px 8px;border-radius:10px;display:inline-block;margin-bottom:4px}
+</style></head>
+<body>
+<div class="top"><div class="logo">🌾</div><div><h1>Raitha Mitra | ರೈತ ಮಿತ್ರ</h1><p>Your Smart Farming Companion</p></div><div class="badge" id="badge">Loading...</div></div>
+<div class="wrap">
+<div class="stats"><div class="card"><b id="count">🌾 354+</b><span>Expert FAQs</span></div><div class="card"><b>🌐 EN + ಕನ್ನಡ</b><span>Bilingual</span></div><div class="card"><b>📞 1800-180-1551</b><span>Kisan Helpline</span></div></div>
+<div class="lang"><button id="btnEn" class="active" onclick="setLang('en')">🇬🇧 English</button><button id="btnKn" onclick="setLang('kn')">🇮🇳 ಕನ್ನಡ</button></div>
+<div id="chat"></div>
+<div class="chips" id="chips"></div>
+<div class="input"><input id="inp" placeholder="Ask about paddy, tomato, fertilizer, pests..."><button onclick="send()">Send ➤</button></div>
+<div class="footer">Made for Karnataka Farmers • KVK • Kisan Call Centre 1800-180-1551</div>
+</div>
+<script>
+let lang='en'; let FAQS=[];
+const en=["How to increase paddy yield?","Best fertilizer for tomato?","How to control aphids?","PM Kisan Samman Nidhi details?","How to control leaf curl in chilli?"];
+const kn=["ಭತ್ತದ ಇಳುವರಿ ಹೇಗೆ ಹೆಚ್ಚಿಸುವುದು?","ಟೊಮ್ಯಾಟೊಗೆ ಉತ್ತಮ ಗೊಬ್ಬರ ಯಾವುದು?","ಗಿಡಹೇನು ನಿಯಂತ್ರಣ ಹೇಗೆ?","ಪಿಎಂ ಕಿಸಾನ್ ಯೋಜನೆ ವಿವರ?","ಮೆಣಸಿನಕಾಯಿ ಎಲೆ ಸುರುಳಿ ನಿಯಂತ್ರಣ ಹೇಗೆ?"];
+fetch('faqs.json').then(r=>r.json()).then(d=>{FAQS=d;document.getElementById('badge').innerText=FAQS.length+' FAQs • 2 Languages';document.getElementById('count').innerText='🌾 '+FAQS.length+'+';});
+function setLang(l){lang=l;document.getElementById('btnEn').classList.toggle('active',l==='en');document.getElementById('btnKn').classList.toggle('active',l==='kn');document.getElementById('inp').placeholder=l==='en'?'Ask about paddy, tomato, fertilizer, pests...':'ಭತ್ತ, ಟೊಮ್ಯಾಟೊ, ಗೊಬ್ಬರ, ಕೀಟ ಬಗ್ಗೆ ಕೇಳಿ...';renderChips();}
+function renderChips(){document.getElementById('chips').innerHTML=(lang==='en'?en:kn).map(s=>`<button onclick="ask('${s.replace(/'/g,"\\'")}')">${s}</button>`).join('');}
+function addMsg(t,cls,src,cat){const c=document.getElementById('chat');c.innerHTML+=`<div class="msg ${cls}">${cat?`<span class="cat">${cat}</span><br>`:''}${t}${src?`<div class="src">📖 Matched: ${src}</div>`:''}</div>`;c.scrollTop=c.scrollHeight;}
+function ask(q){document.getElementById('inp').value=q;send();}
+function findAnswer(q){
+  if(!FAQS.length) return null;
+  let ql=q.toLowerCase();
+  let searchQ=ql.replace(/ಭತ್ತ/g,'paddy').replace(/ಪಿಎಂ/g,'pm').replace(/ಕಿಸಾನ್/g,'kisan').replace(/ಟೊಮ್ಯಾಟೊ/g,'tomato').replace(/ಗಿಡಹೇನು/g,'aphid').replace(/ಮೆಣಸಿನಕಾಯಿ/g,'chilli').replace(/ಗೊಬ್ಬರ/g,'fertilizer').replace(/ಹಾಲು/g,'milk').replace(/ಹಸು/g,'cow');
+  let words=searchQ.split(/[^a-z\u0C80-\u0CFF]+/).filter(w=>w.length>1);
+  let best=null,bestScore=0;
+  for(let f of FAQS){
+    let fq=f.q.toLowerCase(); let score=0;
+    for(let w of words){ if(fq.includes(w)) score+=3; }
+    if(fq.includes(searchQ)) score+=10;
+    if(f.l===lang) score+=2;
+    if(score>bestScore){bestScore=score;best=f;}
+  }
+  if(best && bestScore>=3){
+    if(best.l!==lang){
+      let knKeys={'kisan':'ಕಿಸಾನ್','pm':'ಪಿಎಂ','paddy':'ಭತ್ತ','tomato':'ಟೊಮ್ಯಾಟೊ'};
+      let wk=null; for(let k in knKeys){ if(searchQ.includes(k)) wk=knKeys[k]; }
+      if(wk){ let conv=FAQS.find(f=>f.l===lang && f.q.includes(wk)); if(conv) return conv; }
+      let catMatch=FAQS.find(f=>f.l===lang && f.c===best.c); if(catMatch) return catMatch;
+    }
+    return best;
+  }
+  return null;
+}
+function send(){
+  const inp=document.getElementById('inp'); let q=inp.value.trim(); if(!q) return;
+  addMsg(q,'user'); inp.value='';
+  addMsg(lang==='en'?'Thinking... 🤔':'ಯೋಚಿಸುತ್ತಿದ್ದೇನೆ... 🤔','bot');
+  setTimeout(()=>{
+    let f=findAnswer(q);
+    const bots=document.querySelectorAll('#chat .bot'); if(bots.length) bots[bots.length-1].remove();
+    if(f) addMsg(f.a,'bot',f.q,f.c);
+    else addMsg(lang==='en'?'Sorry, I don\'t know this. Please contact KVK or Kisan Helpline 1800-180-1551.':'ಕ್ಷಮಿಸಿ, ಇದರ ಬಗ್ಗೆ ನನಗೆ ಗೊತ್ತಿಲ್ಲ. ದಯವಿಟ್ಟು KVK ಅಥವಾ 1800-180-1551 ಗೆ ಕರೆ ಮಾಡಿ.','bot');
+  },400);
+}
+addMsg('Namaste! 🙏 I am Raitha Mitra, your farming friend.\n\nAsk me about crops, fertilizer, pests, weather, or government schemes.','bot');renderChips();
+document.getElementById('inp').addEventListener('keypress',e=>{if(e.key==='Enter')send()});
+</script></body></html>

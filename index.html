@@ -62,7 +62,7 @@ function ask(){
 // 3. If ALL present -> Answer, else -> Popup
 function findAnswer(q){
  if(!FAQS.length) return null;
- let stop=['how','to','what','is','the','a','an','for','of','my','can','i','please','tell','me','give','explain','in','on','do','does','should','howto','increase','best','control','details','yield'];
+ let stop=['how','to','what','is','the','a','an','for','of','my','can','i','please','tell','me','give','explain','in','on','do','does','should','howto'];
  // Keep important words only, but also keep 'increase' logic via original words if needed
  let allWords = q.toLowerCase().replace(/[?.!,]/g,'').split(/\s+/).filter(w=>w.length>2);
  let words = allWords.filter(w=>!stop.includes(w));
@@ -72,8 +72,10 @@ function findAnswer(q){
  if(!pool.length) pool = FAQS;
  let best=null,bestScore=0;
  for(let f of pool){
-  let text=(f.q+' '+f.a).toLowerCase();
-  let matched = words.filter(w=>text.includes(w)).length;
+  let qtext=f.q.toLowerCase(); let atext=f.a.toLowerCase();
+let qMatched = words.filter(w=>qtext.includes(w)).length;
+let aMatched = words.filter(w=>atext.includes(w)).length;
+let matched = qMatched*2 + aMatched;
   // REQUIRE ALL important words to be present
   if(matched===words.length && matched>bestScore){ bestScore=matched; best=f; }
  }

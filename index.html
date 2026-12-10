@@ -77,7 +77,7 @@ let qMatched = words.filter(w=>qtext.includes(w)).length;
 let aMatched = words.filter(w=>atext.includes(w)).length;
 let matched = qMatched*2 + aMatched;
   // REQUIRE ALL important words to be present
-  if(matched===words.length && matched>bestScore){ bestScore=matched; best=f; }
+  if(qMatched===words.length && matched>bestScore){ bestScore=matched; best=f; }
  }
  // If no ALL-match, try 2nd rule: at least 2 important words and 80% match - still strict
  if(!best){

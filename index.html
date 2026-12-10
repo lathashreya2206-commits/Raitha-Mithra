@@ -38,7 +38,7 @@ function findAnswer(q){
  if(!FAQS.length) return null;
  let ql=q.toLowerCase();
  let words=ql.split(/[^a-z\u0C80-\u0CFF]+/).filter(w=>w.length>1);
- let stop=['hege','heg','how','to','increase','maduvudu','hechisuvudu','hechisu','enu','yava','yavudu','bagge','beku','kodi','tilisi','a','the','is','in','for','what','iluvari','yield','details','vivara','hege','ಹೇಗೆ','ಹೆಚ್ಚಿಸುವುದು','ಹೆಚ್ಚಿಸು','ಇಳುವರಿ','ಯಾವುದು','ಏನು','ಬಗ್ಗೆ','ತಿಳಿಸಿ','ಕೊಡಿ','ಬೇಕು','ಮಾಡುವುದು','ವಿವರಗಳು','ಯಾವ'];
+ let stop=['hege','heg','how','to','what','is','in','for','a','the','enu','yava','yavudu','bagge','beku','kodi','tilisi','details','vivara','ಹೇಗೆ','ಯಾವುದು','ಏನು','ಬಗ್ಗೆ','ತಿಳಿಸಿ','ಕೊಡಿ','ಬೇಕು','ವಿವರಗಳು','ಯಾವ'];
  let clean=[];
  for(let w of words){ if(stop.includes(w)) continue; clean.push(w); if(w.length>3) clean.push(w.slice(0,-1)); }
  words=clean;

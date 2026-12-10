@@ -1,88 +1,60 @@
 <!DOCTYPE html>
-<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Raitha Mitra - Farmer Assistant</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raitha Mitra - Smart Farming Assistant</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Poppins',Arial;background:linear-gradient(135deg,#e8f5e9,#fff8e1);min-height:100vh}
-.top{background:linear-gradient(90deg,#1b5e20,#2e7d32,#43a047);color:#fff;padding:14px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:10}
-.logo{font-size:38px;background:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center}
-.top h1{font-size:22px}.top p{font-size:13px;opacity:.9}
-.badge{margin-left:auto;background:#ffeb3b;color:#1b5e20;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:700}
-.wrap{max-width:760px;margin:16px auto;padding:0 14px 30px}
-.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
-.card{background:#fff;border-radius:14px;padding:12px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.08)}
-.card b{font-size:20px;color:#2e7d32;display:block}.card span{font-size:12px;color:#666}
-.lang{display:flex;justify-content:center;gap:10px;margin:10px 0}
-.lang button{padding:10px 26px;border-radius:25px;border:2px solid #2e7d32;background:#fff;color:#2e7d32;font-weight:700;cursor:pointer;font-size:14px}
-.lang button.active{background:#2e7d32;color:#fff}
-#chat{background:#fff;border-radius:18px;height:440px;overflow-y:auto;padding:16px;box-shadow:0 4px 18px rgba(0,0,0,.1)}
-.msg{max-width:88%;padding:12px 14px;border-radius:16px;margin:10px 0;line-height:1.6;font-size:14.5px;white-space:pre-wrap}
-.user{background:linear-gradient(135deg,#2e7d32,#43a047);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
-.bot{background:#f1f8e9;border:1px solid #c8e6c9;border-bottom-left-radius:4px}
-.src{font-size:11px;color:#888;margin-top:6px;border-top:1px dashed #ddd;padding-top:4px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
-.chips button{background:#fff;border:1.5px solid #81c784;color:#2e7d32;padding:8px 14px;border-radius:20px;cursor:pointer;font-size:13px}
-.input{display:flex;gap:8px;background:#fff;padding:8px;border-radius:30px;box-shadow:0 3px 12px rgba(0,0,0,.12);margin-top:6px}
-.input input{flex:1;border:none;outline:none;padding:10px 14px;font-size:15px}
-.input button{background:#2e7d32;color:#fff;border:none;padding:11px 22px;border-radius:25px;font-weight:700;cursor:pointer}
-.footer{text-align:center;color:#777;font-size:12px;margin-top:12px}
-.cat{font-size:11px;background:#e8f5e9;color:#2e7d32;padding:2px 8px;border-radius:10px;display:inline-block;margin-bottom:4px}
-</style></head>
-<body>
-<div class="top"><div class="logo">🌾</div><div><h1>Raitha Mitra | ರೈತ ಮಿತ್ರ</h1><p>Your Smart Farming Companion</p></div><div class="badge" id="badge">Loading...</div></div>
-<div class="wrap">
-<div class="stats"><div class="card"><b id="count">🌾 354+</b><span>Expert FAQs</span></div><div class="card"><b>🌐 EN + ಕನ್ನಡ</b><span>Bilingual</span></div><div class="card"><b>📞 1800-180-1551</b><span>Kisan Helpline</span></div></div>
-<div class="lang"><button id="btnEn" class="active" onclick="setLang('en')">🇬🇧 English</button><button id="btnKn" onclick="setLang('kn')">🇮🇳 ಕನ್ನಡ</button></div>
-<div id="chat"></div>
+*{box-sizing:border-box}body{margin:0;font-family:Poppins,Arial,sans-serif;background:#f1f8e9}
+header{background:#2e7d32;color:#fff;padding:14px 16px;text-align:center}
+header h1{margin:0;font-size:22px}header p{margin:4px 0 0;font-size:13px}
+.lang{display:flex;justify-content:center;gap:8px;margin:12px}
+.lang button{padding:8px 18px;border:2px solid #2e7d32;background:#fff;color:#2e7d32;border-radius:20px;font-weight:700;cursor:pointer}
+.lang button.on{background:#2e7d32;color:#fff}
+.chat{max-width:760px;margin:0 auto;padding:0 12px 90px}
+.msg{background:#fff;padding:12px 14px;border-radius:14px;margin:8px 0;box-shadow:0 1px 4px #0001;line-height:1.6;white-space:pre-wrap}
+.msg.me{background:#dcedc8;text-align:right}
+.msg .meta{font-size:11px;color:#666;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px}
+.chips button{background:#fff;border:1px solid #2e7d32;color:#2e7d32;padding:7px 12px;border-radius:20px;cursor:pointer}
+.input{position:fixed;left:0;right:0;bottom:0;background:#fff;padding:10px;display:flex;gap:8px;box-shadow:0 -2px 10px #0002}
+.input input{flex:1;padding:12px;border:1px solid #ccc;border-radius:20px;font-size:15px}
+.input button{background:#2e7d32;color:#fff;border:0;padding:12px 18px;border-radius:20px;font-weight:700;cursor:pointer}
+</style></head><body>
+<header><h1>🌾 Raitha Mitra</h1><p id="sub">Smart Farming Assistant • 354 FAQs • 2 Languages</p></header>
+<div class="lang"><button id="enBtn" class="on" onclick="setLang('en')">English</button><button id="knBtn" onclick="setLang('kn')">ಕನ್ನಡ</button></div>
 <div class="chips" id="chips"></div>
-<div class="input"><input id="inp" placeholder="Ask about paddy, tomato, fertilizer, pests..."><button onclick="send()">Send ➤</button></div>
-<div class="footer">Made for Karnataka Farmers • KVK • Kisan Call Centre 1800-180-1551</div>
-</div>
+<div class="chat" id="chat"></div>
+<div class="input"><input id="q" placeholder="Ask about paddy, tomato, cow, PM-KISAN..."><button onclick="ask()">Ask ➤</button></div>
 <script>
-let lang='en'; let FAQS=[];
-const en=["How to increase paddy yield?","Best fertilizer for tomato?","How to control aphids?","PM Kisan Samman Nidhi details?","How to control leaf curl in chilli?"];
-const kn=["ಭತ್ತದ ಇಳುವರಿ ಹೇಗೆ ಹೆಚ್ಚಿಸುವುದು?","ಟೊಮ್ಯಾಟೊಗೆ ಉತ್ತಮ ಗೊಬ್ಬರ ಯಾವುದು?","ಗಿಡಹೇನು ನಿಯಂತ್ರಣ ಹೇಗೆ?","ಪಿಎಂ ಕಿಸಾನ್ ಯೋಜನೆ ವಿವರ?","ಮೆಣಸಿನಕಾಯಿ ಎಲೆ ಸುರುಳಿ ನಿಯಂತ್ರಣ ಹೇಗೆ?"];
-fetch('faqs.json').then(r=>r.json()).then(d=>{FAQS=d;document.getElementById('badge').innerText=FAQS.length+' FAQs • 2 Languages';document.getElementById('count').innerText='🌾 '+FAQS.length+'+';});
-function setLang(l){lang=l;document.getElementById('btnEn').classList.toggle('active',l==='en');document.getElementById('btnKn').classList.toggle('active',l==='kn');document.getElementById('inp').placeholder=l==='en'?'Ask about paddy, tomato, fertilizer, pests...':'ಭತ್ತ, ಟೊಮ್ಯಾಟೊ, ಗೊಬ್ಬರ, ಕೀಟ ಬಗ್ಗೆ ಕೇಳಿ...';renderChips();}
-function renderChips(){document.getElementById('chips').innerHTML=(lang==='en'?en:kn).map(s=>`<button onclick="ask('${s.replace(/'/g,"\\'")}')">${s}</button>`).join('');}
-function addMsg(t,cls,src,cat){const c=document.getElementById('chat');c.innerHTML+=`<div class="msg ${cls}">${cat?`<span class="cat">${cat}</span><br>`:''}${t}${src?`<div class="src">📖 Matched: ${src}</div>`:''}</div>`;c.scrollTop=c.scrollHeight;}
-function ask(q){document.getElementById('inp').value=q;send();}
+let FAQS=[];let lang='en';
+fetch('faqs.json').then(r=>r.json()).then(d=>{FAQS=d;showWelcome();}).catch(()=>{addMsg('bot','FAQs loading failed. Please refresh.');});
+function setLang(l){lang=l;document.getElementById('enBtn').className=l==='en'?'on':'';document.getElementById('knBtn').className=l==='kn'?'on':'';document.getElementById('q').placeholder=l==='kn'?'ಭತ್ತ, ಟೊಮ್ಯಾಟೊ, ಹಸು, ಪಿಎಂ-ಕಿಸಾನ್ ಬಗ್ಗೆ ಕೇಳಿ...':'Ask about paddy, tomato, cow, PM-KISAN...';showChips();showWelcome();}
+const CHIPS_EN=['How to increase paddy yield?','Best fertilizer for tomato?','PM Kisan details','How to control aphids?','Cow milk yield increase?'];
+const CHIPS_KN=['ಭತ್ತದ ಇಳುವರಿ ಹೇಗೆ ಹೆಚ್ಚಿಸುವುದು?','ಟೊಮ್ಯಾಟೊಗೆ ಉತ್ತಮ ಗೊಬ್ಬರ ಯಾವುದು?','ಪಿಎಂ ಕಿಸಾನ್ ವಿವರಗಳು','ಗಿಡಹೇನು ನಿಯಂತ್ರಣ ಹೇಗೆ?','ಹಸುವಿನ ಹಾಲಿನ ಇಳುವರಿ ಹೇಗೆ ಹೆಚ್ಚಿಸುವುದು?'];
+function showChips(){let c=document.getElementById('chips');let list=lang==='kn'?CHIPS_KN:CHIPS_EN;c.innerHTML='';list.forEach(t=>{let b=document.createElement('button');b.textContent=t;b.onclick=()=>{document.getElementById('q').value=t;ask();};c.appendChild(b);});}
+function showWelcome(){document.getElementById('chat').innerHTML='';addMsg('bot',lang==='kn'?'ನಮಸ್ಕಾರ! 🙏 ನಾನು ರೈತ ಮಿತ್ರ. ಭತ್ತ, ಟೊಮ್ಯಾಟೊ, ಹಸು, ಪಿಎಂ-ಕಿಸಾನ್ ಬಗ್ಗೆ ಏನಾದರೂ ಕೇಳಿ.':'Namaste! 🙏 I am Raitha Mitra. Ask me about paddy, tomato, cow, PM-KISAN, pests...');showChips();}
+function addMsg(who,text){let d=document.createElement('div');d.className='msg'+(who==='me'?' me':'');d.textContent=text;document.getElementById('chat').appendChild(d);window.scrollTo(0,document.body.scrollHeight);return d;}
+function ask(){let inp=document.getElementById('q');let q=inp.value.trim();if(!q)return;addMsg('me',q);inp.value='';let a=findAnswer(q);if(a){let div=addMsg('bot',a.a);let m=document.createElement('div');m.className='meta';m.textContent='✅ Matched: '+a.q+' | Category: '+a.c;div.appendChild(m);}else{addMsg('bot',lang==='kn'?'ಕ್ಷಮಿಸಿ, ಇದಕ್ಕೆ ನಿಖರ ಉತ್ತರ ನನ್ನ ಬಳಿ ಇಲ್ಲ. ದಯವಿಟ್ಟು KVK / ಕಿಸಾನ್ ಹೆಲ್ಪ್‌ಲೈನ್ 1800-180-1551 ಗೆ ಕರೆ ಮಾಡಿ.':'Sorry, I don\'t have exact answer for this. Please contact your nearest KVK / Kisan Helpline 1800-180-1551.');}}
+// ===== FIXED SEARCH - NO RANDOM ANSWERS =====
 function findAnswer(q){
  if(!FAQS.length) return null;
  let ql=q.toLowerCase();
- let searchQ=ql.replace(/ಭತ್ತ/g,'paddy').replace(/ಪಿಎಂ/g,'pm').replace(/ಕಿಸಾನ್/g,'kisan').replace(/ಟೊಮ್ಯಾಟೊ/g,'tomato').replace(/ಗಿಡಹೇನು/g,'aphid').replace(/ಹಸು/g,'cow').replace(/ಹಾಲು/g,'milk');
- let words=searchQ.split(/[^a-z\u0C80-\u0CFF]+/).filter(w=>w.length>1);
- // Remove common words - they cause wrong match
- let stop=['hege','heg','how','to','increase','maduvudu','hechisuvudu','hechisu','enu','yava','yavudu','bagge','beku','kodi','tilisi','a','the','is','in','for','what','iluvari','yield'];
- words=words.filter(w=>!stop.includes(w));
+ let words=ql.split(/[^a-z\u0C80-\u0CFF]+/).filter(w=>w.length>1);
+ let stop=['hege','heg','how','to','increase','maduvudu','hechisuvudu','hechisu','enu','yava','yavudu','bagge','beku','kodi','tilisi','a','the','is','in','for','what','iluvari','yield','details','vivara','hege','ಹೇಗೆ','ಹೆಚ್ಚಿಸುವುದು','ಹೆಚ್ಚಿಸು','ಇಳುವರಿ','ಯಾವುದು','ಏನು','ಬಗ್ಗೆ','ತಿಳಿಸಿ','ಕೊಡಿ','ಬೇಕು','ಮಾಡುವುದು','ವಿವರಗಳು','ಯಾವ'];
+ let clean=[];
+ for(let w of words){ if(stop.includes(w)) continue; clean.push(w); if(w.length>3) clean.push(w.slice(0,-1)); }
+ words=clean;
  if(!words.length) return null;
  let best=null,bestScore=0;
- // ONLY search in selected language - NO cross-language guessing
  for(let f of FAQS){
   if(f.l!==lang) continue;
   let fq=f.q.toLowerCase(); let score=0; let matched=0;
   for(let w of words){ if(fq.includes(w)){ score+=3; matched++; } }
   if(matched===0) continue;
-  // Bonus if crop/topic matches
   if(f.c && words.some(w=> (f.c+'').toLowerCase().includes(w))) score+=5;
-  if(fq.includes(searchQ)) score+=10;
+  if(fq.includes(ql)) score+=10;
   if(score>bestScore){bestScore=score;best=f;}
  }
- // STRICT: Need at least 1 important word + score >=6, else show fallback, NOT random
  if(best && bestScore>=6) return best;
  return null;
 }
-function send(){
-  const inp=document.getElementById('inp'); let q=inp.value.trim(); if(!q) return;
-  addMsg(q,'user'); inp.value='';
-  addMsg(lang==='en'?'Thinking... 🤔':'ಯೋಚಿಸುತ್ತಿದ್ದೇನೆ... 🤔','bot');
-  setTimeout(()=>{
-    let f=findAnswer(q);
-    const bots=document.querySelectorAll('#chat .bot'); if(bots.length) bots[bots.length-1].remove();
-    if(f) addMsg(f.a,'bot',f.q,f.c);
-    else addMsg(lang==='en'?'Sorry, I don\'t know this. Please contact KVK or Kisan Helpline 1800-180-1551.':'ಕ್ಷಮಿಸಿ, ಇದರ ಬಗ್ಗೆ ನನಗೆ ಗೊತ್ತಿಲ್ಲ. ದಯವಿಟ್ಟು KVK ಅಥವಾ 1800-180-1551 ಗೆ ಕರೆ ಮಾಡಿ.','bot');
-  },400);
-}
-addMsg('Namaste! 🙏 I am Raitha Mitra, your farming friend.\n\nAsk me about crops, fertilizer, pests, weather, or government schemes.','bot');renderChips();
-document.getElementById('inp').addEventListener('keypress',e=>{if(e.key==='Enter')send()});
+document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter') ask();});
 </script></body></html>

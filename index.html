@@ -48,28 +48,29 @@ function renderChips(){document.getElementById('chips').innerHTML=(lang==='en'?e
 function addMsg(t,cls,src,cat){const c=document.getElementById('chat');c.innerHTML+=`<div class="msg ${cls}">${cat?`<span class="cat">${cat}</span><br>`:''}${t}${src?`<div class="src">📖 Matched: ${src}</div>`:''}</div>`;c.scrollTop=c.scrollHeight;}
 function ask(q){document.getElementById('inp').value=q;send();}
 function findAnswer(q){
-  if(!FAQS.length) return null;
-  let ql=q.toLowerCase();
-  let searchQ=ql.replace(/ಭತ್ತ/g,'paddy').replace(/ಪಿಎಂ/g,'pm').replace(/ಕಿಸಾನ್/g,'kisan').replace(/ಟೊಮ್ಯಾಟೊ/g,'tomato').replace(/ಗಿಡಹೇನು/g,'aphid').replace(/ಮೆಣಸಿನಕಾಯಿ/g,'chilli').replace(/ಗೊಬ್ಬರ/g,'fertilizer').replace(/ಹಾಲು/g,'milk').replace(/ಹಸು/g,'cow');
-  let words=searchQ.split(/[^a-z\u0C80-\u0CFF]+/).filter(w=>w.length>1);
-  let best=null,bestScore=0;
-  for(let f of FAQS){
-    let fq=f.q.toLowerCase(); let score=0;
-    for(let w of words){ if(fq.includes(w)) score+=3; }
-    if(fq.includes(searchQ)) score+=10;
-    if(f.l===lang) score+=2;
-    if(score>bestScore){bestScore=score;best=f;}
-  }
-  if(best && bestScore>=3){
-    if(best.l!==lang){
-      let knKeys={'kisan':'ಕಿಸಾನ್','pm':'ಪಿಎಂ','paddy':'ಭತ್ತ','tomato':'ಟೊಮ್ಯಾಟೊ'};
-      let wk=null; for(let k in knKeys){ if(searchQ.includes(k)) wk=knKeys[k]; }
-      if(wk){ let conv=FAQS.find(f=>f.l===lang && f.q.includes(wk)); if(conv) return conv; }
-      let catMatch=FAQS.find(f=>f.l===lang && f.c===best.c); if(catMatch) return catMatch;
-    }
-    return best;
-  }
-  return null;
+ if(!FAQS.length) return null;
+ let ql=q.toLowerCase();
+ let searchQ=ql.replace(/ಭತ್ತ/g,'paddy').replace(/ಪಿಎಂ/g,'pm').replace(/ಕಿಸಾನ್/g,'kisan').replace(/ಟೊಮ್ಯಾಟೊ/g,'tomato').replace(/ಗಿಡಹೇನು/g,'aphid').replace(/ಹಸು/g,'cow').replace(/ಹಾಲು/g,'milk');
+ let words=searchQ.split(/[^a-z\u0C80-\u0CFF]+/).filter(w=>w.length>1);
+ // Remove common words - they cause wrong match
+ let stop=['hege','heg','how','to','increase','maduvudu','hechisuvudu','hechisu','enu','yava','yavudu','bagge','beku','kodi','tilisi','a','the','is','in','for','what','iluvari','yield'];
+ words=words.filter(w=>!stop.includes(w));
+ if(!words.length) return null;
+ let best=null,bestScore=0;
+ // ONLY search in selected language - NO cross-language guessing
+ for(let f of FAQS){
+  if(f.l!==lang) continue;
+  let fq=f.q.toLowerCase(); let score=0; let matched=0;
+  for(let w of words){ if(fq.includes(w)){ score+=3; matched++; } }
+  if(matched===0) continue;
+  // Bonus if crop/topic matches
+  if(f.c && words.some(w=> (f.c+'').toLowerCase().includes(w))) score+=5;
+  if(fq.includes(searchQ)) score+=10;
+  if(score>bestScore){bestScore=score;best=f;}
+ }
+ // STRICT: Need at least 1 important word + score >=6, else show fallback, NOT random
+ if(best && bestScore>=6) return best;
+ return null;
 }
 function send(){
   const inp=document.getElementById('inp'); let q=inp.value.trim(); if(!q) return;

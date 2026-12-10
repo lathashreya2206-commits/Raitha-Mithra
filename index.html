@@ -48,6 +48,32 @@ function addMsg(who,text){let d=document.createElement('div');d.className='msg'+
 function ask(){
   let inp=document.getElementById('q');let q=inp.value.trim();if(!q)return;
   addMsg('me',q);inp.value='';
+  // ===== SMALL TALK - Hi, Thank You, Bye =====
+  let low = q.toLowerCase().trim();
+  let reply = null;
+  if(['hi','hii','hello','hey','namaste','namaskara','ಹಾಯ್','ಹಲೋ','ನಮಸ್ಕಾರ'].includes(low)){
+    reply = lang==='kn' ? 'ನಮಸ್ಕಾರ! 🙏 ಹೇಗಿದ್ದೀರಿ? ಭತ್ತ, ಟೊಮ್ಯಾಟೊ, ಹಸು ಬಗ್ಗೆ ಏನು ಕೇಳಬೇಕು?' : 'Hi! 🙏 How are you? What do you want to ask about paddy, tomato, cow?';
+  }
+  else if(['thank you','thanks','thankyou','dhanyavada','ಧನ್ಯವಾದ','thanks da'].includes(low)){
+    reply = lang==='kn' ? 'ಧನ್ಯವಾದಗಳು! 🙏 ನಿಮಗೆ ಸಹಾಯ ಮಾಡಲು ಸಂತೋಷ! ಇನ್ನೇನಾದರೂ ಕೇಳಿ!' : 'Thank you so much! 🙏 Happy to help you! Ask me anything else!';
+  }
+  else if(['bye','good bye','goodbye','good night','ಹೋಗ್ತೀನಿ'].includes(low)){
+    reply = lang==='kn' ? 'ಬಾಯ್! 👋 ಮತ್ತೆ ಬನ್ನಿ! ಉತ್ತಮ ಬೆಳೆ ಬರಲಿ!' : 'Bye! 👋 Come again! Wish you a good harvest!';
+  }
+  else if(['good morning','good afternoon','good evening','ಶುಭೋದಯ','ಶುಭ ಸಂಜೆ'].includes(low)){
+    reply = lang==='kn' ? 'ಶುಭೋದಯ! ☀️ ಇಂದು ಏನು ಸಹಾಯ ಮಾಡಲಿ?' : 'Good Morning! ☀️ How can I help you today?';
+  }
+  else if(['how are you','how r u','hegiddira','ಹೇಗಿದ್ದೀರಾ','how are u'].includes(low)){
+    reply = lang==='kn' ? 'ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ! 😊 ನೀವು ಹೇಗಿದ್ದೀರಿ? ಬೆಳೆ ಹೇಗಿದೆ?' : 'I am great! 😊 How are you? How is your crop?';
+  }
+  else if(['who are you','your name','ninna hesarenu','ನಿನ್ನ ಹೆಸರೇನು'].includes(low)){
+    reply = lang==='kn' ? 'ನಾನು ರೈತ ಮಿತ್ರ! 🌾 ನಿಮ್ಮ ಕೃಷಿ ಸ್ನೇಹಿತ!' : 'I am Raitha Mitra! 🌾 Your farming friend!';
+  }
+  if(reply){
+    let d = addMsg('bot', reply);
+    speakAnswer(reply);
+    return;
+  }
   let a=findAnswer(q);
   if(a){
     let div=addMsg('bot',a.a);speakAnswer(a.a);

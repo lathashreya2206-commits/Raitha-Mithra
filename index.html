@@ -50,7 +50,7 @@ function ask(){
   addMsg('me',q);inp.value='';
   let a=findAnswer(q);
   if(a){
-    let div=addMsg('bot',a.a);
+    let div=addMsg('bot',a.a);speakAnswer(a.a);
     let m=document.createElement('div');m.className='meta';m.textContent='✅ Found in Database | Category: '+a.c;div.appendChild(m);
   }else{
     // POPUP - NO GUESSING
@@ -117,4 +117,16 @@ function startVoice(){
   };
   rec.onend = function(){ btn.textContent='🎤'; btn.classList.remove('listening'); };
 } 
+// ===== SPEAK ANSWER - KANNADA + ENGLISH =====
+function speakAnswer(text){
+  if(!('speechSynthesis' in window)) return;
+  window.speechSynthesis.cancel();
+  let u = new SpeechSynthesisUtterance(text);
+  u.lang = lang==='kn' ? 'kn-IN' : 'en-IN';
+  u.rate = 0.9;
+  let voices = window.speechSynthesis.getVoices();
+  let v = voices.find(v=>v.lang===u.lang);
+  if(v) u.voice = v;
+  window.speechSynthesis.speak(u);
+}
 </script></body></html>
